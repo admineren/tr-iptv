@@ -3,385 +3,1763 @@
 <tv generator-info-name="tr-iptv build.py" generator-info-url="https://github.com/admineren/tr-iptv">
   <channel id="trt1.tr">
     <display-name>TRT 1</display-name>
-    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trt1.jpg"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trttv/10660277.png"/>
   </channel>
   <channel id="trt2.tr">
     <display-name>TRT 2</display-name>
-    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trt2.jpg"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trttv/7027954.png"/>
   </channel>
   <channel id="trthaber.tr">
     <display-name>TRT Haber</display-name>
-    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trthaber.jpg"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trttv/8971102.png"/>
   </channel>
   <channel id="trtspor1.tr">
     <display-name>TRT Spor 1</display-name>
-    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtspor1.jpg"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trttv/13687983.png"/>
   </channel>
   <channel id="trtspor2.tr">
     <display-name>TRT Spor 2</display-name>
-    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtspor2.jpg"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trttv/11290418.png"/>
   </channel>
   <channel id="trtbelgesel.tr">
     <display-name>TRT Belgesel</display-name>
-    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtbelgesel.jpg"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trttv/8114410.png"/>
   </channel>
   <channel id="trtcocuk.tr">
     <display-name>TRT Çocuk</display-name>
-    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtcocuk.jpg"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trttv/13060701.png"/>
   </channel>
   <channel id="trtmuzik.tr">
     <display-name>TRT Müzik</display-name>
-    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtmuzik.jpg"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trttv/12382043.png"/>
   </channel>
   <channel id="trtturk.tr">
     <display-name>TRT Türk</display-name>
-    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtturk.jpg"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trttv/11787778.png"/>
   </channel>
   <channel id="trtavaz.tr">
     <display-name>TRT Avaz</display-name>
-    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtavaz.jpg"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trttv/7027789.png"/>
   </channel>
   <channel id="trtworld.tr">
     <display-name>TRT World</display-name>
-    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtworld.jpg"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trttv/7834584.png"/>
   </channel>
   <channel id="trtkurdi.tr">
     <display-name>TRT Kurdî</display-name>
-    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtkurdi.jpg"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trttv/14812637.png"/>
   </channel>
   <channel id="trtdiyanetcocuk.tr">
     <display-name>TRT Diyanet Çocuk</display-name>
-    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtdiyanetcocuk.jpg"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trttv/16370726.png"/>
   </channel>
   <channel id="trtgenc.tr">
     <display-name>TRT Genç</display-name>
-    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtgenc.jpg"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/trtgenc-logo-yeni-21660543.png"/>
   </channel>
   <channel id="trtarabi.tr">
     <display-name>TRT Arabiya</display-name>
-    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtarabi.jpg"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trttv/7027905.png"/>
   </channel>
-  <programme start="20261222054300 +0300" stop="20261222054500 +0300" channel="trt1.tr">
-    <title>İstiklal Marşı</title>
-  </programme>
-  <programme start="20261222054500 +0300" stop="20261222063000 +0300" channel="trt1.tr">
-    <title>Hayallerinin Peşinde</title>
-    <desc>“Hayallerinin Peşinde”, devlet ve toplum desteğiyle verdikleri mücadelenin ardından elde ettikleri başarı hikâyelerini ekrana taşıyor.</desc>
-  </programme>
-  <programme start="20261222063000 +0300" stop="20261222073000 +0300" channel="trt1.tr">
-    <title>Turgay Başyayla İle Lezzetli Tavsiye</title>
-    <desc>Gezi ve kültür programı "Turgay Başyayla İle Lezzetli Tavsiye" yöresel lezzetleri izleyici ile buluşturuyor.</desc>
-  </programme>
-  <programme start="20261222073000 +0300" stop="20261222103000 +0300" channel="trt1.tr">
-    <title>Kalk Gidelim</title>
-    <desc>İflas eden Mustafa Ali, ailesiyle beraber köyüne döner. Şehir alışkanlıklarıyla köy yaşantısı çatışsa da aile bağları ve köyün samimiyeti sayesinde zamanla sevmeye ve alışmaya başlarlar.</desc>
-  </programme>
-  <programme start="20261222103000 +0300" stop="20261222131500 +0300" channel="trt1.tr">
-    <title>Alişan İle Hayata Gülümse</title>
-    <desc>Alanında saygın uzmanlar, ünlü isimler, yurdun dört bir yanından konuklar ve püf noktalarıyla pratik, lezzetli yemek tarifleri Alişan ile Hayata Gülümse’de yer alıyor.</desc>
-  </programme>
-  <programme start="20261222131500 +0300" stop="20261222141500 +0300" channel="trt1.tr">
-    <title>Seksenler</title>
-    <desc>Seksenli yıllarda İstanbul’un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
-  </programme>
-  <programme start="20261222141500 +0300" stop="20261222173000 +0300" channel="trt1.tr">
-    <title>Güneşli Günler</title>
-    <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
-
-
-</desc>
-  </programme>
-  <programme start="20261222173000 +0300" stop="20261222190000 +0300" channel="trt1.tr">
-    <title>Lingo Türkiye</title>
-    <desc>Lingo Türkiye’de yarışmacılar, ilk harfleri verilen kelimeleri doğru tahmin ederek ödül kazanıyor. En az kazanan çift elenirken, en çok kazanan çift final etabında büyük ödül için yarışıyor.</desc>
-  </programme>
-  <programme start="20261222190000 +0300" stop="20261222195500 +0300" channel="trt1.tr">
-    <title>Ana Haber</title>
-    <desc>Türkiye ve Dünya gündemi, günün önemli ve sıcak başlıkları ana haber bülteninde ekrana geliyor.</desc>
-  </programme>
-  <programme start="20261222195500 +0300" stop="20261222200000 +0300" channel="trt1.tr">
-    <title>İddiaların Aksine</title>
-    <desc>Gündemde yer alan iddiaların ele alındığı programda, konu başlıkları mevcut bilgiler çerçevesinde değerlendirilerek izleyiciye aktarılıyor.</desc>
-  </programme>
-  <programme start="20261222200000 +0300" stop="20261223001500 +0300" channel="trt1.tr">
-    <title>Mehmed: Fetihler Sultanı</title>
-    <desc>Mehmed: Fetihler Sultanı, Osmanlı tarihinin en ihtişamlı hükümdarlarından Fatih Sultan Mehmed’in hayatını konu ediyor.</desc>
-  </programme>
-  <programme start="20261223001500 +0300" stop="20261223022500 +0300" channel="trt1.tr">
-    <title>Güneşli Günler</title>
-    <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
-
-
-</desc>
-  </programme>
-  <programme start="20261223022500 +0300" stop="20261223032500 +0300" channel="trt1.tr">
-    <title>Seksenler</title>
-    <desc>Seksenli yıllarda İstanbul’un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
-  </programme>
-  <programme start="20261223054300 +0300" stop="20261223054500 +0300" channel="trt1.tr">
-    <title>İstiklal Marşı</title>
-  </programme>
-  <programme start="20261223054500 +0300" stop="20261223063000 +0300" channel="trt1.tr">
-    <title>Hayallerinin Peşinde</title>
-    <desc>“Hayallerinin Peşinde”, devlet ve toplum desteğiyle verdikleri mücadelenin ardından elde ettikleri başarı hikâyelerini ekrana taşıyor.</desc>
-  </programme>
-  <programme start="20261223063000 +0300" stop="20261223073000 +0300" channel="trt1.tr">
-    <title>Turgay Başyayla İle Lezzetli Tavsiye</title>
-    <desc>Gezi ve kültür programı "Turgay Başyayla İle Lezzetli Tavsiye" yöresel lezzetleri izleyici ile buluşturuyor.</desc>
-  </programme>
-  <programme start="20261223073000 +0300" stop="20261223103000 +0300" channel="trt1.tr">
-    <title>Kalk Gidelim</title>
-    <desc>İflas eden Mustafa Ali, ailesiyle beraber köyüne döner. Şehir alışkanlıklarıyla köy yaşantısı çatışsa da aile bağları ve köyün samimiyeti sayesinde zamanla sevmeye ve alışmaya başlarlar.</desc>
-  </programme>
-  <programme start="20261223103000 +0300" stop="20261223131500 +0300" channel="trt1.tr">
-    <title>Alişan İle Hayata Gülümse</title>
-    <desc>Alanında saygın uzmanlar, ünlü isimler, yurdun dört bir yanından konuklar ve püf noktalarıyla pratik, lezzetli yemek tarifleri Alişan ile Hayata Gülümse’de yer alıyor.</desc>
-  </programme>
-  <programme start="20261223131500 +0300" stop="20261223141500 +0300" channel="trt1.tr">
-    <title>Seksenler</title>
-    <desc>Seksenli yıllarda İstanbul’un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
-  </programme>
-  <programme start="20261223141500 +0300" stop="20261223173000 +0300" channel="trt1.tr">
-    <title>Masumlar Apartmanı</title>
-    <desc>Gerçek bir hikayeden uyarlanan dizide, dedesi ve kardeşiyle yaşayan İnci’nin hayatı bir kazayla değişir; karşısında Han ve sırlarla dolu ailesi vardır.</desc>
-  </programme>
-  <programme start="20261223173000 +0300" stop="20261223190000 +0300" channel="trt1.tr">
-    <title>Lingo Türkiye</title>
-    <desc>Lingo Türkiye’de yarışmacılar, ilk harfleri verilen kelimeleri doğru tahmin ederek ödül kazanıyor. En az kazanan çift elenirken, en çok kazanan çift final etabında büyük ödül için yarışıyor.</desc>
-  </programme>
-  <programme start="20261223190000 +0300" stop="20261223195500 +0300" channel="trt1.tr">
-    <title>Ana Haber</title>
-    <desc>Türkiye ve Dünya gündemi, günün önemli ve sıcak başlıkları ana haber bülteninde ekrana geliyor.</desc>
-  </programme>
-  <programme start="20261223195500 +0300" stop="20261223200000 +0300" channel="trt1.tr">
-    <title>İddiaların Aksine</title>
-    <desc>Gündemde yer alan iddiaların ele alındığı programda, konu başlıkları mevcut bilgiler çerçevesinde değerlendirilerek izleyiciye aktarılıyor.</desc>
-  </programme>
-  <programme start="20261223200000 +0300" stop="20261223231500 +0300" channel="trt1.tr">
-    <title>Güneşli Günler</title>
-    <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
-
-
-</desc>
-  </programme>
-  <programme start="20261223231500 +0300" stop="20261224005500 +0300" channel="trt1.tr">
-    <title>Ateş Yağmuru | Yabancı Sinema</title>
-    <desc>Aktif bir volkanın üzerine kurulan yanardağ tema parkında başlayan kabus, patlamayla felakete dönüşür. Hayatta kalma mücadelesi veren ekip, doğanın yıkıcı gücüyle yüzleşir.</desc>
-  </programme>
-  <programme start="20261224005500 +0300" stop="20261224032500 +0300" channel="trt1.tr">
-    <title>Güneşli Günler</title>
-    <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
-
-
-</desc>
-  </programme>
-  <programme start="20261224055300 +0300" stop="20261224055500 +0300" channel="trt1.tr">
-    <title>İstiklal Marşı</title>
-  </programme>
-  <programme start="20261224055500 +0300" stop="20261224064000 +0300" channel="trt1.tr">
-    <title>Hayallerinin Peşinde</title>
-    <desc>“Hayallerinin Peşinde”, devlet ve toplum desteğiyle verdikleri mücadelenin ardından elde ettikleri başarı hikâyelerini ekrana taşıyor.</desc>
-  </programme>
-  <programme start="20261224064000 +0300" stop="20261224074000 +0300" channel="trt1.tr">
-    <title>Turgay Başyayla İle Lezzetli Tavsiye</title>
-    <desc>Gezi ve kültür programı "Turgay Başyayla İle Lezzetli Tavsiye" yöresel lezzetleri izleyici ile buluşturuyor.</desc>
-  </programme>
-  <programme start="20261224074000 +0300" stop="20261224103000 +0300" channel="trt1.tr">
-    <title>Güneşli Günler</title>
-    <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
-
-
-</desc>
-  </programme>
-  <programme start="20261224103000 +0300" stop="20261224131500 +0300" channel="trt1.tr">
-    <title>Alişan İle Hayata Gülümse</title>
-    <desc>Alanında saygın uzmanlar, ünlü isimler, yurdun dört bir yanından konuklar ve püf noktalarıyla pratik, lezzetli yemek tarifleri Alişan ile Hayata Gülümse’de yer alıyor.</desc>
-  </programme>
-  <programme start="20261224131500 +0300" stop="20261224141500 +0300" channel="trt1.tr">
-    <title>Seksenler</title>
-    <desc>Seksenli yıllarda İstanbul’un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
-  </programme>
-  <programme start="20261224141500 +0300" stop="20261224173000 +0300" channel="trt1.tr">
-    <title>Masumlar Apartmanı</title>
-    <desc>Gerçek bir hikayeden uyarlanan dizide, dedesi ve kardeşiyle yaşayan İnci’nin hayatı bir kazayla değişir; karşısında Han ve sırlarla dolu ailesi vardır.</desc>
-  </programme>
-  <programme start="20261224173000 +0300" stop="20261224190000 +0300" channel="trt1.tr">
-    <title>Lingo Türkiye</title>
-    <desc>Lingo Türkiye’de yarışmacılar, ilk harfleri verilen kelimeleri doğru tahmin ederek ödül kazanıyor. En az kazanan çift elenirken, en çok kazanan çift final etabında büyük ödül için yarışıyor.</desc>
-  </programme>
-  <programme start="20261224190000 +0300" stop="20261224195500 +0300" channel="trt1.tr">
-    <title>Ana Haber</title>
-    <desc>Türkiye ve Dünya gündemi, günün önemli ve sıcak başlıkları ana haber bülteninde ekrana geliyor.</desc>
-  </programme>
-  <programme start="20261224195500 +0300" stop="20261224200000 +0300" channel="trt1.tr">
-    <title>İddiaların Aksine</title>
-    <desc>Gündemde yer alan iddiaların ele alındığı programda, konu başlıkları mevcut bilgiler çerçevesinde değerlendirilerek izleyiciye aktarılıyor.</desc>
-  </programme>
-  <programme start="20261224200000 +0300" stop="20261225020000 +0300" channel="trt1.tr">
-    <title>Güneşli Günler</title>
-    <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
-
-
-</desc>
-  </programme>
-  <programme start="20261225020000 +0300" stop="20261225030500 +0300" channel="trt1.tr">
-    <title>Lingo Türkiye</title>
-    <desc>Lingo Türkiye’de yarışmacılar, ilk harfleri verilen kelimeleri doğru tahmin ederek ödül kazanıyor. En az kazanan çift elenirken, en çok kazanan çift final etabında büyük ödül için yarışıyor.</desc>
-  </programme>
-  <programme start="20261225030500 +0300" stop="20261225034000 +0300" channel="trt1.tr">
-    <title>Seksenler</title>
-    <desc>Seksenli yıllarda İstanbul’un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
-  </programme>
-  <programme start="20261225054300 +0300" stop="20261225054500 +0300" channel="trt1.tr">
-    <title>İstiklal Marşı</title>
-  </programme>
-  <programme start="20261225054500 +0300" stop="20261225063000 +0300" channel="trt1.tr">
-    <title>Hayallerinin Peşinde</title>
-    <desc>“Hayallerinin Peşinde”, devlet ve toplum desteğiyle verdikleri mücadelenin ardından elde ettikleri başarı hikâyelerini ekrana taşıyor.</desc>
-  </programme>
-  <programme start="20261225063000 +0300" stop="20261225073000 +0300" channel="trt1.tr">
-    <title>Turgay Başyayla İle Lezzetli Tavsiye</title>
-    <desc>Gezi ve kültür programı "Turgay Başyayla İle Lezzetli Tavsiye" yöresel lezzetleri izleyici ile buluşturuyor.</desc>
-  </programme>
-  <programme start="20261225073000 +0300" stop="20261225103000 +0300" channel="trt1.tr">
-    <title>Güneşli Günler</title>
-    <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
-
-
-</desc>
-  </programme>
-  <programme start="20261225103000 +0300" stop="20261225131500 +0300" channel="trt1.tr">
-    <title>Alişan İle Hayata Gülümse</title>
-    <desc>Alanında saygın uzmanlar, ünlü isimler, yurdun dört bir yanından konuklar ve püf noktalarıyla pratik, lezzetli yemek tarifleri Alişan ile Hayata Gülümse’de yer alıyor.</desc>
-  </programme>
-  <programme start="20261225131500 +0300" stop="20261225141500 +0300" channel="trt1.tr">
-    <title>Seksenler</title>
-    <desc>Seksenli yıllarda İstanbul’un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
-  </programme>
-  <programme start="20261225141500 +0300" stop="20261225173000 +0300" channel="trt1.tr">
-    <title>Masumlar Apartmanı</title>
-    <desc>Gerçek bir hikayeden uyarlanan dizide, dedesi ve kardeşiyle yaşayan İnci’nin hayatı bir kazayla değişir; karşısında Han ve sırlarla dolu ailesi vardır.</desc>
-  </programme>
-  <programme start="20261225173000 +0300" stop="20261225190000 +0300" channel="trt1.tr">
-    <title>Lingo Türkiye</title>
-    <desc>Lingo Türkiye’de yarışmacılar, ilk harfleri verilen kelimeleri doğru tahmin ederek ödül kazanıyor. En az kazanan çift elenirken, en çok kazanan çift final etabında büyük ödül için yarışıyor.</desc>
-  </programme>
-  <programme start="20261225190000 +0300" stop="20261225195500 +0300" channel="trt1.tr">
-    <title>Ana Haber</title>
-    <desc>Türkiye ve Dünya gündemi, günün önemli ve sıcak başlıkları ana haber bülteninde ekrana geliyor.</desc>
-  </programme>
-  <programme start="20261225195500 +0300" stop="20261225200000 +0300" channel="trt1.tr">
-    <title>İddiaların Aksine</title>
-    <desc>Gündemde yer alan iddiaların ele alındığı programda, konu başlıkları mevcut bilgiler çerçevesinde değerlendirilerek izleyiciye aktarılıyor.</desc>
-  </programme>
-  <programme start="20261225200000 +0300" stop="20261226001500 +0300" channel="trt1.tr">
+  <programme start="20261228010500 +0300" stop="20261228032000 +0300" channel="trt1.tr">
     <title>Taşacak Bu Deniz</title>
-    <desc>Taşacak Bu Deniz, Karadeniz’in hırçın doğasında, aşk ile nefretin, geçmiş ile kaderin iç içe geçtiği tutkulu bir hikâyeyi anlatıyor.</desc>
   </programme>
-  <programme start="20261226001500 +0300" stop="20261226021500 +0300" channel="trt1.tr">
+  <programme start="20261228032000 +0300" stop="20261228060800 +0300" channel="trt1.tr">
     <title>Güneşli Günler</title>
-    <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
-
-
-</desc>
   </programme>
-  <programme start="20261226021500 +0300" stop="20261226033500 +0300" channel="trt1.tr">
-    <title>Hipnotik | Yabancı Sinema</title>
-    <desc>Bir dedektif, kayıp kızını ararken zihin kontrolüyle işlenen gizemli suçların izini sürer. Gerçeklik algısı altüst olur ve tehlikeli bir oyunun içine çekilir.</desc>
-  </programme>
-  <programme start="20261226060800 +0300" stop="20261226061000 +0300" channel="trt1.tr">
+  <programme start="20261228060800 +0300" stop="20261228061000 +0300" channel="trt1.tr">
     <title>İstiklal Marşı</title>
   </programme>
-  <programme start="20261226061000 +0300" stop="20261226071500 +0300" channel="trt1.tr">
-    <title>Lingo Türkiye</title>
-    <desc>Lingo Türkiye’de yarışmacılar, ilk harfleri verilen kelimeleri doğru tahmin ederek ödül kazanıyor. En az kazanan çift elenirken, en çok kazanan çift final etabında büyük ödül için yarışıyor.</desc>
-  </programme>
-  <programme start="20261226071500 +0300" stop="20261226100000 +0300" channel="trt1.tr">
-    <title>Evlilik Güzeldir</title>
-    <desc>Yıllardır binlerce çiftin nikâhını kıyan Mesut Bahtiyar ile evlilik çağına gelmiş, birbirinden farklı karakterlere ve hayallere sahip beş kızının sımsıcak hikâyesi.</desc>
-  </programme>
-  <programme start="20261226100000 +0300" stop="20261226112500 +0300" channel="trt1.tr">
-    <title>Hayallerinin Peşinde</title>
-    <desc>“Hayallerinin Peşinde”, devlet ve toplum desteğiyle verdikleri mücadelenin ardından elde ettikleri başarı hikâyelerini ekrana taşıyor.</desc>
-  </programme>
-  <programme start="20261226112500 +0300" stop="20261226120000 +0300" channel="trt1.tr">
-    <title>Seksenler</title>
-    <desc>Seksenli yıllarda İstanbul’un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
-  </programme>
-  <programme start="20261226120000 +0300" stop="20261226175000 +0300" channel="trt1.tr">
-    <title>Güneşli Günler</title>
-    <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
-
-
-</desc>
-  </programme>
-  <programme start="20261226175000 +0300" stop="20261226190000 +0300" channel="trt1.tr">
-    <title>Turgay Başyayla İle Lezzetli Tavsiye</title>
-    <desc>Gezi ve kültür programı "Turgay Başyayla İle Lezzetli Tavsiye" yöresel lezzetleri izleyici ile buluşturuyor.</desc>
-  </programme>
-  <programme start="20261226190000 +0300" stop="20261226200000 +0300" channel="trt1.tr">
-    <title>Ana Haber</title>
-    <desc>Türkiye ve Dünya gündemi, günün önemli ve sıcak başlıkları ana haber bülteninde ekrana geliyor.</desc>
-  </programme>
-  <programme start="20261226200000 +0300" stop="20261227001500 +0300" channel="trt1.tr">
-    <title>Gönül Dağı</title>
-    <desc>Hayallerinin peşinden koşan, tüm engellere rağmen imkansızı başarmaya çalışan kuzenlerin hikayesini anlatan "Gönül Dağı", izleyenlerin memleket özlemini giderecek görsel bir şölen sunuyor.</desc>
-  </programme>
-  <programme start="20261227001500 +0300" stop="20261227013000 +0300" channel="trt1.tr">
-    <title>Pelin Çift İle Gündem Ötesi</title>
-    <desc>Pelin Çift ile Gündem Ötesi, yaratılışın sırlarını bilim, din, semboller ve tarihi gerçekler ile ele alıyor, ilgi çekici konuları uzman konuklarla izleyiciye sunuyor.</desc>
-  </programme>
-  <programme start="20261227013000 +0300" stop="20261227014500 +0300" channel="trt1.tr">
-    <title>Pelin Çift İle Gündem Ötesi Artı</title>
-    <desc>“Pelin Çift ile Gündem Ötesi”, yaratılışın sırlarını bilim, din, semboller ve tarihi bilgiler ışığında sorguluyor; uzman konuklarıyla izleyiciye bildiğinden fazlasını sunuyor.</desc>
-  </programme>
-  <programme start="20261227014500 +0300" stop="20261227041000 +0300" channel="trt1.tr">
-    <title>Mehmed: Fetihler Sultanı</title>
-    <desc>Mehmed: Fetihler Sultanı, Osmanlı tarihinin en ihtişamlı hükümdarlarından Fatih Sultan Mehmed’in hayatını konu ediyor.</desc>
-  </programme>
-  <programme start="20261227060800 +0300" stop="20261227061000 +0300" channel="trt1.tr">
-    <title>İstiklal Marşı</title>
-  </programme>
-  <programme start="20261227061000 +0300" stop="20261227084500 +0300" channel="trt1.tr">
+  <programme start="20261228061000 +0300" stop="20261228084500 +0300" channel="trt1.tr">
     <title>Taşacak Bu Deniz</title>
-    <desc>Taşacak Bu Deniz, Karadeniz’in hırçın doğasında, aşk ile nefretin, geçmiş ile kaderin iç içe geçtiği tutkulu bir hikâyeyi anlatıyor.</desc>
   </programme>
-  <programme start="20261227084500 +0300" stop="20261227114500 +0300" channel="trt1.tr">
+  <programme start="20261228084500 +0300" stop="20261228114500 +0300" channel="trt1.tr">
     <title>Güneşli Günler</title>
-    <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
-
-
-</desc>
   </programme>
-  <programme start="20261227114500 +0300" stop="20261227130000 +0300" channel="trt1.tr">
+  <programme start="20261228114500 +0300" stop="20261228130000 +0300" channel="trt1.tr">
     <title>Enine Boyuna</title>
-    <desc>Zamanın ruhunu yakalayan gerçek analizler, olayların arka planına ışık tutan entelektüel yaklaşımlar ile Türkiye ve Dünya gündemi yeni konu ve konuklarla Enine Boyuna'da masaya yatırılıyor.</desc>
   </programme>
-  <programme start="20261227130000 +0300" stop="20261227140500 +0300" channel="trt1.tr">
+  <programme start="20261228130000 +0300" stop="20261228140500 +0300" channel="trt1.tr">
     <title>Lingo Türkiye</title>
-    <desc>Lingo Türkiye’de yarışmacılar, ilk harfleri verilen kelimeleri doğru tahmin ederek ödül kazanıyor. En az kazanan çift elenirken, en çok kazanan çift final etabında büyük ödül için yarışıyor.</desc>
   </programme>
-  <programme start="20261227140500 +0300" stop="20261227173000 +0300" channel="trt1.tr">
+  <programme start="20261228140500 +0300" stop="20261228173000 +0300" channel="trt1.tr">
     <title>Güneşli Günler</title>
-    <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
-
-
-</desc>
   </programme>
-  <programme start="20261227173000 +0300" stop="20261227190000 +0300" channel="trt1.tr">
+  <programme start="20261228173000 +0300" stop="20261228190000 +0300" channel="trt1.tr">
     <title>Kod Adı Kırlangıç</title>
-    <desc>"Kod Adı Kırlangıç" teknoloji meraklısı çocukların heyecan dolu hikayelerini ekrana taşıyor.</desc>
   </programme>
-  <programme start="20261227190000 +0300" stop="20261227200000 +0300" channel="trt1.tr">
+  <programme start="20261228190000 +0300" stop="20261228200000 +0300" channel="trt1.tr">
     <title>Ana Haber</title>
-    <desc>Türkiye ve Dünya gündemi, günün önemli ve sıcak başlıkları ana haber bülteninde ekrana geliyor.</desc>
   </programme>
-  <programme start="20261227200000 +0300" stop="20261227234500 +0300" channel="trt1.tr">
+  <programme start="20261228200000 +0300" stop="20261228234500 +0300" channel="trt1.tr">
     <title>Teşkilat</title>
-    <desc>“Teşkilat”, ülkesi için kalabalıkların içinde görünmez olmayı göze alarak iç ve dış tehditlere karşı savaşan vatan sevdalılarının fedakârca mücadelesini anlatıyor.</desc>
   </programme>
-  <programme start="20261227234500 +0300" stop="20261228010500 +0300" channel="trt1.tr">
+  <programme start="20261228234500 +0300" stop="20261229001500 +0300" channel="trt1.tr">
     <title>3'Te 3</title>
-    <desc>Türkiye’nin yerli bilgi yarışması “3’TE 3”te tarih, sinema, coğrafya, edebiyat, spor ve fen bilimleri sorularıyla yarışıp kazanabilir, katılmak için www.3te3.tv adresinden başvurabilirsiniz.</desc>
+  </programme>
+  <programme start="20261228021500 +0300" stop="20261228041500 +0300" channel="trt2.tr">
+    <title>Yabancı Sinema: Bitmeyen Yürüyüş (Still Walking)</title>
+  </programme>
+  <programme start="20261228041500 +0300" stop="20261228043000 +0300" channel="trt2.tr">
+    <title>Işıkla Gölge Arasında: Mehmet Âkif</title>
+  </programme>
+  <programme start="20261228043000 +0300" stop="20261228052800 +0300" channel="trt2.tr">
+    <title>Yankı</title>
+  </programme>
+  <programme start="20261228052800 +0300" stop="20261228053000 +0300" channel="trt2.tr">
+    <title>İstiklal Marşı</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228054500 +0300" channel="trt2.tr">
+    <title>Film Önü</title>
+  </programme>
+  <programme start="20261228054500 +0300" stop="20261228071500 +0300" channel="trt2.tr">
+    <title>Yabancı Sinema: Göğe Koşmak (Running To The Sky)</title>
+  </programme>
+  <programme start="20261228071500 +0300" stop="20261228073000 +0300" channel="trt2.tr">
+    <title>Film Arkası</title>
+  </programme>
+  <programme start="20261228073000 +0300" stop="20261228083000 +0300" channel="trt2.tr">
+    <title>Sinema +</title>
+  </programme>
+  <programme start="20261228083000 +0300" stop="20261228090000 +0300" channel="trt2.tr">
+    <title>Sokak Sanatları</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228091500 +0300" channel="trt2.tr">
+    <title>Antik Masallar</title>
+  </programme>
+  <programme start="20261228091500 +0300" stop="20261228120000 +0300" channel="trt2.tr">
+    <title>Western Kuşağı : İyi, Kötü Ve Çirkin ( The Good, The Bad And The Ugly )</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228130000 +0300" channel="trt2.tr">
+    <title>Hülya Koçyiğit İle Film Gibi Hayatlar</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="trt2.tr">
+    <title>Kayıp İzler Atlası</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228150000 +0300" channel="trt2.tr">
+    <title>Pazar Konseri</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228170000 +0300" channel="trt2.tr">
+    <title>Yabancı Sinema: Tuz Yolu (The Salt Path)</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="trt2.tr">
+    <title>Safahât'tan Sesler</title>
+  </programme>
+  <programme start="20261228173000 +0300" stop="20261228180000 +0300" channel="trt2.tr">
+    <title>Belgesel: Âkif: İdealin Peşinde</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="trt2.tr">
+    <title>Bir Roman Kahramanı Gibi</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228190000 +0300" channel="trt2.tr">
+    <title>Belgesel: Hisseden Makine (The Machine That Feels)</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="trt2.tr">
+    <title>Yankı</title>
+  </programme>
+  <programme start="20261228193000 +0300" stop="20261228194500 +0300" channel="trt2.tr">
+    <title>Işıkla Gölge Arasında: Mehmet Âkif</title>
+  </programme>
+  <programme start="20261228194500 +0300" stop="20261228213000 +0300" channel="trt2.tr">
+    <title>Viyana Filarmoni Orkestrası: Stravinsky &amp; Shostakovich (Daniele Gatti Conducts Stravinsky &amp; Shostakovich)</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228233000 +0300" channel="trt2.tr">
+    <title>Yabancı Sinema: Bitmeyen Yürüyüş (Still Walking)</title>
+  </programme>
+  <programme start="20261228233000 +0300" stop="20261229000000 +0300" channel="trt2.tr">
+    <title>Western Kuşağı : İyi, Kötü Ve Çirkin ( The Good, The Bad And The Ugly )</title>
+  </programme>
+  <programme start="20261228003000 +0300" stop="20261228010000 +0300" channel="trtavaz.tr">
+    <title>Avaz Gündem</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="trtavaz.tr">
+    <title>Oynamayan Kalmasın</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228020000 +0300" channel="trtavaz.tr">
+    <title>Bir Millet Bin Tat "Küçük Şefler"</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="trtavaz.tr">
+    <title>Yükselen Projeler</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228030000 +0300" channel="trtavaz.tr">
+    <title>Mirasın Rengi</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="trtavaz.tr">
+    <title>Macar Bozkırından Anadolu'ya</title>
+  </programme>
+  <programme start="20261228033000 +0300" stop="20261228040000 +0300" channel="trtavaz.tr">
+    <title>Gökyüzü Bilgeliği</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228055800 +0300" channel="trtavaz.tr">
+    <title>Türk Sineması "Osmanlı Subayı"</title>
+  </programme>
+  <programme start="20261228055800 +0300" stop="20261228060000 +0300" channel="trtavaz.tr">
+    <title>İstiklal Marşı</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="trtavaz.tr">
+    <title>Tanıdık Kalpler</title>
+  </programme>
+  <programme start="20261228063000 +0300" stop="20261228070000 +0300" channel="trtavaz.tr">
+    <title>Avaz Gündem</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228071500 +0300" channel="trtavaz.tr">
+    <title>Çizgi Film "Alperen'in Maceraları"</title>
+  </programme>
+  <programme start="20261228071500 +0300" stop="20261228072500 +0300" channel="trtavaz.tr">
+    <title>Masal Otağı</title>
+  </programme>
+  <programme start="20261228072500 +0300" stop="20261228074000 +0300" channel="trtavaz.tr">
+    <title>Çizgi Film "Dedem Korkut'un İzinde"</title>
+  </programme>
+  <programme start="20261228074000 +0300" stop="20261228075000 +0300" channel="trtavaz.tr">
+    <title>Çizgi Film "Turanbot Ve Kardeş Takımı"</title>
+  </programme>
+  <programme start="20261228075000 +0300" stop="20261228080000 +0300" channel="trtavaz.tr">
+    <title>Çizgi Film "Oyun Avcıları Macera Peşinde"</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228090000 +0300" channel="trtavaz.tr">
+    <title>Bir Kahve Bin Havadis</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228103500 +0300" channel="trtavaz.tr">
+    <title>Türk Sineması "Rafadan Tayfa 4: Hayrimatör"</title>
+  </programme>
+  <programme start="20261228103500 +0300" stop="20261228104500 +0300" channel="trtavaz.tr">
+    <title>Gülşen'le Nasıl Çizilir?</title>
+  </programme>
+  <programme start="20261228104500 +0300" stop="20261228111500 +0300" channel="trtavaz.tr">
+    <title>12/8</title>
+  </programme>
+  <programme start="20261228111500 +0300" stop="20261228120000 +0300" channel="trtavaz.tr">
+    <title>Türkçe Sanat</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228125900 +0300" channel="trtavaz.tr">
+    <title>Türkistan Gündemi</title>
+  </programme>
+  <programme start="20261228125900 +0300" stop="20261228130000 +0300" channel="trtavaz.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228134000 +0300" channel="trtavaz.tr">
+    <title>Bir Millet Bin Tat "Küçük Şefler"</title>
+  </programme>
+  <programme start="20261228134000 +0300" stop="20261228140000 +0300" channel="trtavaz.tr">
+    <title>İzler</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="trtavaz.tr">
+    <title>Yükselen Projeler</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228150000 +0300" channel="trtavaz.tr">
+    <title>Mirasın Rengi</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="trtavaz.tr">
+    <title>Zamana Konuşanlar</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228170000 +0300" channel="trtavaz.tr">
+    <title>Türk Sineması "Rafadan Tayfa 4: Hayrimatör"</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228175900 +0300" channel="trtavaz.tr">
+    <title>Avaz Haber</title>
+  </programme>
+  <programme start="20261228175900 +0300" stop="20261228180000 +0300" channel="trtavaz.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228182000 +0300" channel="trtavaz.tr">
+    <title>İzler</title>
+  </programme>
+  <programme start="20261228182000 +0300" stop="20261228190000 +0300" channel="trtavaz.tr">
+    <title>Bir Millet Bin Tat "Küçük Şefler"</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228210000 +0300" channel="trtavaz.tr">
+    <title>Türk Sineması "Osmanlı Subayı"</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="trtavaz.tr">
+    <title>Zamana Konuşanlar</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228223000 +0300" channel="trtavaz.tr">
+    <title>Kendi Gök Kubbemiz</title>
+  </programme>
+  <programme start="20261228223000 +0300" stop="20261228230000 +0300" channel="trtavaz.tr">
+    <title>Gökyüzü Bilgeliği</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228234500 +0300" channel="trtavaz.tr">
+    <title>Hilalin Gölgesinde</title>
+  </programme>
+  <programme start="20261228234500 +0300" stop="20261229001500 +0300" channel="trtavaz.tr">
+    <title>Sence Bilir Mi?</title>
+  </programme>
+  <programme start="20261228004500 +0300" stop="20261228014000 +0300" channel="trtbelgesel.tr">
+    <title>Renkler Ormanı</title>
+  </programme>
+  <programme start="20261228014000 +0300" stop="20261228023500 +0300" channel="trtbelgesel.tr">
+    <title>Megeti-Afrika'nın Kayıp Kurdu</title>
+  </programme>
+  <programme start="20261228023500 +0300" stop="20261228033000 +0300" channel="trtbelgesel.tr">
+    <title>Kızıl Tilki</title>
+  </programme>
+  <programme start="20261228033000 +0300" stop="20261228040000 +0300" channel="trtbelgesel.tr">
+    <title>Hasat Vakti</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043500 +0300" channel="trtbelgesel.tr">
+    <title>Yok Olmadan Keşfet</title>
+  </programme>
+  <programme start="20261228043500 +0300" stop="20261228054000 +0300" channel="trtbelgesel.tr">
+    <title>Ailenin Yeni Üyesi</title>
+  </programme>
+  <programme start="20261228054000 +0300" stop="20261228062500 +0300" channel="trtbelgesel.tr">
+    <title>Ulak</title>
+  </programme>
+  <programme start="20261228062500 +0300" stop="20261228065500 +0300" channel="trtbelgesel.tr">
+    <title>Evvel Zaman Tarifleri</title>
+  </programme>
+  <programme start="20261228065500 +0300" stop="20261228065800 +0300" channel="trtbelgesel.tr">
+    <title>Tanıtım</title>
+  </programme>
+  <programme start="20261228065800 +0300" stop="20261228070000 +0300" channel="trtbelgesel.tr">
+    <title>İstiklal Marşı</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228075500 +0300" channel="trtbelgesel.tr">
+    <title>Kızıl Tilki</title>
+  </programme>
+  <programme start="20261228075500 +0300" stop="20261228082000 +0300" channel="trtbelgesel.tr">
+    <title>Ve Bir Yeni Ömür</title>
+  </programme>
+  <programme start="20261228082000 +0300" stop="20261228085500 +0300" channel="trtbelgesel.tr">
+    <title>Yok Olmadan Keşfet</title>
+  </programme>
+  <programme start="20261228085500 +0300" stop="20261228095500 +0300" channel="trtbelgesel.tr">
+    <title>Bir Zamanlar İnek</title>
+  </programme>
+  <programme start="20261228095500 +0300" stop="20261228105000 +0300" channel="trtbelgesel.tr">
+    <title>Köpek Balıkları</title>
+  </programme>
+  <programme start="20261228105000 +0300" stop="20261228114000 +0300" channel="trtbelgesel.tr">
+    <title>Fillerin Sırları</title>
+  </programme>
+  <programme start="20261228114000 +0300" stop="20261228123500 +0300" channel="trtbelgesel.tr">
+    <title>Doğa Tarihi : Doğanın Mucize Yetimleri</title>
+  </programme>
+  <programme start="20261228123500 +0300" stop="20261228130500 +0300" channel="trtbelgesel.tr">
+    <title>Evvel Zaman Tarifleri</title>
+  </programme>
+  <programme start="20261228130500 +0300" stop="20261228140500 +0300" channel="trtbelgesel.tr">
+    <title>Hanedan 2.Sezon</title>
+  </programme>
+  <programme start="20261228140500 +0300" stop="20261228143500 +0300" channel="trtbelgesel.tr">
+    <title>Hasat Vakti</title>
+  </programme>
+  <programme start="20261228143500 +0300" stop="20261228152500 +0300" channel="trtbelgesel.tr">
+    <title>Ulusal Parklar</title>
+  </programme>
+  <programme start="20261228152500 +0300" stop="20261228163500 +0300" channel="trtbelgesel.tr">
+    <title>Şehirden Uzakta</title>
+  </programme>
+  <programme start="20261228163500 +0300" stop="20261228173000 +0300" channel="trtbelgesel.tr">
+    <title>Megeti-Afrika'nın Kayıp Kurdu</title>
+  </programme>
+  <programme start="20261228173000 +0300" stop="20261228183500 +0300" channel="trtbelgesel.tr">
+    <title>Ailenin Yeni Üyesi</title>
+  </programme>
+  <programme start="20261228183500 +0300" stop="20261228193000 +0300" channel="trtbelgesel.tr">
+    <title>Doğa Tarihi : Doğanın Mucize Yetimleri</title>
+  </programme>
+  <programme start="20261228193000 +0300" stop="20261228203000 +0300" channel="trtbelgesel.tr">
+    <title>Renkler Ormanı</title>
+  </programme>
+  <programme start="20261228203000 +0300" stop="20261228210000 +0300" channel="trtbelgesel.tr">
+    <title>Bir Tariften Fazlası</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228214500 +0300" channel="trtbelgesel.tr">
+    <title>Korkma: Destan Yaz</title>
+  </programme>
+  <programme start="20261228214500 +0300" stop="20261228224500 +0300" channel="trtbelgesel.tr">
+    <title>Köpek Balıkları</title>
+  </programme>
+  <programme start="20261228224500 +0300" stop="20261228233500 +0300" channel="trtbelgesel.tr">
+    <title>Ulusal Parklar</title>
+  </programme>
+  <programme start="20261228233500 +0300" stop="20261229000500 +0300" channel="trtbelgesel.tr">
+    <title>Şehirden Uzakta</title>
+  </programme>
+  <programme start="20261228001500 +0300" stop="20261228003500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Maysa ve Bulut"</title>
+  </programme>
+  <programme start="20261228003500 +0300" stop="20261228010000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Aslan"</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228011000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Elif ve Arkadaşları"</title>
+  </programme>
+  <programme start="20261228011000 +0300" stop="20261228012500 +0300" channel="trtcocuk.tr">
+    <title>Haberin Olsun</title>
+  </programme>
+  <programme start="20261228012500 +0300" stop="20261228015000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Doru"</title>
+  </programme>
+  <programme start="20261228015000 +0300" stop="20261228020500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Kaptan Pengu Ve Arkadaşları"</title>
+  </programme>
+  <programme start="20261228020500 +0300" stop="20261228023000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Ege İle Gaga"</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228025500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Z Takımı"</title>
+  </programme>
+  <programme start="20261228025500 +0300" stop="20261228032000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Kehribar ile Boncuk"</title>
+  </programme>
+  <programme start="20261228032000 +0300" stop="20261228034500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Aslan"</title>
+  </programme>
+  <programme start="20261228034500 +0300" stop="20261228041000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Doru"</title>
+  </programme>
+  <programme start="20261228041000 +0300" stop="20261228043500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Elif ve Arkadaşları"</title>
+  </programme>
+  <programme start="20261228043500 +0300" stop="20261228050000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Maysa ve Bulut"</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228052500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Nasreddin Hoca Zaman Yolcusu"</title>
+  </programme>
+  <programme start="20261228052500 +0300" stop="20261228055000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Kare"</title>
+  </programme>
+  <programme start="20261228055000 +0300" stop="20261228060500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Kaptan Pengu Ve Arkadaşları"</title>
+  </programme>
+  <programme start="20261228060500 +0300" stop="20261228062700 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "İbi"</title>
+  </programme>
+  <programme start="20261228062700 +0300" stop="20261228063000 +0300" channel="trtcocuk.tr">
+    <title>İstiklal Marşı</title>
+  </programme>
+  <programme start="20261228063000 +0300" stop="20261228065500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Eymen ile Çimen"</title>
+  </programme>
+  <programme start="20261228065500 +0300" stop="20261228072000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Ege İle Gaga"</title>
+  </programme>
+  <programme start="20261228072000 +0300" stop="20261228073000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "El Feneri"</title>
+  </programme>
+  <programme start="20261228073000 +0300" stop="20261228075500 +0300" channel="trtcocuk.tr">
+    <title>ÇocukÇUF</title>
+  </programme>
+  <programme start="20261228075500 +0300" stop="20261228080500 +0300" channel="trtcocuk.tr">
+    <title>Kukla Stüdyosu</title>
+  </programme>
+  <programme start="20261228080500 +0300" stop="20261228082000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Süper Tavşan"</title>
+  </programme>
+  <programme start="20261228082000 +0300" stop="20261228083000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Trafik Tayfa"</title>
+  </programme>
+  <programme start="20261228083000 +0300" stop="20261228085500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Kaptan Pengu Ve Arkadaşları"</title>
+  </programme>
+  <programme start="20261228085500 +0300" stop="20261228090500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Niloya"</title>
+  </programme>
+  <programme start="20261228090500 +0300" stop="20261228093000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Belle Ve Sebastian"</title>
+  </programme>
+  <programme start="20261228093000 +0300" stop="20261228095500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "İbi"</title>
+  </programme>
+  <programme start="20261228095500 +0300" stop="20261228100500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Katuri"</title>
+  </programme>
+  <programme start="20261228100500 +0300" stop="20261228102000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Bing"</title>
+  </programme>
+  <programme start="20261228102000 +0300" stop="20261228103000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Tuhafiye"</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228114500 +0300" channel="trtcocuk.tr">
+    <title>Sinema ''Bay Kurbağa''</title>
+  </programme>
+  <programme start="20261228114500 +0300" stop="20261228115500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Elif ve Arkadaşları"</title>
+  </programme>
+  <programme start="20261228115500 +0300" stop="20261228122000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Maysa ve Bulut"</title>
+  </programme>
+  <programme start="20261228122000 +0300" stop="20261228124500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Heidi"</title>
+  </programme>
+  <programme start="20261228124500 +0300" stop="20261228131000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "İbi"</title>
+  </programme>
+  <programme start="20261228131000 +0300" stop="20261228133000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "İbi"</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228135500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Nils ve Uçan Kaz</title>
+  </programme>
+  <programme start="20261228135500 +0300" stop="20261228142000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Nasreddin Hoca Zaman Yolcusu"</title>
+  </programme>
+  <programme start="20261228142000 +0300" stop="20261228143500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Bay Do'nun Müzik Sınıfı"</title>
+  </programme>
+  <programme start="20261228143500 +0300" stop="20261228150000 +0300" channel="trtcocuk.tr">
+    <title>Köstebekgiller</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228151500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Anadolu Rock"</title>
+  </programme>
+  <programme start="20261228151500 +0300" stop="20261228153000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Kertenkele"</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228160000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Rafadan Tayfa"</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228162500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Belle Ve Sebastian"</title>
+  </programme>
+  <programme start="20261228162500 +0300" stop="20261228163500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Z Takımı"</title>
+  </programme>
+  <programme start="20261228163500 +0300" stop="20261228165000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Dijital Tayfa"</title>
+  </programme>
+  <programme start="20261228165000 +0300" stop="20261228171500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "İbi"</title>
+  </programme>
+  <programme start="20261228171500 +0300" stop="20261228173000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Ege İle Gaga"</title>
+  </programme>
+  <programme start="20261228173000 +0300" stop="20261228174000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Ege İle Gaga"</title>
+  </programme>
+  <programme start="20261228174000 +0300" stop="20261228180500 +0300" channel="trtcocuk.tr">
+    <title>Formulato</title>
+  </programme>
+  <programme start="20261228180500 +0300" stop="20261228183000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Belle Ve Sebastian"</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228185500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Heidi"</title>
+  </programme>
+  <programme start="20261228185500 +0300" stop="20261228191000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Anadolu Rock"</title>
+  </programme>
+  <programme start="20261228191000 +0300" stop="20261228192000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "O İş Bende"</title>
+  </programme>
+  <programme start="20261228192000 +0300" stop="20261228195000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Rafadan Tayfa"</title>
+  </programme>
+  <programme start="20261228195000 +0300" stop="20261228200500 +0300" channel="trtcocuk.tr">
+    <title>Haberin Olsun</title>
+  </programme>
+  <programme start="20261228200500 +0300" stop="20261228203000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Nils ve Uçan Kaz</title>
+  </programme>
+  <programme start="20261228203000 +0300" stop="20261228205500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Belle Ve Sebastian"</title>
+  </programme>
+  <programme start="20261228205500 +0300" stop="20261228212000 +0300" channel="trtcocuk.tr">
+    <title>Tuhaf İşler Takımı</title>
+  </programme>
+  <programme start="20261228212000 +0300" stop="20261228214500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Dennis Ve Gnasher"</title>
+  </programme>
+  <programme start="20261228214500 +0300" stop="20261228221000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Heidi"</title>
+  </programme>
+  <programme start="20261228221000 +0300" stop="20261228223500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Kehribar ile Boncuk"</title>
+  </programme>
+  <programme start="20261228223500 +0300" stop="20261228230000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Rafadan Tayfa"</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228232500 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Babamın Gölgesi 1918"</title>
+  </programme>
+  <programme start="20261228232500 +0300" stop="20261228235000 +0300" channel="trtcocuk.tr">
+    <title>Çizgi Film "Nasreddin Hoca Zaman Yolcusu"</title>
+  </programme>
+  <programme start="20261228235000 +0300" stop="20261229002000 +0300" channel="trtcocuk.tr">
+    <title>Sürpriz Kutusu</title>
+  </programme>
+  <programme start="20261228001000 +0300" stop="20261228003500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Şef Lina</title>
+  </programme>
+  <programme start="20261228003500 +0300" stop="20261228010500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Meraklı Hafiye</title>
+  </programme>
+  <programme start="20261228010500 +0300" stop="20261228011500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Kara İle Keçe</title>
+  </programme>
+  <programme start="20261228011500 +0300" stop="20261228014000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Heybeli Tiyatro</title>
+  </programme>
+  <programme start="20261228014000 +0300" stop="20261228020500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Dikkat Balonu</title>
+  </programme>
+  <programme start="20261228020500 +0300" stop="20261228022000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Yumurcalı</title>
+  </programme>
+  <programme start="20261228022000 +0300" stop="20261228024500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Mercanya</title>
+  </programme>
+  <programme start="20261228024500 +0300" stop="20261228030500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Şeker Hoca</title>
+  </programme>
+  <programme start="20261228030500 +0300" stop="20261228031500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Temel'den Öğreniyorum</title>
+  </programme>
+  <programme start="20261228031500 +0300" stop="20261228033000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Sevimli Sabahlar</title>
+  </programme>
+  <programme start="20261228033000 +0300" stop="20261228035500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Fülfül Hac Yolunda</title>
+  </programme>
+  <programme start="20261228035500 +0300" stop="20261228042000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Küçük Hafız Emin</title>
+  </programme>
+  <programme start="20261228042000 +0300" stop="20261228042500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Ayrı Telden</title>
+  </programme>
+  <programme start="20261228042500 +0300" stop="20261228045000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Aylabera</title>
+  </programme>
+  <programme start="20261228045000 +0300" stop="20261228050000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Mimikolar</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228051000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Zekice İşler</title>
+  </programme>
+  <programme start="20261228051000 +0300" stop="20261228053500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Gezgin Çelebi (Semavi'nin Sırrı)</title>
+  </programme>
+  <programme start="20261228053500 +0300" stop="20261228054500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Duyarlı Tilki</title>
+  </programme>
+  <programme start="20261228054500 +0300" stop="20261228055500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Gugular</title>
+  </programme>
+  <programme start="20261228055500 +0300" stop="20261228061500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Miş Mış</title>
+  </programme>
+  <programme start="20261228061500 +0300" stop="20261228062700 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Bilgili Naci</title>
+  </programme>
+  <programme start="20261228062700 +0300" stop="20261228063000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>İstiklal Marşı Çocuk</title>
+  </programme>
+  <programme start="20261228063000 +0300" stop="20261228070000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Meraklı Hafiye</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228071000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Kara İle Keçe</title>
+  </programme>
+  <programme start="20261228071000 +0300" stop="20261228072500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Sevimli Sabahlar</title>
+  </programme>
+  <programme start="20261228072500 +0300" stop="20261228075000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Heybeli Tiyatro</title>
+  </programme>
+  <programme start="20261228075000 +0300" stop="20261228081500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Dikkat Balonu</title>
+  </programme>
+  <programme start="20261228081500 +0300" stop="20261228083000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Yumurcalı</title>
+  </programme>
+  <programme start="20261228083000 +0300" stop="20261228085500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Mercanya</title>
+  </programme>
+  <programme start="20261228085500 +0300" stop="20261228091500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Şeker Hoca</title>
+  </programme>
+  <programme start="20261228091500 +0300" stop="20261228092500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Temel'den Öğreniyorum</title>
+  </programme>
+  <programme start="20261228092500 +0300" stop="20261228094000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Sevimli Sabahlar</title>
+  </programme>
+  <programme start="20261228094000 +0300" stop="20261228100500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Hay Hak</title>
+  </programme>
+  <programme start="20261228100500 +0300" stop="20261228103000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Fülfül Hac Yolunda</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228105500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Küçük Hafız Emin</title>
+  </programme>
+  <programme start="20261228105500 +0300" stop="20261228110000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Ayrı Telden</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228112500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Aylabera</title>
+  </programme>
+  <programme start="20261228112500 +0300" stop="20261228113500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Mimikolar</title>
+  </programme>
+  <programme start="20261228113500 +0300" stop="20261228114500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Zekice İşler</title>
+  </programme>
+  <programme start="20261228114500 +0300" stop="20261228121000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Gezgin Çelebi (Semavi'nin Sırrı)</title>
+  </programme>
+  <programme start="20261228121000 +0300" stop="20261228122000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Duyarlı Tilki</title>
+  </programme>
+  <programme start="20261228122000 +0300" stop="20261228123000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Gugular</title>
+  </programme>
+  <programme start="20261228123000 +0300" stop="20261228124000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Bilgili Naci</title>
+  </programme>
+  <programme start="20261228124000 +0300" stop="20261228130000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Miş Mış</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228132500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Geri Dön Çufi</title>
+  </programme>
+  <programme start="20261228132500 +0300" stop="20261228134500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Benim Adım Mucize</title>
+  </programme>
+  <programme start="20261228134500 +0300" stop="20261228140000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>7 Kıtadan İyilik Habercileri</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228142000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Galip Mülayim</title>
+  </programme>
+  <programme start="20261228142000 +0300" stop="20261228143500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Yıldızlar Gibi</title>
+  </programme>
+  <programme start="20261228143500 +0300" stop="20261228150000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Cümbür Cemaat (Kamptayız)</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228151500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Oyun Dolu</title>
+  </programme>
+  <programme start="20261228151500 +0300" stop="20261228152500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Düş Fırçası</title>
+  </programme>
+  <programme start="20261228152500 +0300" stop="20261228155000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Şef Lina</title>
+  </programme>
+  <programme start="20261228155000 +0300" stop="20261228161500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Meraklı Hafiye</title>
+  </programme>
+  <programme start="20261228161500 +0300" stop="20261228162500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Kara İle Keçe</title>
+  </programme>
+  <programme start="20261228162500 +0300" stop="20261228165000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Heybeli Tiyatro</title>
+  </programme>
+  <programme start="20261228165000 +0300" stop="20261228171500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Dikkat Balonu</title>
+  </programme>
+  <programme start="20261228171500 +0300" stop="20261228173000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Yumurcalı</title>
+  </programme>
+  <programme start="20261228173000 +0300" stop="20261228175500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Mercanya</title>
+  </programme>
+  <programme start="20261228175500 +0300" stop="20261228181500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Şeker Hoca</title>
+  </programme>
+  <programme start="20261228181500 +0300" stop="20261228182500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Temel'den Öğreniyorum</title>
+  </programme>
+  <programme start="20261228182500 +0300" stop="20261228185000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Hay Hak</title>
+  </programme>
+  <programme start="20261228185000 +0300" stop="20261228191500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Fülfül Hac Yolunda</title>
+  </programme>
+  <programme start="20261228191500 +0300" stop="20261228194000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Küçük Hafız Emin</title>
+  </programme>
+  <programme start="20261228194000 +0300" stop="20261228194500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Ayrı Telden</title>
+  </programme>
+  <programme start="20261228194500 +0300" stop="20261228201000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Aylabera</title>
+  </programme>
+  <programme start="20261228201000 +0300" stop="20261228202000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Mimikolar</title>
+  </programme>
+  <programme start="20261228202000 +0300" stop="20261228203000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Zekice İşler</title>
+  </programme>
+  <programme start="20261228203000 +0300" stop="20261228205500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Gezgin Çelebi (Semavi'nin Sırrı)</title>
+  </programme>
+  <programme start="20261228205500 +0300" stop="20261228210500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Duyarlı Tilki</title>
+  </programme>
+  <programme start="20261228210500 +0300" stop="20261228211500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Gugular</title>
+  </programme>
+  <programme start="20261228211500 +0300" stop="20261228212500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Bilgili Naci</title>
+  </programme>
+  <programme start="20261228212500 +0300" stop="20261228214500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Miş Mış</title>
+  </programme>
+  <programme start="20261228214500 +0300" stop="20261228215500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Düş Fırçası</title>
+  </programme>
+  <programme start="20261228215500 +0300" stop="20261228222000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Geri Dön Çufi</title>
+  </programme>
+  <programme start="20261228222000 +0300" stop="20261228224000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Benim Adım Mucize</title>
+  </programme>
+  <programme start="20261228224000 +0300" stop="20261228225500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>7 Kıtadan İyilik Habercileri</title>
+  </programme>
+  <programme start="20261228225500 +0300" stop="20261228231500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Galip Mülayim</title>
+  </programme>
+  <programme start="20261228231500 +0300" stop="20261228233000 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Yıldızlar Gibi</title>
+  </programme>
+  <programme start="20261228233000 +0300" stop="20261228235500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Cümbür Cemaat (Kamptayız)</title>
+  </programme>
+  <programme start="20261228235500 +0300" stop="20261229002500 +0300" channel="trtdiyanetcocuk.tr">
+    <title>Oyun Dolu</title>
+  </programme>
+  <programme start="20261228001500 +0300" stop="20261228003000 +0300" channel="trtgenc.tr">
+    <title>Yayınıma Hoş Geldiniz</title>
+  </programme>
+  <programme start="20261228003000 +0300" stop="20261228004000 +0300" channel="trtgenc.tr">
+    <title>Peki Ne İşe Yarar?</title>
+  </programme>
+  <programme start="20261228004000 +0300" stop="20261228004500 +0300" channel="trtgenc.tr">
+    <title>Dijital Dünya "Citizen Code"</title>
+  </programme>
+  <programme start="20261228004500 +0300" stop="20261228010000 +0300" channel="trtgenc.tr">
+    <title>Hadi Sen De Yap</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228011500 +0300" channel="trtgenc.tr">
+    <title>Bilim Avcıları "Full Proof"</title>
+  </programme>
+  <programme start="20261228011500 +0300" stop="20261228013000 +0300" channel="trtgenc.tr">
+    <title>Z Tarımı</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228014500 +0300" channel="trtgenc.tr">
+    <title>Dr. Biyoloji İle Biyokod</title>
+  </programme>
+  <programme start="20261228014500 +0300" stop="20261228015500 +0300" channel="trtgenc.tr">
+    <title>Alper Gezeravcı Gençlerle</title>
+  </programme>
+  <programme start="20261228015500 +0300" stop="20261228020000 +0300" channel="trtgenc.tr">
+    <title>Gerçeğin Yansımaları</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228022000 +0300" channel="trtgenc.tr">
+    <title>Gençliğimin Merkezi</title>
+  </programme>
+  <programme start="20261228022000 +0300" stop="20261228022500 +0300" channel="trtgenc.tr">
+    <title>Handico</title>
+  </programme>
+  <programme start="20261228022500 +0300" stop="20261228024500 +0300" channel="trtgenc.tr">
+    <title>Lezzet Kapışması</title>
+  </programme>
+  <programme start="20261228024500 +0300" stop="20261228025500 +0300" channel="trtgenc.tr">
+    <title>Edep Sen Ne Güzel Şeysin</title>
+  </programme>
+  <programme start="20261228025500 +0300" stop="20261228030000 +0300" channel="trtgenc.tr">
+    <title>Doğada 1 Dakika</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228032000 +0300" channel="trtgenc.tr">
+    <title>Sanata Dönüştür</title>
+  </programme>
+  <programme start="20261228032000 +0300" stop="20261228034000 +0300" channel="trtgenc.tr">
+    <title>Limon Sarısı</title>
+  </programme>
+  <programme start="20261228034000 +0300" stop="20261228035000 +0300" channel="trtgenc.tr">
+    <title>Peki Ne İşe Yarar?</title>
+  </programme>
+  <programme start="20261228035000 +0300" stop="20261228035500 +0300" channel="trtgenc.tr">
+    <title>Resmin Süper Kısa Hikayesi</title>
+  </programme>
+  <programme start="20261228035500 +0300" stop="20261228041000 +0300" channel="trtgenc.tr">
+    <title>Hadi Sen De Yap</title>
+  </programme>
+  <programme start="20261228041000 +0300" stop="20261228041500 +0300" channel="trtgenc.tr">
+    <title>Gerçeğin Yansımaları</title>
+  </programme>
+  <programme start="20261228041500 +0300" stop="20261228043000 +0300" channel="trtgenc.tr">
+    <title>Günlük Hayatta İngilizce</title>
+  </programme>
+  <programme start="20261228043000 +0300" stop="20261228044500 +0300" channel="trtgenc.tr">
+    <title>Bilen Var Mı?</title>
+  </programme>
+  <programme start="20261228044500 +0300" stop="20261228051500 +0300" channel="trtgenc.tr">
+    <title>Doğanay Vahşi Doğada</title>
+  </programme>
+  <programme start="20261228051500 +0300" stop="20261228053500 +0300" channel="trtgenc.tr">
+    <title>Yırtıcının İzinde</title>
+  </programme>
+  <programme start="20261228053500 +0300" stop="20261228054500 +0300" channel="trtgenc.tr">
+    <title>Asitmen Çözer</title>
+  </programme>
+  <programme start="20261228054500 +0300" stop="20261228060500 +0300" channel="trtgenc.tr">
+    <title>Sinan Akkol İle Tekno Mola</title>
+  </programme>
+  <programme start="20261228060500 +0300" stop="20261228061500 +0300" channel="trtgenc.tr">
+    <title>Bilimin Öncüleri</title>
+  </programme>
+  <programme start="20261228061500 +0300" stop="20261228063500 +0300" channel="trtgenc.tr">
+    <title>Buraların Meraklısı</title>
+  </programme>
+  <programme start="20261228063500 +0300" stop="20261228064500 +0300" channel="trtgenc.tr">
+    <title>Edebiyat Arası</title>
+  </programme>
+  <programme start="20261228064500 +0300" stop="20261228065500 +0300" channel="trtgenc.tr">
+    <title>Edep Sen Ne Güzel Şeysin</title>
+  </programme>
+  <programme start="20261228065500 +0300" stop="20261228070000 +0300" channel="trtgenc.tr">
+    <title>Doğada 1 Dakika</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228071500 +0300" channel="trtgenc.tr">
+    <title>Yayınıma Hoş Geldiniz</title>
+  </programme>
+  <programme start="20261228071500 +0300" stop="20261228072500 +0300" channel="trtgenc.tr">
+    <title>Peki Ne İşe Yarar?</title>
+  </programme>
+  <programme start="20261228072500 +0300" stop="20261228073000 +0300" channel="trtgenc.tr">
+    <title>Hikayesi Var</title>
+  </programme>
+  <programme start="20261228073000 +0300" stop="20261228074500 +0300" channel="trtgenc.tr">
+    <title>Hadi Sen De Yap</title>
+  </programme>
+  <programme start="20261228074500 +0300" stop="20261228080000 +0300" channel="trtgenc.tr">
+    <title>Bilim Avcıları "Full Proof"</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228081500 +0300" channel="trtgenc.tr">
+    <title>Z Tarımı</title>
+  </programme>
+  <programme start="20261228081500 +0300" stop="20261228083000 +0300" channel="trtgenc.tr">
+    <title>Dr. Biyoloji İle Biyokod</title>
+  </programme>
+  <programme start="20261228083000 +0300" stop="20261228084500 +0300" channel="trtgenc.tr">
+    <title>Kahraman Anadolu</title>
+  </programme>
+  <programme start="20261228084500 +0300" stop="20261228090500 +0300" channel="trtgenc.tr">
+    <title>Gençliğimin Merkezi</title>
+  </programme>
+  <programme start="20261228090500 +0300" stop="20261228091000 +0300" channel="trtgenc.tr">
+    <title>Handico</title>
+  </programme>
+  <programme start="20261228091000 +0300" stop="20261228093000 +0300" channel="trtgenc.tr">
+    <title>Lezzet Kapışması</title>
+  </programme>
+  <programme start="20261228093000 +0300" stop="20261228104500 +0300" channel="trtgenc.tr">
+    <title>Yabancı Sinema: "Pişiriciler"</title>
+  </programme>
+  <programme start="20261228104500 +0300" stop="20261228110000 +0300" channel="trtgenc.tr">
+    <title>Benim Hobim</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228111500 +0300" channel="trtgenc.tr">
+    <title>Günlük Hayatta İngilizce</title>
+  </programme>
+  <programme start="20261228111500 +0300" stop="20261228113000 +0300" channel="trtgenc.tr">
+    <title>Bilen Var Mı?</title>
+  </programme>
+  <programme start="20261228113000 +0300" stop="20261228120000 +0300" channel="trtgenc.tr">
+    <title>Doğanay Vahşi Doğada</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228122000 +0300" channel="trtgenc.tr">
+    <title>Yırtıcının İzinde</title>
+  </programme>
+  <programme start="20261228122000 +0300" stop="20261228123000 +0300" channel="trtgenc.tr">
+    <title>Edep Sen Ne Güzel Şeysin</title>
+  </programme>
+  <programme start="20261228123000 +0300" stop="20261228125000 +0300" channel="trtgenc.tr">
+    <title>Sinan Akkol İle Tekno Mola</title>
+  </programme>
+  <programme start="20261228125000 +0300" stop="20261228130000 +0300" channel="trtgenc.tr">
+    <title>Bilimin Öncüleri</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228132000 +0300" channel="trtgenc.tr">
+    <title>Buraların Meraklısı</title>
+  </programme>
+  <programme start="20261228132000 +0300" stop="20261228133000 +0300" channel="trtgenc.tr">
+    <title>Edebiyat Arası</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228135000 +0300" channel="trtgenc.tr">
+    <title>Sanata Dönüştür</title>
+  </programme>
+  <programme start="20261228135000 +0300" stop="20261228140000 +0300" channel="trtgenc.tr">
+    <title>Yapabilirsin</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228142000 +0300" channel="trtgenc.tr">
+    <title>Mesleğini Keşfet</title>
+  </programme>
+  <programme start="20261228142000 +0300" stop="20261228142500 +0300" channel="trtgenc.tr">
+    <title>Resmin Süper Kısa Hikayesi</title>
+  </programme>
+  <programme start="20261228142500 +0300" stop="20261228144000 +0300" channel="trtgenc.tr">
+    <title>İtinayla Yenilenir</title>
+  </programme>
+  <programme start="20261228144000 +0300" stop="20261228145500 +0300" channel="trtgenc.tr">
+    <title>Yaspe Görevimiz Deney</title>
+  </programme>
+  <programme start="20261228145500 +0300" stop="20261228151500 +0300" channel="trtgenc.tr">
+    <title>Lezzet Kapışması</title>
+  </programme>
+  <programme start="20261228151500 +0300" stop="20261228152500 +0300" channel="trtgenc.tr">
+    <title>Kelime Avcısı</title>
+  </programme>
+  <programme start="20261228152500 +0300" stop="20261228154500 +0300" channel="trtgenc.tr">
+    <title>Geçmişe Bir Bilet</title>
+  </programme>
+  <programme start="20261228154500 +0300" stop="20261228155500 +0300" channel="trtgenc.tr">
+    <title>Kumda Yükselenler</title>
+  </programme>
+  <programme start="20261228155500 +0300" stop="20261228160500 +0300" channel="trtgenc.tr">
+    <title>Hadi Sen De Yap</title>
+  </programme>
+  <programme start="20261228160500 +0300" stop="20261228162000 +0300" channel="trtgenc.tr">
+    <title>Farklı Kafalar</title>
+  </programme>
+  <programme start="20261228162000 +0300" stop="20261228164000 +0300" channel="trtgenc.tr">
+    <title>Beynin Gizli Şifreleri</title>
+  </programme>
+  <programme start="20261228164000 +0300" stop="20261228170000 +0300" channel="trtgenc.tr">
+    <title>Mucitler Kulübü</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228172000 +0300" channel="trtgenc.tr">
+    <title>Sinan Akkol İle Tekno Mola</title>
+  </programme>
+  <programme start="20261228172000 +0300" stop="20261228173500 +0300" channel="trtgenc.tr">
+    <title>Bilen Var Mı?</title>
+  </programme>
+  <programme start="20261228173500 +0300" stop="20261228182000 +0300" channel="trtgenc.tr">
+    <title>Ya Kralsın Ya Viral</title>
+  </programme>
+  <programme start="20261228182000 +0300" stop="20261228191500 +0300" channel="trtgenc.tr">
+    <title>Rotanı Oluştur</title>
+  </programme>
+  <programme start="20261228191500 +0300" stop="20261228193000 +0300" channel="trtgenc.tr">
+    <title>Yeğenim Mutfakta</title>
+  </programme>
+  <programme start="20261228193000 +0300" stop="20261228195000 +0300" channel="trtgenc.tr">
+    <title>Mesleğini Keşfet</title>
+  </programme>
+  <programme start="20261228195000 +0300" stop="20261228201000 +0300" channel="trtgenc.tr">
+    <title>Aklımı Kurcalayanlar</title>
+  </programme>
+  <programme start="20261228201000 +0300" stop="20261228202500 +0300" channel="trtgenc.tr">
+    <title>Astro Rota</title>
+  </programme>
+  <programme start="20261228202500 +0300" stop="20261228204500 +0300" channel="trtgenc.tr">
+    <title>Her Şeyin Bilimi</title>
+  </programme>
+  <programme start="20261228204500 +0300" stop="20261228210000 +0300" channel="trtgenc.tr">
+    <title>Farklı Kafalar</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="trtgenc.tr">
+    <title>Doğanay Vahşi Doğada</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228215500 +0300" channel="trtgenc.tr">
+    <title>Keşfet Ve Çek</title>
+  </programme>
+  <programme start="20261228215500 +0300" stop="20261228220000 +0300" channel="trtgenc.tr">
+    <title>Doğada 1 Dakika</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228222500 +0300" channel="trtgenc.tr">
+    <title>Cenk ve Erdem ile Bu da Kim?</title>
+  </programme>
+  <programme start="20261228222500 +0300" stop="20261228223000 +0300" channel="trtgenc.tr">
+    <title>Dijital Dünya "Citizen Code"</title>
+  </programme>
+  <programme start="20261228223000 +0300" stop="20261228232500 +0300" channel="trtgenc.tr">
+    <title>Bir Fikrin Mi Var?</title>
+  </programme>
+  <programme start="20261228232500 +0300" stop="20261228233500 +0300" channel="trtgenc.tr">
+    <title>Asitmen Çözer</title>
+  </programme>
+  <programme start="20261228233500 +0300" stop="20261228234000 +0300" channel="trtgenc.tr">
+    <title>Gerçeğin Yansımaları</title>
+  </programme>
+  <programme start="20261228234000 +0300" stop="20261229001000 +0300" channel="trtgenc.tr">
+    <title>Kafanı Takma</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228005000 +0300" channel="trthaber.tr">
+    <title>Haber 24</title>
+  </programme>
+  <programme start="20261228005000 +0300" stop="20261228005500 +0300" channel="trthaber.tr">
+    <title>Almanak 2026</title>
+  </programme>
+  <programme start="20261228005500 +0300" stop="20261228010000 +0300" channel="trthaber.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228020000 +0300" channel="trthaber.tr">
+    <title>Haber 01</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228025500 +0300" channel="trthaber.tr">
+    <title>Ömür Dediğin</title>
+  </programme>
+  <programme start="20261228025500 +0300" stop="20261228030000 +0300" channel="trthaber.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228035500 +0300" channel="trthaber.tr">
+    <title>Haber 03</title>
+  </programme>
+  <programme start="20261228035500 +0300" stop="20261228040000 +0300" channel="trthaber.tr">
+    <title>Almanak 2026</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228044000 +0300" channel="trthaber.tr">
+    <title>Haber 04</title>
+  </programme>
+  <programme start="20261228044000 +0300" stop="20261228045500 +0300" channel="trthaber.tr">
+    <title>İşte Bu Benim Hikayem</title>
+  </programme>
+  <programme start="20261228045500 +0300" stop="20261228050000 +0300" channel="trthaber.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228055500 +0300" channel="trthaber.tr">
+    <title>Haber 05</title>
+  </programme>
+  <programme start="20261228055500 +0300" stop="20261228060000 +0300" channel="trthaber.tr">
+    <title>Almanak 2026</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228065500 +0300" channel="trthaber.tr">
+    <title>Haber 06</title>
+  </programme>
+  <programme start="20261228065500 +0300" stop="20261228070000 +0300" channel="trthaber.tr">
+    <title>Almanak 2026</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228095500 +0300" channel="trthaber.tr">
+    <title>Günaydın Hafta Sonu</title>
+  </programme>
+  <programme start="20261228095500 +0300" stop="20261228100000 +0300" channel="trthaber.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228105500 +0300" channel="trthaber.tr">
+    <title>Haber 10</title>
+  </programme>
+  <programme start="20261228105500 +0300" stop="20261228110000 +0300" channel="trthaber.tr">
+    <title>Almanak 2026</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228120000 +0300" channel="trthaber.tr">
+    <title>Haber 11</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228125500 +0300" channel="trthaber.tr">
+    <title>Haber 12</title>
+  </programme>
+  <programme start="20261228125500 +0300" stop="20261228130000 +0300" channel="trthaber.tr">
+    <title>Almanak 2026</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228135500 +0300" channel="trthaber.tr">
+    <title>Haber 13</title>
+  </programme>
+  <programme start="20261228135500 +0300" stop="20261228140000 +0300" channel="trthaber.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228144000 +0300" channel="trthaber.tr">
+    <title>Haber 14</title>
+  </programme>
+  <programme start="20261228144000 +0300" stop="20261228150000 +0300" channel="trthaber.tr">
+    <title>İşte Bu Benim Hikayem</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228155500 +0300" channel="trthaber.tr">
+    <title>Haber 15</title>
+  </programme>
+  <programme start="20261228155500 +0300" stop="20261228160000 +0300" channel="trthaber.tr">
+    <title>Almanak 2026</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228170000 +0300" channel="trthaber.tr">
+    <title>Haber 16</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228175000 +0300" channel="trthaber.tr">
+    <title>Haber 17</title>
+  </programme>
+  <programme start="20261228175000 +0300" stop="20261228175500 +0300" channel="trthaber.tr">
+    <title>Almanak 2026</title>
+  </programme>
+  <programme start="20261228175500 +0300" stop="20261228180000 +0300" channel="trthaber.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228190000 +0300" channel="trthaber.tr">
+    <title>Haber 18</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228200000 +0300" channel="trthaber.tr">
+    <title>Haber 19</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228210000 +0300" channel="trthaber.tr">
+    <title>Ana Haber 20</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228230000 +0300" channel="trthaber.tr">
+    <title>Odak Gündem</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="trthaber.tr">
+    <title>Dünya Hali</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228034000 +0300" channel="trtkurdi.tr">
+    <title>Dilden Gönüle</title>
+  </programme>
+  <programme start="20261228034000 +0300" stop="20261228043000 +0300" channel="trtkurdi.tr">
+    <title>Gezelim Görelim</title>
+  </programme>
+  <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="trtkurdi.tr">
+    <title>Fotoğrafçı</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trtkurdi.tr">
+    <title>Kadim Gelenekler</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="trtkurdi.tr">
+    <title>Kuran Dersi</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228070000 +0300" channel="trtkurdi.tr">
+    <title>Hatim</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="trtkurdi.tr">
+    <title>Kürtçe Öğreniyorum Latince</title>
+  </programme>
+  <programme start="20261228073000 +0300" stop="20261228074500 +0300" channel="trtkurdi.tr">
+    <title>Çizgi Dizi " Nasreddin Hoca Zaman Yolcusu "</title>
+  </programme>
+  <programme start="20261228074500 +0300" stop="20261228080000 +0300" channel="trtkurdi.tr">
+    <title>Çizgi Film "Rafadan Tayfa"</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228103000 +0300" channel="trtkurdi.tr">
+    <title>Masumlar Apartmanı</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228110000 +0300" channel="trtkurdi.tr">
+    <title>Belgesel Mehmet Akif ERSOY</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228120000 +0300" channel="trtkurdi.tr">
+    <title>Hafta Sonu</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="trtkurdi.tr">
+    <title>Kadim Gelenekler</title>
+  </programme>
+  <programme start="20261228123000 +0300" stop="20261228134000 +0300" channel="trtkurdi.tr">
+    <title>Kadınlar Yarışıyor</title>
+  </programme>
+  <programme start="20261228134000 +0300" stop="20261228135000 +0300" channel="trtkurdi.tr">
+    <title>Olaylar Ve Öncüler</title>
+  </programme>
+  <programme start="20261228135000 +0300" stop="20261228155000 +0300" channel="trtkurdi.tr">
+    <title>Ozan</title>
+  </programme>
+  <programme start="20261228155000 +0300" stop="20261228170000 +0300" channel="trtkurdi.tr">
+    <title>Türk Sineması "Doru Macera Ormanı"</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228172500 +0300" channel="trtkurdi.tr">
+    <title>Haber Zazaca Haber</title>
+  </programme>
+  <programme start="20261228172500 +0300" stop="20261228182000 +0300" channel="trtkurdi.tr">
+    <title>Gezelim Görelim</title>
+  </programme>
+  <programme start="20261228182000 +0300" stop="20261228190000 +0300" channel="trtkurdi.tr">
+    <title>Her Şey Olabilir</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228200000 +0300" channel="trtkurdi.tr">
+    <title>Haber Ana Haber</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228214000 +0300" channel="trtkurdi.tr">
+    <title>Dilden Gönüle</title>
+  </programme>
+  <programme start="20261228214000 +0300" stop="20261228232000 +0300" channel="trtkurdi.tr">
+    <title>Ev Sineması Kuşağı "Ya Nasip Ya Kısmet"</title>
+  </programme>
+  <programme start="20261228232000 +0300" stop="20261228235000 +0300" channel="trtkurdi.tr">
+    <title>Masumlar Apartmanı</title>
+  </programme>
+  <programme start="20261228003000 +0300" stop="20261228013000 +0300" channel="trtmuzik.tr">
+    <title>Dilhan Akustik</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228021500 +0300" channel="trtmuzik.tr">
+    <title>Aşk ve Ötesi</title>
+  </programme>
+  <programme start="20261228021500 +0300" stop="20261228030000 +0300" channel="trtmuzik.tr">
+    <title>Alplerle Bizim Türküler</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228034500 +0300" channel="trtmuzik.tr">
+    <title>Aranjman</title>
+  </programme>
+  <programme start="20261228034500 +0300" stop="20261228043000 +0300" channel="trtmuzik.tr">
+    <title>Ümit Yılmaz ile Doğaçlama</title>
+  </programme>
+  <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="trtmuzik.tr">
+    <title>Muhammed Yıldırır ile Virtüozite</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228060000 +0300" channel="trtmuzik.tr">
+    <title>Sinan'la Sahnede</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228070000 +0300" channel="trtmuzik.tr">
+    <title>Ezgiler</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228070500 +0300" channel="trtmuzik.tr">
+    <title>İstiklal Marşı</title>
+  </programme>
+  <programme start="20261228070500 +0300" stop="20261228080000 +0300" channel="trtmuzik.tr">
+    <title>Klipark</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228084500 +0300" channel="trtmuzik.tr">
+    <title>Nağmeler</title>
+  </programme>
+  <programme start="20261228084500 +0300" stop="20261228094500 +0300" channel="trtmuzik.tr">
+    <title>Ezgiler</title>
+  </programme>
+  <programme start="20261228094500 +0300" stop="20261228100000 +0300" channel="trtmuzik.tr">
+    <title>Müzik Artı</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228104500 +0300" channel="trtmuzik.tr">
+    <title>Rüzgar Gibi Geçti</title>
+  </programme>
+  <programme start="20261228104500 +0300" stop="20261228111500 +0300" channel="trtmuzik.tr">
+    <title>Müzik Sayfası</title>
+  </programme>
+  <programme start="20261228111500 +0300" stop="20261228120000 +0300" channel="trtmuzik.tr">
+    <title>Alplerle Bizim Türküler</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228124500 +0300" channel="trtmuzik.tr">
+    <title>Ümit Yılmaz ile Doğaçlama</title>
+  </programme>
+  <programme start="20261228124500 +0300" stop="20261228134500 +0300" channel="trtmuzik.tr">
+    <title>Yüz Yüze Akustik</title>
+  </programme>
+  <programme start="20261228134500 +0300" stop="20261228143000 +0300" channel="trtmuzik.tr">
+    <title>Renkler</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228153000 +0300" channel="trtmuzik.tr">
+    <title>Aşk Masalı</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228161500 +0300" channel="trtmuzik.tr">
+    <title>Aranjman</title>
+  </programme>
+  <programme start="20261228161500 +0300" stop="20261228164500 +0300" channel="trtmuzik.tr">
+    <title>Türkiye'yi Dinliyorum</title>
+  </programme>
+  <programme start="20261228164500 +0300" stop="20261228181500 +0300" channel="trtmuzik.tr">
+    <title>100 Yıllık Kayıp Bir Operetin Hikâyesi</title>
+  </programme>
+  <programme start="20261228181500 +0300" stop="20261228184500 +0300" channel="trtmuzik.tr">
+    <title>Muhammed Yıldırır ile Virtüozite</title>
+  </programme>
+  <programme start="20261228184500 +0300" stop="20261228193000 +0300" channel="trtmuzik.tr">
+    <title>Aşk ve Ötesi</title>
+  </programme>
+  <programme start="20261228193000 +0300" stop="20261228200000 +0300" channel="trtmuzik.tr">
+    <title>Nostalji Konserleri "Neşet Ertaş"</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228210000 +0300" channel="trtmuzik.tr">
+    <title>Metin Şentürk ile Gönülden Gönüle</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228220000 +0300" channel="trtmuzik.tr">
+    <title>Sinan'la Sahnede</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228230000 +0300" channel="trtmuzik.tr">
+    <title>Serkan Çağrı Sahnesi</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="trtmuzik.tr">
+    <title>Mânâya Aşina</title>
+  </programme>
+  <programme start="20261228233000 +0300" stop="20261229000000 +0300" channel="trtmuzik.tr">
+    <title>Aşk Masalı</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228010000 +0300" channel="trtspor1.tr">
+    <title>SPOR ARTI</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="trtspor1.tr">
+    <title>GALATASARAY UEFA ŞAMPİYONLAR LİGİ ÖZETLER</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228040000 +0300" channel="trtspor1.tr">
+    <title>MUHABİR SAATİ</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228060000 +0300" channel="trtspor1.tr">
+    <title>UEFA ŞAMPİYONLAR LİGİ ÖZETLER</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228065800 +0300" channel="trtspor1.tr">
+    <title>UEFA AVRUPA LİGİ ÖZETLER</title>
+  </programme>
+  <programme start="20261228065800 +0300" stop="20261228070000 +0300" channel="trtspor1.tr">
+    <title>İstiklal Marşı</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228090000 +0300" channel="trtspor1.tr">
+    <title>UEFA ŞAMPİYONLAR LİGİ ÖZETLER</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="trtspor1.tr">
+    <title>EUROLEAGUE ÖZETLER</title>
+  </programme>
+  <programme start="20261228093000 +0300" stop="20261228103000 +0300" channel="trtspor1.tr">
+    <title>HAFTA SONU MANŞET</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228110000 +0300" channel="trtspor1.tr">
+    <title>KARŞI KARŞIYA</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228120000 +0300" channel="trtspor1.tr">
+    <title>91. BÜYÜK ATATÜRK KOŞUSU</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228133000 +0300" channel="trtspor1.tr">
+    <title>YÜZ YÜZE FUTBOL</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228140000 +0300" channel="trtspor1.tr">
+    <title>ŞEHRİMİN TAKIMLARI</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228160000 +0300" channel="trtspor1.tr">
+    <title>SPOR HAFTASONU</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="trtspor1.tr">
+    <title>FENERBAHÇE UEFA ŞAMPİYONLAR LİGİ ÖZETLER</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228173000 +0300" channel="trtspor1.tr">
+    <title>SPOR BÜLTENİ</title>
+  </programme>
+  <programme start="20261228173000 +0300" stop="20261228180000 +0300" channel="trtspor1.tr">
+    <title>BEŞİKTAŞ UEFA AVRUPA LİGİ ÖZETLER</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228200000 +0300" channel="trtspor1.tr">
+    <title>AKTÜEL FUTBOL</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228210000 +0300" channel="trtspor1.tr">
+    <title>SPOR AKŞAMI</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228233000 +0300" channel="trtspor1.tr">
+    <title>MUHABİR SAATİ</title>
+  </programme>
+  <programme start="20261228233000 +0300" stop="20261229000000 +0300" channel="trtspor1.tr">
+    <title>TRABZONSPOR UEFA AVRUPA KONFERANS LİGİ ÖZETLER</title>
+  </programme>
+  <programme start="20261228003000 +0300" stop="20261228004500 +0300" channel="trtspor2.tr">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261228004500 +0300" stop="20261228024500 +0300" channel="trtspor2.tr">
+    <title>2026-2027 SEZONU SMS GRUP EFELER LİGİ ZİRAAT BANKKART-İSTANBUL GENÇLİK</title>
+  </programme>
+  <programme start="20261228024500 +0300" stop="20261228030000 +0300" channel="trtspor2.tr">
+    <title>Olimpiyat Yıldızları</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228050000 +0300" channel="trtspor2.tr">
+    <title>2026-2027 SEZONU SMS GRUP EFELER LİGİ GALATASARAY MADEŞ MOBİLYA-SPOR TOTO</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228060500 +0300" channel="trtspor2.tr">
+    <title>EL TURCO / TOPRAK RAZGATLIOĞLU</title>
+  </programme>
+  <programme start="20261228060500 +0300" stop="20261228065800 +0300" channel="trtspor2.tr">
+    <title>PEYK SERÜVEN</title>
+  </programme>
+  <programme start="20261228065800 +0300" stop="20261228070000 +0300" channel="trtspor2.tr">
+    <title>İstiklal Marşı</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228071500 +0300" channel="trtspor2.tr">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261228071500 +0300" stop="20261228082000 +0300" channel="trtspor2.tr">
+    <title>EL TURCO / TOPRAK RAZGATLIOĞLU</title>
+  </programme>
+  <programme start="20261228082000 +0300" stop="20261228091500 +0300" channel="trtspor2.tr">
+    <title>PEYK SERÜVEN</title>
+  </programme>
+  <programme start="20261228091500 +0300" stop="20261228093000 +0300" channel="trtspor2.tr">
+    <title>SORMAZSAM OLMAZ</title>
+  </programme>
+  <programme start="20261228093000 +0300" stop="20261228094500 +0300" channel="trtspor2.tr">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261228094500 +0300" stop="20261228101000 +0300" channel="trtspor2.tr">
+    <title>TÜM ZAMANLARIN EN İYİLERİ (THE GOAT)</title>
+  </programme>
+  <programme start="20261228101000 +0300" stop="20261228121000 +0300" channel="trtspor2.tr">
+    <title>2026-2027 SEZONU SMS GRUP EFELER LİGİ ZİRAAT BANKKART-İSTANBUL GENÇLİK</title>
+  </programme>
+  <programme start="20261228121000 +0300" stop="20261228123000 +0300" channel="trtspor2.tr">
+    <title>ADIM ADIM</title>
+  </programme>
+  <programme start="20261228123000 +0300" stop="20261228124500 +0300" channel="trtspor2.tr">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261228124500 +0300" stop="20261228135000 +0300" channel="trtspor2.tr">
+    <title>2026 KIŞ OLİMPİYAT OYUNLARI | BİATLON ERKEKLER 10 KM SPRİNT FİNAL</title>
+  </programme>
+  <programme start="20261228135000 +0300" stop="20261228140000 +0300" channel="trtspor2.tr">
+    <title>Spor Atlası</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228142500 +0300" channel="trtspor2.tr">
+    <title>ALBÜMDEKİ YILDIZLAR</title>
+  </programme>
+  <programme start="20261228142500 +0300" stop="20261228145500 +0300" channel="trtspor2.tr">
+    <title>SPORUN BİLİMİ</title>
+  </programme>
+  <programme start="20261228145500 +0300" stop="20261228180000 +0300" channel="trtspor2.tr">
+    <title>TÜRKİYE GÜREŞ ŞAMPİYONASI</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228181500 +0300" channel="trtspor2.tr">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261228181500 +0300" stop="20261228201500 +0300" channel="trtspor2.tr">
+    <title>2026-2027 SEZONU SMS GRUP EFELER LİGİ GALATASARAY MADEŞ MOBİLYA-SPOR TOTO</title>
+  </programme>
+  <programme start="20261228201500 +0300" stop="20261228204000 +0300" channel="trtspor2.tr">
+    <title>SPOR ÜNİVERSİTEDE</title>
+  </programme>
+  <programme start="20261228204000 +0300" stop="20261228210500 +0300" channel="trtspor2.tr">
+    <title>ALBÜMDEKİ YILDIZLAR</title>
+  </programme>
+  <programme start="20261228210500 +0300" stop="20261228215500 +0300" channel="trtspor2.tr">
+    <title>2026 KIŞ OLİMPİYAT OYUNLARI | KADINLAR BOB KIZAĞI FİNAL</title>
+  </programme>
+  <programme start="20261228215500 +0300" stop="20261228221500 +0300" channel="trtspor2.tr">
+    <title>EUROLEAGUE ÖZETLER</title>
+  </programme>
+  <programme start="20261228221500 +0300" stop="20261228223000 +0300" channel="trtspor2.tr">
+    <title>SORMAZSAM OLMAZ</title>
+  </programme>
+  <programme start="20261228223000 +0300" stop="20261228230000 +0300" channel="trtspor2.tr">
+    <title>SPORUN BİLİMİ</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="trtspor2.tr">
+    <title>2026 KIŞ OLİMPİYAT OYUNLARI | SÜRAT PATENİ ERKEKLER 1500 M FİNAL</title>
+  </programme>
+  <programme start="20261228012000 +0300" stop="20261228031500 +0300" channel="trtturk.tr">
+    <title>Misafir Kapıda</title>
+  </programme>
+  <programme start="20261228031500 +0300" stop="20261228034500 +0300" channel="trtturk.tr">
+    <title>Rumeli Saati</title>
+  </programme>
+  <programme start="20261228034500 +0300" stop="20261228041500 +0300" channel="trtturk.tr">
+    <title>Kültür Noktası</title>
+  </programme>
+  <programme start="20261228041500 +0300" stop="20261228051500 +0300" channel="trtturk.tr">
+    <title>Aklıselim</title>
+  </programme>
+  <programme start="20261228051500 +0300" stop="20261228054500 +0300" channel="trtturk.tr">
+    <title>Gönül Verenler</title>
+  </programme>
+  <programme start="20261228054500 +0300" stop="20261228063500 +0300" channel="trtturk.tr">
+    <title>Dijital Hayat</title>
+  </programme>
+  <programme start="20261228063500 +0300" stop="20261228065500 +0300" channel="trtturk.tr">
+    <title>Gönül Misafiri</title>
+  </programme>
+  <programme start="20261228065500 +0300" stop="20261228070000 +0300" channel="trtturk.tr">
+    <title>İstiklal Marşı Çocuk</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228071500 +0300" channel="trtturk.tr">
+    <title>Çizgi Film "Kaptan Pengu Ve Arkadaşları"</title>
+  </programme>
+  <programme start="20261228071500 +0300" stop="20261228073000 +0300" channel="trtturk.tr">
+    <title>Çizgi Film "Rafadan Tayfa"</title>
+  </programme>
+  <programme start="20261228073000 +0300" stop="20261228090000 +0300" channel="trtturk.tr">
+    <title>Aslan Hürkuş 3: Anka Adası | Türk Sineması</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228091500 +0300" channel="trtturk.tr">
+    <title>Burak İle Bubu</title>
+  </programme>
+  <programme start="20261228091500 +0300" stop="20261228110000 +0300" channel="trtturk.tr">
+    <title>Tozkoparan</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228114500 +0300" channel="trtturk.tr">
+    <title>Dijital Hayat</title>
+  </programme>
+  <programme start="20261228114500 +0300" stop="20261228121500 +0300" channel="trtturk.tr">
+    <title>Temizlik Kulübü</title>
+  </programme>
+  <programme start="20261228121500 +0300" stop="20261228124500 +0300" channel="trtturk.tr">
+    <title>Köy Havası</title>
+  </programme>
+  <programme start="20261228124500 +0300" stop="20261228130000 +0300" channel="trtturk.tr">
+    <title>Tarifsiz Lezzetler</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228134500 +0300" channel="trtturk.tr">
+    <title>İstanbul Stüdyosu</title>
+  </programme>
+  <programme start="20261228134500 +0300" stop="20261228140000 +0300" channel="trtturk.tr">
+    <title>Zuhurat</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="trtturk.tr">
+    <title>Kültür Noktası</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228150000 +0300" channel="trtturk.tr">
+    <title>Gönül Verenler</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228160000 +0300" channel="trtturk.tr">
+    <title>Aklıselim</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228170000 +0300" channel="trtturk.tr">
+    <title>Akif Belgeseli</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228180000 +0300" channel="trtturk.tr">
+    <title>Hayat Almanya</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228184500 +0300" channel="trtturk.tr">
+    <title>Haber 18</title>
+  </programme>
+  <programme start="20261228184500 +0300" stop="20261228190000 +0300" channel="trtturk.tr">
+    <title>Mikrofon Senin "Yunanistan"</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228200000 +0300" channel="trtturk.tr">
+    <title>Haberin Olsun</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228210000 +0300" channel="trtturk.tr">
+    <title>Zeytin Ağacının Altında</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="trtturk.tr">
+    <title>Misafir Kapıda</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228220000 +0300" channel="trtturk.tr">
+    <title>Rumeli Saati</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228233000 +0300" channel="trtturk.tr">
+    <title>Avrupa'nın Nabzı</title>
+  </programme>
+  <programme start="20261228233000 +0300" stop="20261229000000 +0300" channel="trtturk.tr">
+    <title>Gölgeler Ve Suretler</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228003000 +0300" stop="20261228010000 +0300" channel="trtworld.tr">
+    <title>JUST 2 DEGREES</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228020000 +0300" channel="trtworld.tr">
+    <title>ROUNDTABLE</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228024500 +0300" channel="trtworld.tr">
+    <title>SCORELINE</title>
+  </programme>
+  <programme start="20261228024500 +0300" stop="20261228030000 +0300" channel="trtworld.tr">
+    <title>DIGITAL DOCUMENTARIES</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228033000 +0300" stop="20261228040000 +0300" channel="trtworld.tr">
+    <title>JUST 2 DEGREES</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228041500 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228041500 +0300" stop="20261228043000 +0300" channel="trtworld.tr">
+    <title>IN FACT</title>
+  </programme>
+  <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="trtworld.tr">
+    <title>THE NEWSMAKERS</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="trtworld.tr">
+    <title>MONEY TALKS</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228070000 +0300" channel="trtworld.tr">
+    <title>STORYTELLER</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228073000 +0300" stop="20261228080000 +0300" channel="trtworld.tr">
+    <title>THE LONGEST DAY</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228083000 +0300" stop="20261228090000 +0300" channel="trtworld.tr">
+    <title>BIGGER THAN FIVE</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228093000 +0300" stop="20261228100000 +0300" channel="trtworld.tr">
+    <title>MONEY TALKS</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228110000 +0300" channel="trtworld.tr">
+    <title>AFRICA MATTERS</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228113000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228113000 +0300" stop="20261228120000 +0300" channel="trtworld.tr">
+    <title>ROUNDTABLE</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="trtworld.tr">
+    <title>ACROSS THE BALKANS</title>
+  </programme>
+  <programme start="20261228123000 +0300" stop="20261228130000 +0300" channel="trtworld.tr">
+    <title>THE NEWSMAKERS</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228140000 +0300" channel="trtworld.tr">
+    <title>STRAIT TALK</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228150000 +0300" channel="trtworld.tr">
+    <title>INSIDE AMERICA</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228154500 +0300" channel="trtworld.tr">
+    <title>DIGITAL DOCUMENTARIES</title>
+  </programme>
+  <programme start="20261228154500 +0300" stop="20261228160000 +0300" channel="trtworld.tr">
+    <title>NEWSFEED</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228170000 +0300" channel="trtworld.tr">
+    <title>NEXUS</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228173000 +0300" stop="20261228180000 +0300" channel="trtworld.tr">
+    <title>NEXTECH</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228185000 +0300" channel="trtworld.tr">
+    <title>STORYTELLER</title>
+  </programme>
+  <programme start="20261228185000 +0300" stop="20261228190000 +0300" channel="trtworld.tr">
+    <title>DIGITAL DOCUMENTARIES</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228193000 +0300" stop="20261228200000 +0300" channel="trtworld.tr">
+    <title>ROUNDTABLE</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228203000 +0300" stop="20261228210000 +0300" channel="trtworld.tr">
+    <title>MONEY TALKS</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="trtworld.tr">
+    <title>THE NEWSMAKERS</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228220000 +0300" channel="trtworld.tr">
+    <title>ACROSS THE BALKANS</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228223000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228223000 +0300" stop="20261228224500 +0300" channel="trtworld.tr">
+    <title>SCORELINE</title>
+  </programme>
+  <programme start="20261228224500 +0300" stop="20261228230000 +0300" channel="trtworld.tr">
+    <title>NEWSFEED</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="trtworld.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228233000 +0300" stop="20261229000000 +0300" channel="trtworld.tr">
+    <title>THE LONGEST DAY</title>
   </programme>
 </tv>
