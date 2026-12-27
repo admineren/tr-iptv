@@ -3,384 +3,384 @@
 <tv generator-info-name="tr-iptv build.py" generator-info-url="https://github.com/admineren/tr-iptv">
   <channel id="trt1.tr">
     <display-name>TRT 1</display-name>
-    <icon src="https://www.trt.com.tr/Content/Images/Channel/trt1.png"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trt1.jpg"/>
   </channel>
   <channel id="trt2.tr">
     <display-name>TRT 2</display-name>
-    <icon src="https://www.trt.com.tr/Content/Images/Channel/trt2.png"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trt2.jpg"/>
   </channel>
   <channel id="trthaber.tr">
     <display-name>TRT Haber</display-name>
-    <icon src="https://www.trt.com.tr/Content/Images/Channel/trthaber.png"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trthaber.jpg"/>
   </channel>
   <channel id="trtspor1.tr">
     <display-name>TRT Spor 1</display-name>
-    <icon src="https://www.trt.com.tr/Content/Images/Channel/trtspor.png"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtspor1.jpg"/>
   </channel>
   <channel id="trtspor2.tr">
     <display-name>TRT Spor 2</display-name>
-    <icon src="https://www.trt.com.tr/Content/Images/Channel/trtsporyildiz.png"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtspor2.jpg"/>
   </channel>
   <channel id="trtbelgesel.tr">
     <display-name>TRT Belgesel</display-name>
-    <icon src="https://www.trt.com.tr/Content/Images/Channel/trtbelgesel.png"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtbelgesel.jpg"/>
   </channel>
   <channel id="trtcocuk.tr">
     <display-name>TRT Çocuk</display-name>
-    <icon src="https://www.trt.com.tr/Content/Images/Channel/trtcocuk.png"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtcocuk.jpg"/>
   </channel>
   <channel id="trtmuzik.tr">
     <display-name>TRT Müzik</display-name>
-    <icon src="https://www.trt.com.tr/Content/Images/Channel/trtmuzik.png"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtmuzik.jpg"/>
   </channel>
   <channel id="trtturk.tr">
     <display-name>TRT Türk</display-name>
-    <icon src="https://www.trt.com.tr/Content/Images/Channel/trtturk.png"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtturk.jpg"/>
   </channel>
   <channel id="trtavaz.tr">
     <display-name>TRT Avaz</display-name>
-    <icon src="https://www.trt.com.tr/Content/Images/Channel/trtavaz.png"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtavaz.jpg"/>
   </channel>
   <channel id="trtworld.tr">
     <display-name>TRT World</display-name>
-    <icon src="https://www.trt.com.tr/Content/Images/Channel/trtworld.png"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtworld.jpg"/>
   </channel>
   <channel id="trtkurdi.tr">
     <display-name>TRT Kurdî</display-name>
-    <icon src="https://www.trt.com.tr/Content/Images/Channel/trtkurdi.png"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtkurdi.jpg"/>
   </channel>
   <channel id="trtdiyanetcocuk.tr">
     <display-name>TRT Diyanet Çocuk</display-name>
-    <icon src="https://www.trt.com.tr/Content/Images/Channel/trtdiyanet.png"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtdiyanetcocuk.jpg"/>
   </channel>
   <channel id="trtgenc.tr">
     <display-name>TRT Genç</display-name>
-    <icon src="https://www.trt.com.tr/Content/Images/Channel/trtgenc.png"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtgenc.jpg"/>
   </channel>
   <channel id="trtarabi.tr">
     <display-name>TRT Arabiya</display-name>
-    <icon src="https://www.trt.com.tr/Content/Images/Channel/trtarabi.png"/>
+    <icon src="https://cdn-i.pr.trt.com.tr/trtportal/epg/channels/thumbnails/trtarabi.jpg"/>
   </channel>
-  <programme start="20261222054300 +0000" stop="20261222054500 +0000" channel="trt1.tr">
+  <programme start="20261222054300 +0300" stop="20261222054500 +0300" channel="trt1.tr">
     <title>İstiklal Marşı</title>
   </programme>
-  <programme start="20261222054500 +0000" stop="20261222063000 +0000" channel="trt1.tr">
+  <programme start="20261222054500 +0300" stop="20261222063000 +0300" channel="trt1.tr">
     <title>Hayallerinin Peşinde</title>
     <desc>“Hayallerinin Peşinde”, devlet ve toplum desteğiyle verdikleri mücadelenin ardından elde ettikleri başarı hikâyelerini ekrana taşıyor.</desc>
   </programme>
-  <programme start="20261222063000 +0000" stop="20261222073000 +0000" channel="trt1.tr">
+  <programme start="20261222063000 +0300" stop="20261222073000 +0300" channel="trt1.tr">
     <title>Turgay Başyayla İle Lezzetli Tavsiye</title>
     <desc>Gezi ve kültür programı "Turgay Başyayla İle Lezzetli Tavsiye" yöresel lezzetleri izleyici ile buluşturuyor.</desc>
   </programme>
-  <programme start="20261222073000 +0000" stop="20261222103000 +0000" channel="trt1.tr">
+  <programme start="20261222073000 +0300" stop="20261222103000 +0300" channel="trt1.tr">
     <title>Kalk Gidelim</title>
     <desc>İflas eden Mustafa Ali, ailesiyle beraber köyüne döner. Şehir alışkanlıklarıyla köy yaşantısı çatışsa da aile bağları ve köyün samimiyeti sayesinde zamanla sevmeye ve alışmaya başlarlar.</desc>
   </programme>
-  <programme start="20261222103000 +0000" stop="20261222131500 +0000" channel="trt1.tr">
+  <programme start="20261222103000 +0300" stop="20261222131500 +0300" channel="trt1.tr">
     <title>Alişan İle Hayata Gülümse</title>
     <desc>Alanında saygın uzmanlar, ünlü isimler, yurdun dört bir yanından konuklar ve püf noktalarıyla pratik, lezzetli yemek tarifleri Alişan ile Hayata Gülümse’de yer alıyor.</desc>
   </programme>
-  <programme start="20261222131500 +0000" stop="20261222141500 +0000" channel="trt1.tr">
+  <programme start="20261222131500 +0300" stop="20261222141500 +0300" channel="trt1.tr">
     <title>Seksenler</title>
     <desc>Seksenli yıllarda İstanbul’un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
   </programme>
-  <programme start="20261222141500 +0000" stop="20261222173000 +0000" channel="trt1.tr">
+  <programme start="20261222141500 +0300" stop="20261222173000 +0300" channel="trt1.tr">
     <title>Güneşli Günler</title>
     <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
 
 
 </desc>
   </programme>
-  <programme start="20261222173000 +0000" stop="20261222190000 +0000" channel="trt1.tr">
+  <programme start="20261222173000 +0300" stop="20261222190000 +0300" channel="trt1.tr">
     <title>Lingo Türkiye</title>
     <desc>Lingo Türkiye’de yarışmacılar, ilk harfleri verilen kelimeleri doğru tahmin ederek ödül kazanıyor. En az kazanan çift elenirken, en çok kazanan çift final etabında büyük ödül için yarışıyor.</desc>
   </programme>
-  <programme start="20261222190000 +0000" stop="20261222195500 +0000" channel="trt1.tr">
+  <programme start="20261222190000 +0300" stop="20261222195500 +0300" channel="trt1.tr">
     <title>Ana Haber</title>
     <desc>Türkiye ve Dünya gündemi, günün önemli ve sıcak başlıkları ana haber bülteninde ekrana geliyor.</desc>
   </programme>
-  <programme start="20261222195500 +0000" stop="20261222200000 +0000" channel="trt1.tr">
+  <programme start="20261222195500 +0300" stop="20261222200000 +0300" channel="trt1.tr">
     <title>İddiaların Aksine</title>
     <desc>Gündemde yer alan iddiaların ele alındığı programda, konu başlıkları mevcut bilgiler çerçevesinde değerlendirilerek izleyiciye aktarılıyor.</desc>
   </programme>
-  <programme start="20261222200000 +0000" stop="20261223001500 +0000" channel="trt1.tr">
+  <programme start="20261222200000 +0300" stop="20261223001500 +0300" channel="trt1.tr">
     <title>Mehmed: Fetihler Sultanı</title>
     <desc>Mehmed: Fetihler Sultanı, Osmanlı tarihinin en ihtişamlı hükümdarlarından Fatih Sultan Mehmed’in hayatını konu ediyor.</desc>
   </programme>
-  <programme start="20261223001500 +0000" stop="20261223022500 +0000" channel="trt1.tr">
+  <programme start="20261223001500 +0300" stop="20261223022500 +0300" channel="trt1.tr">
     <title>Güneşli Günler</title>
     <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
 
 
 </desc>
   </programme>
-  <programme start="20261223022500 +0000" stop="20261223032500 +0000" channel="trt1.tr">
+  <programme start="20261223022500 +0300" stop="20261223032500 +0300" channel="trt1.tr">
     <title>Seksenler</title>
     <desc>Seksenli yıllarda İstanbul’un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
   </programme>
-  <programme start="20261223054300 +0000" stop="20261223054500 +0000" channel="trt1.tr">
+  <programme start="20261223054300 +0300" stop="20261223054500 +0300" channel="trt1.tr">
     <title>İstiklal Marşı</title>
   </programme>
-  <programme start="20261223054500 +0000" stop="20261223063000 +0000" channel="trt1.tr">
+  <programme start="20261223054500 +0300" stop="20261223063000 +0300" channel="trt1.tr">
     <title>Hayallerinin Peşinde</title>
     <desc>“Hayallerinin Peşinde”, devlet ve toplum desteğiyle verdikleri mücadelenin ardından elde ettikleri başarı hikâyelerini ekrana taşıyor.</desc>
   </programme>
-  <programme start="20261223063000 +0000" stop="20261223073000 +0000" channel="trt1.tr">
+  <programme start="20261223063000 +0300" stop="20261223073000 +0300" channel="trt1.tr">
     <title>Turgay Başyayla İle Lezzetli Tavsiye</title>
     <desc>Gezi ve kültür programı "Turgay Başyayla İle Lezzetli Tavsiye" yöresel lezzetleri izleyici ile buluşturuyor.</desc>
   </programme>
-  <programme start="20261223073000 +0000" stop="20261223103000 +0000" channel="trt1.tr">
+  <programme start="20261223073000 +0300" stop="20261223103000 +0300" channel="trt1.tr">
     <title>Kalk Gidelim</title>
     <desc>İflas eden Mustafa Ali, ailesiyle beraber köyüne döner. Şehir alışkanlıklarıyla köy yaşantısı çatışsa da aile bağları ve köyün samimiyeti sayesinde zamanla sevmeye ve alışmaya başlarlar.</desc>
   </programme>
-  <programme start="20261223103000 +0000" stop="20261223131500 +0000" channel="trt1.tr">
+  <programme start="20261223103000 +0300" stop="20261223131500 +0300" channel="trt1.tr">
     <title>Alişan İle Hayata Gülümse</title>
     <desc>Alanında saygın uzmanlar, ünlü isimler, yurdun dört bir yanından konuklar ve püf noktalarıyla pratik, lezzetli yemek tarifleri Alişan ile Hayata Gülümse’de yer alıyor.</desc>
   </programme>
-  <programme start="20261223131500 +0000" stop="20261223141500 +0000" channel="trt1.tr">
+  <programme start="20261223131500 +0300" stop="20261223141500 +0300" channel="trt1.tr">
     <title>Seksenler</title>
     <desc>Seksenli yıllarda İstanbul’un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
   </programme>
-  <programme start="20261223141500 +0000" stop="20261223173000 +0000" channel="trt1.tr">
+  <programme start="20261223141500 +0300" stop="20261223173000 +0300" channel="trt1.tr">
     <title>Masumlar Apartmanı</title>
     <desc>Gerçek bir hikayeden uyarlanan dizide, dedesi ve kardeşiyle yaşayan İnci’nin hayatı bir kazayla değişir; karşısında Han ve sırlarla dolu ailesi vardır.</desc>
   </programme>
-  <programme start="20261223173000 +0000" stop="20261223190000 +0000" channel="trt1.tr">
+  <programme start="20261223173000 +0300" stop="20261223190000 +0300" channel="trt1.tr">
     <title>Lingo Türkiye</title>
     <desc>Lingo Türkiye’de yarışmacılar, ilk harfleri verilen kelimeleri doğru tahmin ederek ödül kazanıyor. En az kazanan çift elenirken, en çok kazanan çift final etabında büyük ödül için yarışıyor.</desc>
   </programme>
-  <programme start="20261223190000 +0000" stop="20261223195500 +0000" channel="trt1.tr">
+  <programme start="20261223190000 +0300" stop="20261223195500 +0300" channel="trt1.tr">
     <title>Ana Haber</title>
     <desc>Türkiye ve Dünya gündemi, günün önemli ve sıcak başlıkları ana haber bülteninde ekrana geliyor.</desc>
   </programme>
-  <programme start="20261223195500 +0000" stop="20261223200000 +0000" channel="trt1.tr">
+  <programme start="20261223195500 +0300" stop="20261223200000 +0300" channel="trt1.tr">
     <title>İddiaların Aksine</title>
     <desc>Gündemde yer alan iddiaların ele alındığı programda, konu başlıkları mevcut bilgiler çerçevesinde değerlendirilerek izleyiciye aktarılıyor.</desc>
   </programme>
-  <programme start="20261223200000 +0000" stop="20261223231500 +0000" channel="trt1.tr">
+  <programme start="20261223200000 +0300" stop="20261223231500 +0300" channel="trt1.tr">
     <title>Güneşli Günler</title>
     <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
 
 
 </desc>
   </programme>
-  <programme start="20261223231500 +0000" stop="20261224005500 +0000" channel="trt1.tr">
+  <programme start="20261223231500 +0300" stop="20261224005500 +0300" channel="trt1.tr">
     <title>Ateş Yağmuru | Yabancı Sinema</title>
     <desc>Aktif bir volkanın üzerine kurulan yanardağ tema parkında başlayan kabus, patlamayla felakete dönüşür. Hayatta kalma mücadelesi veren ekip, doğanın yıkıcı gücüyle yüzleşir.</desc>
   </programme>
-  <programme start="20261224005500 +0000" stop="20261224032500 +0000" channel="trt1.tr">
+  <programme start="20261224005500 +0300" stop="20261224032500 +0300" channel="trt1.tr">
     <title>Güneşli Günler</title>
     <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
 
 
 </desc>
   </programme>
-  <programme start="20261224055300 +0000" stop="20261224055500 +0000" channel="trt1.tr">
+  <programme start="20261224055300 +0300" stop="20261224055500 +0300" channel="trt1.tr">
     <title>İstiklal Marşı</title>
   </programme>
-  <programme start="20261224055500 +0000" stop="20261224064000 +0000" channel="trt1.tr">
+  <programme start="20261224055500 +0300" stop="20261224064000 +0300" channel="trt1.tr">
     <title>Hayallerinin Peşinde</title>
     <desc>“Hayallerinin Peşinde”, devlet ve toplum desteğiyle verdikleri mücadelenin ardından elde ettikleri başarı hikâyelerini ekrana taşıyor.</desc>
   </programme>
-  <programme start="20261224064000 +0000" stop="20261224074000 +0000" channel="trt1.tr">
+  <programme start="20261224064000 +0300" stop="20261224074000 +0300" channel="trt1.tr">
     <title>Turgay Başyayla İle Lezzetli Tavsiye</title>
     <desc>Gezi ve kültür programı "Turgay Başyayla İle Lezzetli Tavsiye" yöresel lezzetleri izleyici ile buluşturuyor.</desc>
   </programme>
-  <programme start="20261224074000 +0000" stop="20261224103000 +0000" channel="trt1.tr">
+  <programme start="20261224074000 +0300" stop="20261224103000 +0300" channel="trt1.tr">
     <title>Güneşli Günler</title>
     <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
 
 
 </desc>
   </programme>
-  <programme start="20261224103000 +0000" stop="20261224131500 +0000" channel="trt1.tr">
+  <programme start="20261224103000 +0300" stop="20261224131500 +0300" channel="trt1.tr">
     <title>Alişan İle Hayata Gülümse</title>
     <desc>Alanında saygın uzmanlar, ünlü isimler, yurdun dört bir yanından konuklar ve püf noktalarıyla pratik, lezzetli yemek tarifleri Alişan ile Hayata Gülümse’de yer alıyor.</desc>
   </programme>
-  <programme start="20261224131500 +0000" stop="20261224141500 +0000" channel="trt1.tr">
+  <programme start="20261224131500 +0300" stop="20261224141500 +0300" channel="trt1.tr">
     <title>Seksenler</title>
     <desc>Seksenli yıllarda İstanbul’un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
   </programme>
-  <programme start="20261224141500 +0000" stop="20261224173000 +0000" channel="trt1.tr">
+  <programme start="20261224141500 +0300" stop="20261224173000 +0300" channel="trt1.tr">
     <title>Masumlar Apartmanı</title>
     <desc>Gerçek bir hikayeden uyarlanan dizide, dedesi ve kardeşiyle yaşayan İnci’nin hayatı bir kazayla değişir; karşısında Han ve sırlarla dolu ailesi vardır.</desc>
   </programme>
-  <programme start="20261224173000 +0000" stop="20261224190000 +0000" channel="trt1.tr">
+  <programme start="20261224173000 +0300" stop="20261224190000 +0300" channel="trt1.tr">
     <title>Lingo Türkiye</title>
     <desc>Lingo Türkiye’de yarışmacılar, ilk harfleri verilen kelimeleri doğru tahmin ederek ödül kazanıyor. En az kazanan çift elenirken, en çok kazanan çift final etabında büyük ödül için yarışıyor.</desc>
   </programme>
-  <programme start="20261224190000 +0000" stop="20261224195500 +0000" channel="trt1.tr">
+  <programme start="20261224190000 +0300" stop="20261224195500 +0300" channel="trt1.tr">
     <title>Ana Haber</title>
     <desc>Türkiye ve Dünya gündemi, günün önemli ve sıcak başlıkları ana haber bülteninde ekrana geliyor.</desc>
   </programme>
-  <programme start="20261224195500 +0000" stop="20261224200000 +0000" channel="trt1.tr">
+  <programme start="20261224195500 +0300" stop="20261224200000 +0300" channel="trt1.tr">
     <title>İddiaların Aksine</title>
     <desc>Gündemde yer alan iddiaların ele alındığı programda, konu başlıkları mevcut bilgiler çerçevesinde değerlendirilerek izleyiciye aktarılıyor.</desc>
   </programme>
-  <programme start="20261224200000 +0000" stop="20261225020000 +0000" channel="trt1.tr">
+  <programme start="20261224200000 +0300" stop="20261225020000 +0300" channel="trt1.tr">
     <title>Güneşli Günler</title>
     <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
 
 
 </desc>
   </programme>
-  <programme start="20261225020000 +0000" stop="20261225030500 +0000" channel="trt1.tr">
+  <programme start="20261225020000 +0300" stop="20261225030500 +0300" channel="trt1.tr">
     <title>Lingo Türkiye</title>
     <desc>Lingo Türkiye’de yarışmacılar, ilk harfleri verilen kelimeleri doğru tahmin ederek ödül kazanıyor. En az kazanan çift elenirken, en çok kazanan çift final etabında büyük ödül için yarışıyor.</desc>
   </programme>
-  <programme start="20261225030500 +0000" stop="20261225034000 +0000" channel="trt1.tr">
+  <programme start="20261225030500 +0300" stop="20261225034000 +0300" channel="trt1.tr">
     <title>Seksenler</title>
     <desc>Seksenli yıllarda İstanbul’un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
   </programme>
-  <programme start="20261225054300 +0000" stop="20261225054500 +0000" channel="trt1.tr">
+  <programme start="20261225054300 +0300" stop="20261225054500 +0300" channel="trt1.tr">
     <title>İstiklal Marşı</title>
   </programme>
-  <programme start="20261225054500 +0000" stop="20261225063000 +0000" channel="trt1.tr">
+  <programme start="20261225054500 +0300" stop="20261225063000 +0300" channel="trt1.tr">
     <title>Hayallerinin Peşinde</title>
     <desc>“Hayallerinin Peşinde”, devlet ve toplum desteğiyle verdikleri mücadelenin ardından elde ettikleri başarı hikâyelerini ekrana taşıyor.</desc>
   </programme>
-  <programme start="20261225063000 +0000" stop="20261225073000 +0000" channel="trt1.tr">
+  <programme start="20261225063000 +0300" stop="20261225073000 +0300" channel="trt1.tr">
     <title>Turgay Başyayla İle Lezzetli Tavsiye</title>
     <desc>Gezi ve kültür programı "Turgay Başyayla İle Lezzetli Tavsiye" yöresel lezzetleri izleyici ile buluşturuyor.</desc>
   </programme>
-  <programme start="20261225073000 +0000" stop="20261225103000 +0000" channel="trt1.tr">
+  <programme start="20261225073000 +0300" stop="20261225103000 +0300" channel="trt1.tr">
     <title>Güneşli Günler</title>
     <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
 
 
 </desc>
   </programme>
-  <programme start="20261225103000 +0000" stop="20261225131500 +0000" channel="trt1.tr">
+  <programme start="20261225103000 +0300" stop="20261225131500 +0300" channel="trt1.tr">
     <title>Alişan İle Hayata Gülümse</title>
     <desc>Alanında saygın uzmanlar, ünlü isimler, yurdun dört bir yanından konuklar ve püf noktalarıyla pratik, lezzetli yemek tarifleri Alişan ile Hayata Gülümse’de yer alıyor.</desc>
   </programme>
-  <programme start="20261225131500 +0000" stop="20261225141500 +0000" channel="trt1.tr">
+  <programme start="20261225131500 +0300" stop="20261225141500 +0300" channel="trt1.tr">
     <title>Seksenler</title>
     <desc>Seksenli yıllarda İstanbul’un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
   </programme>
-  <programme start="20261225141500 +0000" stop="20261225173000 +0000" channel="trt1.tr">
+  <programme start="20261225141500 +0300" stop="20261225173000 +0300" channel="trt1.tr">
     <title>Masumlar Apartmanı</title>
     <desc>Gerçek bir hikayeden uyarlanan dizide, dedesi ve kardeşiyle yaşayan İnci’nin hayatı bir kazayla değişir; karşısında Han ve sırlarla dolu ailesi vardır.</desc>
   </programme>
-  <programme start="20261225173000 +0000" stop="20261225190000 +0000" channel="trt1.tr">
+  <programme start="20261225173000 +0300" stop="20261225190000 +0300" channel="trt1.tr">
     <title>Lingo Türkiye</title>
     <desc>Lingo Türkiye’de yarışmacılar, ilk harfleri verilen kelimeleri doğru tahmin ederek ödül kazanıyor. En az kazanan çift elenirken, en çok kazanan çift final etabında büyük ödül için yarışıyor.</desc>
   </programme>
-  <programme start="20261225190000 +0000" stop="20261225195500 +0000" channel="trt1.tr">
+  <programme start="20261225190000 +0300" stop="20261225195500 +0300" channel="trt1.tr">
     <title>Ana Haber</title>
     <desc>Türkiye ve Dünya gündemi, günün önemli ve sıcak başlıkları ana haber bülteninde ekrana geliyor.</desc>
   </programme>
-  <programme start="20261225195500 +0000" stop="20261225200000 +0000" channel="trt1.tr">
+  <programme start="20261225195500 +0300" stop="20261225200000 +0300" channel="trt1.tr">
     <title>İddiaların Aksine</title>
     <desc>Gündemde yer alan iddiaların ele alındığı programda, konu başlıkları mevcut bilgiler çerçevesinde değerlendirilerek izleyiciye aktarılıyor.</desc>
   </programme>
-  <programme start="20261225200000 +0000" stop="20261226001500 +0000" channel="trt1.tr">
+  <programme start="20261225200000 +0300" stop="20261226001500 +0300" channel="trt1.tr">
     <title>Taşacak Bu Deniz</title>
     <desc>Taşacak Bu Deniz, Karadeniz’in hırçın doğasında, aşk ile nefretin, geçmiş ile kaderin iç içe geçtiği tutkulu bir hikâyeyi anlatıyor.</desc>
   </programme>
-  <programme start="20261226001500 +0000" stop="20261226021500 +0000" channel="trt1.tr">
+  <programme start="20261226001500 +0300" stop="20261226021500 +0300" channel="trt1.tr">
     <title>Güneşli Günler</title>
     <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
 
 
 </desc>
   </programme>
-  <programme start="20261226021500 +0000" stop="20261226033500 +0000" channel="trt1.tr">
+  <programme start="20261226021500 +0300" stop="20261226033500 +0300" channel="trt1.tr">
     <title>Hipnotik | Yabancı Sinema</title>
     <desc>Bir dedektif, kayıp kızını ararken zihin kontrolüyle işlenen gizemli suçların izini sürer. Gerçeklik algısı altüst olur ve tehlikeli bir oyunun içine çekilir.</desc>
   </programme>
-  <programme start="20261226060800 +0000" stop="20261226061000 +0000" channel="trt1.tr">
+  <programme start="20261226060800 +0300" stop="20261226061000 +0300" channel="trt1.tr">
     <title>İstiklal Marşı</title>
   </programme>
-  <programme start="20261226061000 +0000" stop="20261226071500 +0000" channel="trt1.tr">
+  <programme start="20261226061000 +0300" stop="20261226071500 +0300" channel="trt1.tr">
     <title>Lingo Türkiye</title>
     <desc>Lingo Türkiye’de yarışmacılar, ilk harfleri verilen kelimeleri doğru tahmin ederek ödül kazanıyor. En az kazanan çift elenirken, en çok kazanan çift final etabında büyük ödül için yarışıyor.</desc>
   </programme>
-  <programme start="20261226071500 +0000" stop="20261226100000 +0000" channel="trt1.tr">
+  <programme start="20261226071500 +0300" stop="20261226100000 +0300" channel="trt1.tr">
     <title>Evlilik Güzeldir</title>
     <desc>Yıllardır binlerce çiftin nikâhını kıyan Mesut Bahtiyar ile evlilik çağına gelmiş, birbirinden farklı karakterlere ve hayallere sahip beş kızının sımsıcak hikâyesi.</desc>
   </programme>
-  <programme start="20261226100000 +0000" stop="20261226112500 +0000" channel="trt1.tr">
+  <programme start="20261226100000 +0300" stop="20261226112500 +0300" channel="trt1.tr">
     <title>Hayallerinin Peşinde</title>
     <desc>“Hayallerinin Peşinde”, devlet ve toplum desteğiyle verdikleri mücadelenin ardından elde ettikleri başarı hikâyelerini ekrana taşıyor.</desc>
   </programme>
-  <programme start="20261226112500 +0000" stop="20261226120000 +0000" channel="trt1.tr">
+  <programme start="20261226112500 +0300" stop="20261226120000 +0300" channel="trt1.tr">
     <title>Seksenler</title>
     <desc>Seksenli yıllarda İstanbul’un küçük bir mahallesinde yaşayan insanların hikâyesi. Her sahnesiyle tam bir dönem dizisi... Hem nostaljik, hem enerjik, hem de çok komik.</desc>
   </programme>
-  <programme start="20261226120000 +0000" stop="20261226175000 +0000" channel="trt1.tr">
+  <programme start="20261226120000 +0300" stop="20261226175000 +0300" channel="trt1.tr">
     <title>Güneşli Günler</title>
     <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
 
 
 </desc>
   </programme>
-  <programme start="20261226175000 +0000" stop="20261226190000 +0000" channel="trt1.tr">
+  <programme start="20261226175000 +0300" stop="20261226190000 +0300" channel="trt1.tr">
     <title>Turgay Başyayla İle Lezzetli Tavsiye</title>
     <desc>Gezi ve kültür programı "Turgay Başyayla İle Lezzetli Tavsiye" yöresel lezzetleri izleyici ile buluşturuyor.</desc>
   </programme>
-  <programme start="20261226190000 +0000" stop="20261226200000 +0000" channel="trt1.tr">
+  <programme start="20261226190000 +0300" stop="20261226200000 +0300" channel="trt1.tr">
     <title>Ana Haber</title>
     <desc>Türkiye ve Dünya gündemi, günün önemli ve sıcak başlıkları ana haber bülteninde ekrana geliyor.</desc>
   </programme>
-  <programme start="20261226200000 +0000" stop="20261227001500 +0000" channel="trt1.tr">
+  <programme start="20261226200000 +0300" stop="20261227001500 +0300" channel="trt1.tr">
     <title>Gönül Dağı</title>
     <desc>Hayallerinin peşinden koşan, tüm engellere rağmen imkansızı başarmaya çalışan kuzenlerin hikayesini anlatan "Gönül Dağı", izleyenlerin memleket özlemini giderecek görsel bir şölen sunuyor.</desc>
   </programme>
-  <programme start="20261227001500 +0000" stop="20261227013000 +0000" channel="trt1.tr">
+  <programme start="20261227001500 +0300" stop="20261227013000 +0300" channel="trt1.tr">
     <title>Pelin Çift İle Gündem Ötesi</title>
     <desc>Pelin Çift ile Gündem Ötesi, yaratılışın sırlarını bilim, din, semboller ve tarihi gerçekler ile ele alıyor, ilgi çekici konuları uzman konuklarla izleyiciye sunuyor.</desc>
   </programme>
-  <programme start="20261227013000 +0000" stop="20261227014500 +0000" channel="trt1.tr">
+  <programme start="20261227013000 +0300" stop="20261227014500 +0300" channel="trt1.tr">
     <title>Pelin Çift İle Gündem Ötesi Artı</title>
     <desc>“Pelin Çift ile Gündem Ötesi”, yaratılışın sırlarını bilim, din, semboller ve tarihi bilgiler ışığında sorguluyor; uzman konuklarıyla izleyiciye bildiğinden fazlasını sunuyor.</desc>
   </programme>
-  <programme start="20261227014500 +0000" stop="20261227041000 +0000" channel="trt1.tr">
+  <programme start="20261227014500 +0300" stop="20261227041000 +0300" channel="trt1.tr">
     <title>Mehmed: Fetihler Sultanı</title>
     <desc>Mehmed: Fetihler Sultanı, Osmanlı tarihinin en ihtişamlı hükümdarlarından Fatih Sultan Mehmed’in hayatını konu ediyor.</desc>
   </programme>
-  <programme start="20261227060800 +0000" stop="20261227061000 +0000" channel="trt1.tr">
+  <programme start="20261227060800 +0300" stop="20261227061000 +0300" channel="trt1.tr">
     <title>İstiklal Marşı</title>
   </programme>
-  <programme start="20261227061000 +0000" stop="20261227084500 +0000" channel="trt1.tr">
+  <programme start="20261227061000 +0300" stop="20261227084500 +0300" channel="trt1.tr">
     <title>Taşacak Bu Deniz</title>
     <desc>Taşacak Bu Deniz, Karadeniz’in hırçın doğasında, aşk ile nefretin, geçmiş ile kaderin iç içe geçtiği tutkulu bir hikâyeyi anlatıyor.</desc>
   </programme>
-  <programme start="20261227084500 +0000" stop="20261227114500 +0000" channel="trt1.tr">
+  <programme start="20261227084500 +0300" stop="20261227114500 +0300" channel="trt1.tr">
     <title>Güneşli Günler</title>
     <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
 
 
 </desc>
   </programme>
-  <programme start="20261227114500 +0000" stop="20261227130000 +0000" channel="trt1.tr">
+  <programme start="20261227114500 +0300" stop="20261227130000 +0300" channel="trt1.tr">
     <title>Enine Boyuna</title>
     <desc>Zamanın ruhunu yakalayan gerçek analizler, olayların arka planına ışık tutan entelektüel yaklaşımlar ile Türkiye ve Dünya gündemi yeni konu ve konuklarla Enine Boyuna'da masaya yatırılıyor.</desc>
   </programme>
-  <programme start="20261227130000 +0000" stop="20261227140500 +0000" channel="trt1.tr">
+  <programme start="20261227130000 +0300" stop="20261227140500 +0300" channel="trt1.tr">
     <title>Lingo Türkiye</title>
     <desc>Lingo Türkiye’de yarışmacılar, ilk harfleri verilen kelimeleri doğru tahmin ederek ödül kazanıyor. En az kazanan çift elenirken, en çok kazanan çift final etabında büyük ödül için yarışıyor.</desc>
   </programme>
-  <programme start="20261227140500 +0000" stop="20261227173000 +0000" channel="trt1.tr">
+  <programme start="20261227140500 +0300" stop="20261227173000 +0300" channel="trt1.tr">
     <title>Güneşli Günler</title>
     <desc>Hayatın bütün zorluklarına birbirlerine tutunarak göğüs geren bir ailenin hikayesi anlatılıyor.  
 
 
 </desc>
   </programme>
-  <programme start="20261227173000 +0000" stop="20261227190000 +0000" channel="trt1.tr">
+  <programme start="20261227173000 +0300" stop="20261227190000 +0300" channel="trt1.tr">
     <title>Kod Adı Kırlangıç</title>
     <desc>"Kod Adı Kırlangıç" teknoloji meraklısı çocukların heyecan dolu hikayelerini ekrana taşıyor.</desc>
   </programme>
-  <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="trt1.tr">
+  <programme start="20261227190000 +0300" stop="20261227200000 +0300" channel="trt1.tr">
     <title>Ana Haber</title>
     <desc>Türkiye ve Dünya gündemi, günün önemli ve sıcak başlıkları ana haber bülteninde ekrana geliyor.</desc>
   </programme>
-  <programme start="20261227200000 +0000" stop="20261227234500 +0000" channel="trt1.tr">
+  <programme start="20261227200000 +0300" stop="20261227234500 +0300" channel="trt1.tr">
     <title>Teşkilat</title>
     <desc>“Teşkilat”, ülkesi için kalabalıkların içinde görünmez olmayı göze alarak iç ve dış tehditlere karşı savaşan vatan sevdalılarının fedakârca mücadelesini anlatıyor.</desc>
   </programme>
-  <programme start="20261227234500 +0000" stop="20261228010500 +0000" channel="trt1.tr">
+  <programme start="20261227234500 +0300" stop="20261228010500 +0300" channel="trt1.tr">
     <title>3'Te 3</title>
     <desc>Türkiye’nin yerli bilgi yarışması “3’TE 3”te tarih, sinema, coğrafya, edebiyat, spor ve fen bilimleri sorularıyla yarışıp kazanabilir, katılmak için www.3te3.tv adresinden başvurabilirsiniz.</desc>
   </programme>
