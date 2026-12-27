@@ -36,7 +36,7 @@ NAME_TO_SLUG_OVERRIDE = {
     "TRT ARABİ": "trtarabi",
     "TRT ARABI": "trtarabi",
     "TRT Arabiya": "trtarabi",
-    "TRT EBA": "trteba",
+    "TRT EBA": "trteba-ortaokul",
 }
 
 
@@ -192,10 +192,15 @@ def build_epg(channels, schedules):
     lines.append('<!DOCTYPE tv SYSTEM "https://raw.githubusercontent.com/iptv-org/epg/master/spec/xmltv.dtd">')
     lines.append(f'<tv generator-info-name="tr-iptv build.py" generator-info-url="https://github.com/admineren/tr-iptv">')
 
+    seen_ch_ids = set()
     for ch in channels:
+        cid = ch["id"]
+        if cid in seen_ch_ids:
+            continue
+        seen_ch_ids.add(cid)
         logo = xml_escape(ch["tvg_logo"])
         name = xml_escape(ch["name"])
-        lines.append(f'  <channel id="{ch["id"]}">')
+        lines.append(f'  <channel id="{cid}">')
         lines.append(f'    <display-name>{name}</display-name>')
         if logo:
             lines.append(f'    <icon src="{logo}"/>')

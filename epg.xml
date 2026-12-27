@@ -62,7 +62,7 @@
     <icon src="https://cdn-i.pr.trt.com.tr/trttv/7027905.png"/>
   </channel>
   <channel id="trteba.tr">
-    <display-name>TRT EBA</display-name>
+    <display-name>TRT EBA İlkokul</display-name>
     <icon src="https://cdn-i.pr.trt.com.tr/trtportal/17936012.png"/>
   </channel>
   <programme start="20261228010500 +0300" stop="20261228032000 +0300" channel="trt1.tr">

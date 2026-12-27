@@ -59,5 +59,9 @@ https://tv-trtgenc.medya.trt.com.tr/master_720.m3u8
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="trtarabi.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027905.png" group-title="TRT Genel",TRT Arabiya (720p)
 https://tv-trtarabi.medya.trt.com.tr/master_720.m3u8
-#EXTINF:-1 tvg-id="trteba.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936012.png" group-title="TRT Genel",TRT EBA (720p)
+#EXTINF:-1 tvg-id="trteba.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936012.png" group-title="TRT Genel",TRT EBA İlkokul (720p)
+https://tv-e-okul00.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="trteba.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936012.png" group-title="TRT Genel",TRT EBA Ortaokul (720p)
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="trteba.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936012.png" group-title="TRT Genel",TRT EBA Lise (720p)
+https://tv-e-okul02.medya.trt.com.tr/master.m3u8
