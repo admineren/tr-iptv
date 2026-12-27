@@ -89,7 +89,8 @@ def epg_cache_valid(force_epg=False):
 
 
 def get_stream_resolution(subdomain):
-    """master.m3u8'den en yuksek cozunurlugu ve 720p var mi diye doner."""
+    """master.m3u8'den en yuksek cozunurlugu ve 720p var mi diye doner.
+    Donus: (res_str, has_higher, error_msg|None)"""
     import urllib.request, ssl
     ctx = ssl.create_default_context()
     ctx.check_hostname = False
@@ -101,21 +102,30 @@ def get_stream_resolution(subdomain):
             body = resp.read().decode("utf-8", errors="replace")
             ress = re.findall(r"RESOLUTION=(\d+)x(\d+)", body)
             if not ress:
-                return "720p", False
+                return "720p", False, None
             max_h = max(int(h) for w, h in ress)
             has_1080 = any(int(h) >= 1080 for w, h in ress)
             if max_h >= 2160:
-                return "2160p", has_1080
+                return "2160p", has_1080, None
             elif max_h >= 1440:
-                return "1440p", has_1080
+                return "1440p", has_1080, None
             elif max_h >= 1080:
-                return "1080p", has_1080
+                return "1080p", has_1080, None
             elif max_h >= 720:
-                return "720p", False
+                return "720p", False, None
             else:
-                return f"{max_h}p", False
-    except Exception:
-        return "720p", False
+                return f"{max_h}p", False, None
+    except Exception as e:
+        reason = str(e)
+        if "404" in reason:
+            reason = "HTTP 404 (stream bulunamadi)"
+        elif "403" in reason:
+            reason = "HTTP 403 (erişim engellendi)"
+        elif "timeout" in reason.lower():
+            reason = "Zaman asimi (timeout)"
+        elif "Name or service not known" in reason or "getaddrinfo" in reason:
+            reason = "DNS cozulemedi"
+        return "HATA", False, reason
 
 
 def build_m3u(channels):
@@ -131,11 +141,15 @@ def build_m3u(channels):
         group = ch["group"]
         name = ch["name"]
 
-        max_res, has_higher = get_stream_resolution(sub)
-        res_label = f" ({max_res})"
+        max_res, has_higher, error_msg = get_stream_resolution(sub)
+        res_label = f" ({max_res})" if error_msg is None else f" ({max_res})"
 
         master_url = f"https://{sub}.medya.trt.com.tr/master.m3u8"
         master_720_url = f"https://{sub}.medya.trt.com.tr/master_720.m3u8"
+
+        is_ok = error_msg is None
+        if not is_ok:
+            print(f"  [m3u] HATA: {name} ({sub}): {error_msg}")
 
         lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{logo}" group-title="{group}",{name}{res_label}')
         lines.append(master_url)
@@ -148,7 +162,8 @@ def build_m3u(channels):
             "master": master_url,
             "master_720": master_720_url if has_higher else None,
             "res": max_res,
-            "ok": True,
+            "ok": is_ok,
+            "error": error_msg,
         }
 
     content = "\n".join(lines) + "\n"
@@ -314,7 +329,7 @@ def build_status(channels, channel_streams, schedules, prog_count, epg_fresh, bu
 
     ch_lines = []
     streams_ok = 0
-    streams_fail = []
+    streams_fail = []  # (name, error)
     for ch in channels:
         slug = ch["slug"]
         name = ch["name"]
@@ -322,6 +337,7 @@ def build_status(channels, channel_streams, schedules, prog_count, epg_fresh, bu
         stream_info = channel_streams.get(slug, {})
         res = stream_info.get("res", "?")
         ok = stream_info.get("ok", True)
+        err = stream_info.get("error")
         has_epg = ch["id"] in epg_ch_ids
         epg_str = "✅ EPG" if has_epg else "❌ EPG yok"
         status_icon = "✅" if ok else "❌"
@@ -329,16 +345,25 @@ def build_status(channels, channel_streams, schedules, prog_count, epg_fresh, bu
         if ok:
             streams_ok += 1
         else:
-            streams_fail.append(name)
+            streams_fail.append((name, err or "Bilinmeyen hata"))
 
     epg_channels = len(epg_ch_ids)
     epg_percent = round(epg_channels / total * 100) if total else 0
+
+    # Hata basligi (en ustte)
+    if streams_fail:
+        error_header = "⚠️ **Hata Veren Kanallar**\n\n"
+        for ch_name, ch_err in streams_fail:
+            error_header += f"- **{ch_name}**: `{ch_err}`\n"
+        error_header += "\n---\n\n"
+    else:
+        error_header = "✅ **Tüm kanallar aktif**\n\n---\n\n"
 
     status = f"""# tr-iptv — Durum Raporu
 
 **Son güncelleme:** {build_time.strftime('%d %B %Y %H:%M')} (+0300)
 
-## Özet
+{error_header}## Özet
 
 | Metrik | Değer |
 |---|---|
@@ -354,14 +379,6 @@ def build_status(channels, channel_streams, schedules, prog_count, epg_fresh, bu
 |---|---|---|---|---|
 """
     status += "\n".join(ch_lines) + "\n"
-
-    if streams_fail:
-        status += f"""
-## Sorunlu Kanallar
-
-Aşağıdaki kanalların stream'ine ulaşılamadı:
-{chr(10).join(f'- {ch}' for ch in streams_fail)}
-"""
 
     status += f"""
 ## EPG Bilgisi

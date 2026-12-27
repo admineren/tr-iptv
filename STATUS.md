@@ -1,6 +1,10 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 02:44 (+0300)
+**Son güncelleme:** 28 December 2026 02:49 (+0300)
+
+✅ **Tüm kanallar aktif**
+
+---
 
 ## Özet
 
@@ -42,4 +46,4 @@
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 02:44*
+*Otomatik oluşturulmuştur — 2026-12-28 02:49*
