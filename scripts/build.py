@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""tr-iptv build script: generates playlist.m3u and epg.xml from channels.json + TRT yayin-akisi HTML."""
+"""tr-iptv build script: generates playlist.m3u, epg.xml and STATUS.md from channels.json + TRT yayin-akisi HTML."""
 
 import json, os, re, sys
 from datetime import datetime, timezone, timedelta
@@ -9,6 +9,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHANNELS_FILE = os.path.join(BASE_DIR, "channels.json")
 M3U_FILE = os.path.join(BASE_DIR, "playlist.m3u")
 EPG_FILE = os.path.join(BASE_DIR, "epg.xml")
+STATUS_FILE = os.path.join(BASE_DIR, "STATUS.md")
 EPG_URL = "https://raw.githubusercontent.com/admineren/tr-iptv/main/epg.xml"
 
 TRT_EPG_URL = "https://www.trt.net.tr/yayin-akisi"
@@ -17,7 +18,6 @@ TZ_OFFSET = "+0300"
 TURKEY_TZ = timezone(timedelta(hours=3))
 
 # Name mapping: HTML'de gorunen kanal adi -> channels.json slug
-# HTML'deki adlar genelde BUYUK harf, channels.json'da karisik
 NAME_TO_SLUG_OVERRIDE = {
     "TRT 1": "trt1",
     "TRT 2": "trt2",
@@ -43,6 +43,49 @@ NAME_TO_SLUG_OVERRIDE = {
 def load_channels():
     with open(CHANNELS_FILE, "r", encoding="utf-8") as f:
         return json.load(f)["channels"]
+
+
+def parse_epg_date(epg_path):
+    """EPG dosyasindaki ilk programme tarihini parse eder, yoksa None doner."""
+    if not os.path.isfile(epg_path):
+        return None
+    with open(epg_path, "r", encoding="utf-8") as f:
+        content = f.read()
+    # Ilk <programme start="YYYYMMDD...
+    m = re.search(r'<programme start="(\d{4})(\d{2})(\d{2})', content)
+    if not m:
+        return None
+    year, month, day = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    return datetime(year, month, day, tzinfo=TURKEY_TZ).date()
+
+
+def count_epg_programmes(epg_path):
+    if not os.path.isfile(epg_path):
+        return 0
+    with open(epg_path, "r", encoding="utf-8") as f:
+        return f.read().count("<programme ")
+
+
+def epg_cache_valid(force_epg=False):
+    """Mevcut EPG bugunun tarihine aitse ve >=100 program iceriyorsa True doner."""
+    if force_epg:
+        print("[epg] --force-epg: onbellek gecersiz sayiliyor")
+        return False
+    prog_count = count_epg_programmes(EPG_FILE)
+    if prog_count < 100:
+        print(f"[epg] Onbellekteki EPG'de {prog_count} program var (<100), yeniden cekilecek")
+        return False
+    epg_date = parse_epg_date(EPG_FILE)
+    today = datetime.now(TURKEY_TZ).date()
+    if epg_date is None:
+        print("[epg] Onbellekteki EPG tarihi okunamadi, yeniden cekilecek")
+        return False
+    if epg_date == today:
+        print(f"[epg] Onbellek guncel ({today}), EPG yeniden cekilmiyor ({prog_count} program)")
+        return True
+    else:
+        print(f"[epg] Onbellekteki EPG {epg_date} tarihli (bugun: {today}), yeniden cekiliyor")
+        return False
 
 
 def get_stream_resolution(subdomain):
@@ -79,6 +122,7 @@ def build_m3u(channels):
     lines = [
         f'#EXTM3U x-tvg-url="{EPG_URL}"',
     ]
+    channel_streams = {}  # slug -> {"master": url, "master_720": url, "res": str, "ok": bool}
     for ch in channels:
         slug = ch["slug"]
         sub = ch["subdomain"]
@@ -100,11 +144,19 @@ def build_m3u(channels):
             lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{logo}" group-title="{group}",{name} (720p)')
             lines.append(master_720_url)
 
+        channel_streams[slug] = {
+            "master": master_url,
+            "master_720": master_720_url if has_higher else None,
+            "res": max_res,
+            "ok": True,
+        }
+
     content = "\n".join(lines) + "\n"
     with open(M3U_FILE, "w", encoding="utf-8") as f:
         f.write(content)
     channel_count = len(channels)
     print(f"[m3u] {M3U_FILE} yazildi ({channel_count} kanal)")
+    return channel_streams
 
 
 def fetch_html():
@@ -122,34 +174,20 @@ def fetch_html():
 
 
 def extract_schedules(html):
-    """Regex ile HTML'den kanal programlarini cikarir.
-    
-    HTML yapisi:
-      <h2 class="card-texts">\n      KANAL ADI Yayın Akışı\n    </h2>
-      ...
-      <span class="livestream-time">\n              HH.MM\n            </span>
-      <span class="livestream-title">\n              PROGRAM ADI\n            </span>
-    """
-    schedules = {}  # slug -> [(time_str, title), ...]
-    
-    # Her kanal blogunu bul
-    # Kanal adi ile baslayip bir sonraki kanal adina veya HTML sonuna kadar al
+    """Regex ile HTML'den kanal programlarini cikarir."""
+    schedules = {}
     channel_pattern = re.compile(
         r'<h2 class="card-texts">\s*(.+?)\s+Yayın Akışı\s*</h2>'
         r'(.*?)(?=<h2 class="card-texts">|\Z)',
         re.DOTALL
     )
-    
     found_count = 0
     seen_slugs = set()
     for m in channel_pattern.finditer(html):
         name_raw = m.group(1).strip()
         content = m.group(2)
-        
-        # Slug bul
         slug = NAME_TO_SLUG_OVERRIDE.get(name_raw)
         if not slug:
-            # Case-insensitive ara
             for key, val in NAME_TO_SLUG_OVERRIDE.items():
                 if key.lower() == name_raw.lower():
                     slug = val
@@ -157,29 +195,23 @@ def extract_schedules(html):
         if not slug:
             print(f"  [epg] UYARI: '{name_raw}' kanali taninmadi, atlaniyor")
             continue
-        
-        # Programlari cikar
         prog_pattern = re.compile(
             r'livestream-time">\s*(\d+)[\.:](\d+)\s*</span>\s*'
             r'<span class="livestream-title">\s*(.*?)\s*</span>',
             re.DOTALL
         )
-        
         progs = []
         for pm in prog_pattern.finditer(content):
             hh, mm, title = pm.group(1), pm.group(2), pm.group(3)
-            # HTML entities temizle
             title = title.replace("&quot;", "\"").replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")
             progs.append((f"{hh}:{mm}", title.strip()))
-        
         if progs:
             if slug in seen_slugs:
-                continue  # HTML'de ayni kanal tekrar ediyor
+                continue
             seen_slugs.add(slug)
             schedules[slug] = progs
             found_count += 1
             print(f"  [epg] {name_raw} ({slug}): {len(progs)} program")
-    
     print(f"[epg] Toplam {found_count} kanal icin program bulundu")
     return schedules
 
@@ -208,7 +240,6 @@ def build_epg(channels, schedules):
 
     now_turkey = datetime.now(TURKEY_TZ)
     today = now_turkey.date()
-
     prog_count = 0
     seen_progs = set()
 
@@ -217,43 +248,29 @@ def build_epg(channels, schedules):
         if not tvg_id:
             print(f"  [epg] UYARI: {slug} icin tvg_id bulunamadi, atlaniyor")
             continue
+        if not prog_list:
+            continue
 
-        # Zaman sirala
         prog_list.sort(key=lambda x: x[0])
-
-        # Tarih atamasi:
-        # Ilk program bugune ait
-        # Eger bir programin saati bir oncekinden 7 saatten fazla geriye giderse
-        # (ornegin 23:xx -> 00:xx), gun atlamis demektir
         entries = []
         current_date = today
 
         for i, (time_str, title) in enumerate(prog_list):
             h, m = map(int, time_str.split(":"))
-
             if i > 0:
                 prev_h = int(prog_list[i-1][0].split(":")[0])
-                # Gece yarisi gecisi: onceki >= 20 ve simdiki < 7
                 if h < 7 and prev_h >= 20:
                     current_date += timedelta(days=1)
-                # Sabah gecisi: onceki < 7 ve simdiki >= 7 (yeni gun)
-                elif h >= 7 and prev_h < 7 and current_date == today:
-                    # Ilk bloktaki sabah programlari bugun, gece gecenler yarin
-                    pass
-
             dt = datetime(current_date.year, current_date.month, current_date.day,
                          h, m, 0, tzinfo=TURKEY_TZ)
             entries.append((dt, title))
 
-        # Her programin bitisini bir sonraki programa gore belirle
         for i in range(len(entries)):
             start_dt, title = entries[i]
-
             if i + 1 < len(entries):
                 end_dt = entries[i + 1][0]
             else:
                 end_dt = start_dt + timedelta(minutes=30)
-
             if end_dt <= start_dt:
                 end_dt = start_dt + timedelta(minutes=30)
 
@@ -275,29 +292,154 @@ def build_epg(channels, schedules):
         f.write("\n".join(lines) + "\n")
     print(f"[epg] {EPG_FILE} yazildi ({prog_count} program)")
 
-    return prog_count
+    return prog_count, today
+
+
+def build_status(channels, channel_streams, schedules, prog_count, epg_fresh, build_time):
+    """STATUS.md raporu olusturur."""
+    now_turkey = datetime.now(TURKEY_TZ)
+    total = len(channels)
+
+    # EPG'li channel id'lerini bul
+    epg_ch_ids = set()
+    for slug, _ in schedules.items():
+        for ch in channels:
+            if ch["slug"] == slug:
+                epg_ch_ids.add(ch["id"])
+    # Onbellekten gelen durumda schedules bos, epg.xml'den oku
+    if not schedules and os.path.isfile(EPG_FILE):
+        with open(EPG_FILE, "r") as f:
+            content = f.read()
+        epg_ch_ids = set(re.findall(r'channel id="([^"]+)"', content))
+
+    ch_lines = []
+    streams_ok = 0
+    streams_fail = []
+    for ch in channels:
+        slug = ch["slug"]
+        name = ch["name"]
+        sub = ch["subdomain"]
+        stream_info = channel_streams.get(slug, {})
+        res = stream_info.get("res", "?")
+        ok = stream_info.get("ok", True)
+        has_epg = ch["id"] in epg_ch_ids
+        epg_str = "✅ EPG" if has_epg else "❌ EPG yok"
+        status_icon = "✅" if ok else "❌"
+        ch_lines.append(f"| {name} | `{sub}` | {res} | {status_icon} | {epg_str} |")
+        if ok:
+            streams_ok += 1
+        else:
+            streams_fail.append(name)
+
+    epg_channels = len(epg_ch_ids)
+    epg_percent = round(epg_channels / total * 100) if total else 0
+
+    status = f"""# tr-iptv — Durum Raporu
+
+**Son güncelleme:** {build_time.strftime('%d %B %Y %H:%M')} (+0300)
+
+## Özet
+
+| Metrik | Değer |
+|---|---|
+| Toplam kanal | {total} |
+| Çalışan stream | {streams_ok}/{total} |
+| EPG'li kanal | {epg_channels}/{total} (%{epg_percent}) |
+| Toplam program | {prog_count} |
+| EPG tarihi | {now_turkey.date()} ({"güncel ✅" if epg_fresh else "yeniden çekildi"}) |
+
+## Kanallar
+
+| Kanal | Subdomain | Çözünürlük | Stream | EPG |
+|---|---|---|---|---|
+"""
+    status += "\n".join(ch_lines) + "\n"
+
+    if streams_fail:
+        status += f"""
+## Sorunlu Kanallar
+
+Aşağıdaki kanalların stream'ine ulaşılamadı:
+{chr(10).join(f'- {ch}' for ch in streams_fail)}
+"""
+
+    status += f"""
+## EPG Bilgisi
+
+- **Kaynak:** `{TRT_EPG_URL}`
+- **EPG dosyası:** `epg.xml` ({prog_count} program, {epg_channels} kanal)
+- **Zaman dilimi:** UTC+3 (Türkiye)
+
+---
+*Otomatik oluşturulmuştur — {build_time.strftime('%Y-%m-%d %H:%M')}*
+"""
+    with open(STATUS_FILE, "w", encoding="utf-8") as f:
+        f.write(status)
+    print(f"[status] {STATUS_FILE} yazildi ({total} kanal, {prog_count} program)")
 
 
 def main():
+    import argparse
+    parser = argparse.ArgumentParser(description="tr-iptv build script")
+    parser.add_argument("--force-epg", action="store_true",
+                        help="EPG onbelleğini zorla gecersiz kil ve yeniden cek")
+    args = parser.parse_args()
+
+    build_time = datetime.now(TURKEY_TZ)
+
     print("[build] tr-iptv build basliyor...")
     channels = load_channels()
     print(f"[build] {len(channels)} kanal yuklendi")
 
-    build_m3u(channels)
+    # M3U her zaman yeniden olusur
+    channel_streams = build_m3u(channels)
 
-    print("[epg] TRT yayin akisi sayfasi isleniyor...")
-    html = fetch_html()
-    schedules = extract_schedules(html)
+    # EPG akilli onbellekleme
+    prog_count = 0
+    schedules = {}
+    epg_fresh = False
 
-    if schedules:
-        prog_count = build_epg(channels, schedules)
-        channels_with_epg = len(schedules)
-        print(f"[epg] TOPLAM: {channels_with_epg}/{len(channels)} kanal, {prog_count} program")
-        if channels_with_epg < len(channels):
-            missing = [ch["name"] for ch in channels if ch["slug"] not in schedules]
-            print(f"[epg] UYARI: Eksik kanallar: {', '.join(missing)}")
+    if epg_cache_valid(force_epg=args.force_epg):
+        epg_fresh = True
+        prog_count = count_epg_programmes(EPG_FILE)
+        # schedules bos olacak, ama STATUS icin gerekli degil
     else:
-        print("[epg] EPG verisi alinamadi")
+        print("[epg] TRT yayin akisi sayfasi isleniyor...")
+        html = fetch_html()
+        schedules = extract_schedules(html)
+        if schedules:
+            prog_count, today = build_epg(channels, schedules)
+        else:
+            print("[epg] EPG verisi alinamadi")
+            # Mevcut EPG'yi koru
+            if os.path.isfile(EPG_FILE):
+                prog_count = count_epg_programmes(EPG_FILE)
+                print(f"[epg] Mevcut EPG korunuyor ({prog_count} program)")
+            else:
+                print("[epg] EPG dosyasi yok, bos birakiliyor")
+
+    # STATUS.md
+    build_status(channels, channel_streams, schedules, prog_count, epg_fresh, build_time)
+
+    # Ozet
+    if epg_fresh:
+        ch_ids_in_epg = set()
+        if os.path.isfile(EPG_FILE):
+            with open(EPG_FILE, "r") as f:
+                content = f.read()
+            ch_ids_in_epg = set(re.findall(r'channel id="([^"]+)"', content))
+        channels_with_epg = len(ch_ids_in_epg)
+        missing = [ch["name"] for ch in channels if ch["id"] not in ch_ids_in_epg]
+    else:
+        epg_ch_ids_built = set()
+        for ch in channels:
+            if ch["slug"] in schedules:
+                epg_ch_ids_built.add(ch["id"])
+        channels_with_epg = len(epg_ch_ids_built)
+        missing = [ch["name"] for ch in channels if ch["id"] not in epg_ch_ids_built]
+    print(f"\n[build] OZET: {len(channels)} kanal, {prog_count} EPG programi, {channels_with_epg} kanal EPG'li")
+    if missing:
+        print(f"[build] UYARI: EPG'siz kanallar: {', '.join(missing)}")
 
 
 if __name__ == "__main__":

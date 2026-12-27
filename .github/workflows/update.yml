@@ -17,11 +17,11 @@ jobs:
       - name: Install dependencies
         run: pip install --quiet urllib3
       - name: Build playlist and EPG
-        run: python scripts/build.py
+        run: python scripts/build.py --force-epg
       - name: Commit and push
         run: |
           git config user.name "tr-iptv-bot[bot]"
           git config user.email "180888924+tr-iptv-bot[bot]@users.noreply.github.com"
-          git add playlist.m3u epg.xml channels.json
+          git add playlist.m3u epg.xml channels.json STATUS.md
           git diff --cached --quiet || git commit -m "[Bot] Auto-update playlist and EPG" --no-verify
           git push
