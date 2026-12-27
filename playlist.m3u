@@ -1,0 +1,34 @@
+#EXTM3U
+#PLAYLIST:tr-iptv (TRT Canli Yayinlari)
+#EXTVLCOPT:network-caching=1000
+#EXTINF:-1 tvg-url="https://raw.githubusercontent.com/admineren/tr-iptv/main/epg.xml",tr-iptv playlist
+#EXTINF:-1 tvg-id="trt1.tr" tvg-logo="https://www.trt.com.tr/Content/Images/Channel/trt1.png" group-title="TRT Genel",TRT 1
+https://tv-trt1.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trt2.tr" tvg-logo="https://www.trt.com.tr/Content/Images/Channel/trt2.png" group-title="TRT Genel",TRT 2
+https://tv-trt2.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trthaber.tr" tvg-logo="https://www.trt.com.tr/Content/Images/Channel/trthaber.png" group-title="TRT Haber",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtspor1.tr" tvg-logo="https://www.trt.com.tr/Content/Images/Channel/trtspor.png" group-title="TRT Spor",TRT Spor 1
+https://tv-trtspor1.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtspor2.tr" tvg-logo="https://www.trt.com.tr/Content/Images/Channel/trtsporyildiz.png" group-title="TRT Spor",TRT Spor 2
+https://tv-trtspor2.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtbelgesel.tr" tvg-logo="https://www.trt.com.tr/Content/Images/Channel/trtbelgesel.png" group-title="TRT Genel",TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtcocuk.tr" tvg-logo="https://www.trt.com.tr/Content/Images/Channel/trtcocuk.png" group-title="TRT Çocuk",TRT Çocuk
+https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtmuzik.tr" tvg-logo="https://www.trt.com.tr/Content/Images/Channel/trtmuzik.png" group-title="TRT Genel",TRT Müzik
+https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtturk.tr" tvg-logo="https://www.trt.com.tr/Content/Images/Channel/trtturk.png" group-title="TRT Genel",TRT Türk
+https://tv-trtturk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtavaz.tr" tvg-logo="https://www.trt.com.tr/Content/Images/Channel/trtavaz.png" group-title="TRT Genel",TRT Avaz
+https://tv-trtavaz.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtworld.tr" tvg-logo="https://www.trt.com.tr/Content/Images/Channel/trtworld.png" group-title="TRT Genel",TRT World
+https://tv-trtworld.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtkurdi.tr" tvg-logo="https://www.trt.com.tr/Content/Images/Channel/trtkurdi.png" group-title="TRT Genel",TRT Kurdî
+https://tv-trt-kurdi.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtdiyanetcocuk.tr" tvg-logo="https://www.trt.com.tr/Content/Images/Channel/trtdiyanet.png" group-title="TRT Çocuk",TRT Diyanet Çocuk
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtgenc.tr" tvg-logo="https://www.trt.com.tr/Content/Images/Channel/trtgenc.png" group-title="TRT Genel",TRT Genç
+https://tv-trtgenc.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtarabi.tr" tvg-logo="https://www.trt.com.tr/Content/Images/Channel/trtarabi.png" group-title="TRT Genel",TRT Arabiya
+https://tv-trtarabi.medya.trt.com.tr/master_720.m3u8

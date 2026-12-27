@@ -1,0 +1,19 @@
+{
+  "channels": [
+    {"id":"trt1.tr","name":"TRT 1","slug":"trt1","tvg_logo":"https://www.trt.com.tr/Content/Images/Channel/trt1.png","stream_url":"https://tv-trt1.medya.trt.com.tr/master_720.m3u8","group":"TRT Genel"},
+    {"id":"trt2.tr","name":"TRT 2","slug":"trt2","tvg_logo":"https://www.trt.com.tr/Content/Images/Channel/trt2.png","stream_url":"https://tv-trt2.medya.trt.com.tr/master_720.m3u8","group":"TRT Genel"},
+    {"id":"trthaber.tr","name":"TRT Haber","slug":"trthaber","tvg_logo":"https://www.trt.com.tr/Content/Images/Channel/trthaber.png","stream_url":"https://tv-trthaber.medya.trt.com.tr/master_720.m3u8","group":"TRT Haber"},
+    {"id":"trtspor1.tr","name":"TRT Spor 1","slug":"trtspor1","tvg_logo":"https://www.trt.com.tr/Content/Images/Channel/trtspor.png","stream_url":"https://tv-trtspor1.medya.trt.com.tr/master_720.m3u8","group":"TRT Spor"},
+    {"id":"trtspor2.tr","name":"TRT Spor 2","slug":"trtspor2","tvg_logo":"https://www.trt.com.tr/Content/Images/Channel/trtsporyildiz.png","stream_url":"https://tv-trtspor2.medya.trt.com.tr/master_720.m3u8","group":"TRT Spor"},
+    {"id":"trtbelgesel.tr","name":"TRT Belgesel","slug":"trtbelgesel","tvg_logo":"https://www.trt.com.tr/Content/Images/Channel/trtbelgesel.png","stream_url":"https://tv-trtbelgesel.medya.trt.com.tr/master_720.m3u8","group":"TRT Genel"},
+    {"id":"trtcocuk.tr","name":"TRT Çocuk","slug":"trtcocuk","tvg_logo":"https://www.trt.com.tr/Content/Images/Channel/trtcocuk.png","stream_url":"https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8","group":"TRT Çocuk"},
+    {"id":"trtmuzik.tr","name":"TRT Müzik","slug":"trtmuzik","tvg_logo":"https://www.trt.com.tr/Content/Images/Channel/trtmuzik.png","stream_url":"https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8","group":"TRT Genel"},
+    {"id":"trtturk.tr","name":"TRT Türk","slug":"trtturk","tvg_logo":"https://www.trt.com.tr/Content/Images/Channel/trtturk.png","stream_url":"https://tv-trtturk.medya.trt.com.tr/master_720.m3u8","group":"TRT Genel"},
+    {"id":"trtavaz.tr","name":"TRT Avaz","slug":"trtavaz","tvg_logo":"https://www.trt.com.tr/Content/Images/Channel/trtavaz.png","stream_url":"https://tv-trtavaz.medya.trt.com.tr/master_720.m3u8","group":"TRT Genel"},
+    {"id":"trtworld.tr","name":"TRT World","slug":"trtworld","tvg_logo":"https://www.trt.com.tr/Content/Images/Channel/trtworld.png","stream_url":"https://tv-trtworld.medya.trt.com.tr/master_720.m3u8","group":"TRT Genel"},
+    {"id":"trtkurdi.tr","name":"TRT Kurdî","slug":"trtkurdi","tvg_logo":"https://www.trt.com.tr/Content/Images/Channel/trtkurdi.png","stream_url":"https://tv-trt-kurdi.medya.trt.com.tr/master_720.m3u8","group":"TRT Genel"},
+    {"id":"trtdiyanetcocuk.tr","name":"TRT Diyanet Çocuk","slug":"trtdiyanetcocuk","tvg_logo":"https://www.trt.com.tr/Content/Images/Channel/trtdiyanet.png","stream_url":"https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8","group":"TRT Çocuk"},
+    {"id":"trtgenc.tr","name":"TRT Genç","slug":"trtgenc","tvg_logo":"https://www.trt.com.tr/Content/Images/Channel/trtgenc.png","stream_url":"https://tv-trtgenc.medya.trt.com.tr/master_720.m3u8","group":"TRT Genel"},
+    {"id":"trtarabi.tr","name":"TRT Arabiya","slug":"trtarabi","tvg_logo":"https://www.trt.com.tr/Content/Images/Channel/trtarabi.png","stream_url":"https://tv-trtarabi.medya.trt.com.tr/master_720.m3u8","group":"TRT Genel"}
+  ]
+}
