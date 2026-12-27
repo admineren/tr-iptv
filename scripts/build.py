@@ -36,6 +36,7 @@ NAME_TO_SLUG_OVERRIDE = {
     "TRT ARABİ": "trtarabi",
     "TRT ARABI": "trtarabi",
     "TRT Arabiya": "trtarabi",
+    "TRT EBA": "trteba",
 }
 
 
