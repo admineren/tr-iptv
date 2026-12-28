@@ -58,7 +58,7 @@
     <icon src="https://cdn-i.pr.trt.com.tr/trtportal/trtgenc-logo-yeni-21660543.png"/>
   </channel>
   <channel id="trtarabi.tr">
-    <display-name>TRT Arabiya</display-name>
+    <display-name>TRT Arabi</display-name>
     <icon src="https://cdn-i.pr.trt.com.tr/trttv/7027905.png"/>
   </channel>
   <channel id="trteba.tr">
@@ -1988,13 +1988,13 @@
     <title>İstanbul Muhafızları Çocuk</title>
   </programme>
   <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="minikacocuk.tr">
-    <title>Maceracı Yüzgeçler Çocuk •</title>
+    <title>Maceracı Yüzgeçler Çocuk</title>
   </programme>
   <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="minikacocuk.tr">
     <title>Maceracı Yüzgeçler 0</title>
   </programme>
   <programme start="20261228044500 +0300" stop="20261228050000 +0300" channel="minikacocuk.tr">
-    <title>Maceracı Yüzgeçler Çocuk</title>
+    <title>Maceracı Yüzgeçler Çocuk •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="minikacocuk.tr">
     <title>Bi' Adada Bi' Arada Çocuk</title>
@@ -2706,6 +2706,336 @@
   </programme>
   <programme start="20261228234500 +0300" stop="20261229001500 +0300" channel="teve2.tr">
     <title>Kanıt 0</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="trtarabi.tr">
+    <title>News Uluslararası</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228003000 +0300" stop="20261228010000 +0300" channel="trtarabi.tr">
+    <title>Tafaul Uluslararası</title>
+  </programme>
+  <programme start="20261228003000 +0300" stop="20261228010000 +0300" channel="trtarabi.tr">
+    <title>Tafaul</title>
+  </programme>
+  <programme start="20261228003000 +0300" stop="20261228010000 +0300" channel="trtarabi.tr">
+    <title>Mukabala Hassa</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="trtarabi.tr">
+    <title>News Uluslararası</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228020000 +0300" channel="trtarabi.tr">
+    <title>Al Malab Uluslararası</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228020000 +0300" channel="trtarabi.tr">
+    <title>El Melab</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="trtarabi.tr">
+    <title>News Uluslararası</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228030000 +0300" channel="trtarabi.tr">
+    <title>Qissa Wa Ma Fiha Uluslararası</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228030000 +0300" channel="trtarabi.tr">
+    <title>Fil İqtisad (Biz)</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228030000 +0300" channel="trtarabi.tr">
+    <title>Qissa Vema Fiha</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228030000 +0300" channel="trtarabi.tr">
+    <title>Wa Lana Waqfa</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="trtarabi.tr">
+    <title>Al Alam Al Yawm Uluslararası</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="trtarabi.tr">
+    <title>El Alem El Yevm</title>
+  </programme>
+  <programme start="20261228035000 +0300" stop="20261228042000 +0300" channel="trtarabi.tr">
+    <title>Doc - Melaffat Uluslararası</title>
+  </programme>
+  <programme start="20261228035000 +0300" stop="20261228042000 +0300" channel="trtarabi.tr">
+    <title>Malafat</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="trtarabi.tr">
+    <title>Wa Lana Waqfa Uluslararası •</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="trtarabi.tr">
+    <title>Wa Lana Waqfa</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228043000 +0300" stop="20261228044500 +0300" channel="trtarabi.tr">
+    <title>Tafaul</title>
+  </programme>
+  <programme start="20261228044500 +0300" stop="20261228050000 +0300" channel="trtarabi.tr">
+    <title>Müzelerin Yıldızları</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trtarabi.tr">
+    <title>News Uluslararası</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="trtarabi.tr">
+    <title>Qissa Wa Ma Fiha Uluslararası</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="trtarabi.tr">
+    <title>El Melab</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="trtarabi.tr">
+    <title>Qissa Vema Fiha</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="trtarabi.tr">
+    <title>Mukabala Hassa</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="trtarabi.tr">
+    <title>Yeni Sabah Uluslararası</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="trtarabi.tr">
+    <title>Yeni Sabah</title>
+  </programme>
+  <programme start="20261228065000 +0300" stop="20261228070000 +0300" channel="trtarabi.tr">
+    <title>Müzelerin Yıldızları</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="trtarabi.tr">
+    <title>Al Alam Al Yawm Uluslararası</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="trtarabi.tr">
+    <title>El Alem El Yevm</title>
+  </programme>
+  <programme start="20261228075000 +0300" stop="20261228082000 +0300" channel="trtarabi.tr">
+    <title>Yeryüzleri Uluslararası</title>
+  </programme>
+  <programme start="20261228075000 +0300" stop="20261228082000 +0300" channel="trtarabi.tr">
+    <title>Yeryüzleri</title>
+  </programme>
+  <programme start="20261228075000 +0300" stop="20261228080000 +0300" channel="trtarabi.tr">
+    <title>Malafat</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="trtarabi.tr">
+    <title>News Uluslararası</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228083000 +0300" stop="20261228090000 +0300" channel="trtarabi.tr">
+    <title>Tafaul Uluslararası</title>
+  </programme>
+  <programme start="20261228083000 +0300" stop="20261228090000 +0300" channel="trtarabi.tr">
+    <title>Tafaul</title>
+  </programme>
+  <programme start="20261228083000 +0300" stop="20261228090000 +0300" channel="trtarabi.tr">
+    <title>Wa Lana Waqfa</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="trtarabi.tr">
+    <title>News Uluslararası</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228093000 +0300" stop="20261228100000 +0300" channel="trtarabi.tr">
+    <title>Athar Uluslararası</title>
+  </programme>
+  <programme start="20261228093000 +0300" stop="20261228100000 +0300" channel="trtarabi.tr">
+    <title>Fil İqtisad (Biz)</title>
+  </programme>
+  <programme start="20261228093000 +0300" stop="20261228100000 +0300" channel="trtarabi.tr">
+    <title>Stories Of Resilience</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="trtarabi.tr">
+    <title>Yeni Sabah Uluslararası</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="trtarabi.tr">
+    <title>Yeni Sabah</title>
+  </programme>
+  <programme start="20261228105000 +0300" stop="20261228112000 +0300" channel="trtarabi.tr">
+    <title>Müzelerin Yıldızları</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228113000 +0300" channel="trtarabi.tr">
+    <title>News Uluslararası</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228113000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228113000 +0300" stop="20261228120000 +0300" channel="trtarabi.tr">
+    <title>Al Malab Uluslararası</title>
+  </programme>
+  <programme start="20261228113000 +0300" stop="20261228120000 +0300" channel="trtarabi.tr">
+    <title>El Melab</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="trtarabi.tr">
+    <title>Wa Lana Waqfa Uluslararası</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="trtarabi.tr">
+    <title>Wa Lana Waqfa</title>
+  </programme>
+  <programme start="20261228123000 +0300" stop="20261228124500 +0300" channel="trtarabi.tr">
+    <title>Stories Of Resilience</title>
+  </programme>
+  <programme start="20261228124500 +0300" stop="20261228131500 +0300" channel="trtarabi.tr">
+    <title>Doc - Melaffat Uluslararası</title>
+  </programme>
+  <programme start="20261228124500 +0300" stop="20261228130000 +0300" channel="trtarabi.tr">
+    <title>Malafat</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="trtarabi.tr">
+    <title>News Uluslararası</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228135000 +0300" stop="20261228142000 +0300" channel="trtarabi.tr">
+    <title>Doc - Melaffat Uluslararası</title>
+  </programme>
+  <programme start="20261228135000 +0300" stop="20261228142000 +0300" channel="trtarabi.tr">
+    <title>Malafat</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="trtarabi.tr">
+    <title>News Uluslararası</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228150000 +0300" channel="trtarabi.tr">
+    <title>Stories Of Resilience Uluslararası</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228150000 +0300" channel="trtarabi.tr">
+    <title>Fil İqtisad (Biz)</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228150000 +0300" channel="trtarabi.tr">
+    <title>Stories Of Resilience</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228150000 +0300" channel="trtarabi.tr">
+    <title>Mukabala Hassa</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="trtarabi.tr">
+    <title>News Uluslararası</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228160000 +0300" channel="trtarabi.tr">
+    <title>Qissa Wa Ma Fiha Uluslararası</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228160000 +0300" channel="trtarabi.tr">
+    <title>Qissa Vema Fiha</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228160000 +0300" channel="trtarabi.tr">
+    <title>El Melab</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="trtarabi.tr">
+    <title>News Uluslararası</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228170000 +0300" channel="trtarabi.tr">
+    <title>Tafaul Uluslararası</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228170000 +0300" channel="trtarabi.tr">
+    <title>Tafaul</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228170000 +0300" channel="trtarabi.tr">
+    <title>Wa Lana Waqfa</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="trtarabi.tr">
+    <title>News Uluslararası</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228175000 +0300" stop="20261228182000 +0300" channel="trtarabi.tr">
+    <title>Müzelerin Yıldızları</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="trtarabi.tr">
+    <title>News Uluslararası</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228190000 +0300" channel="trtarabi.tr">
+    <title>Fil Iqtisad Uluslararası</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228190000 +0300" channel="trtarabi.tr">
+    <title>Fil İqtisad (Biz)</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="trtarabi.tr">
+    <title>News Uluslararası</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228192500 +0300" channel="trtarabi.tr">
+    <title>El Melab</title>
+  </programme>
+  <programme start="20261228192500 +0300" stop="20261228195500 +0300" channel="trtarabi.tr">
+    <title>Müzelerin Yıldızları</title>
+  </programme>
+  <programme start="20261228193000 +0300" stop="20261228200000 +0300" channel="trtarabi.tr">
+    <title>Al Malab Uluslararası</title>
+  </programme>
+  <programme start="20261228193000 +0300" stop="20261228200000 +0300" channel="trtarabi.tr">
+    <title>El Melab</title>
+  </programme>
+  <programme start="20261228193000 +0300" stop="20261228200000 +0300" channel="trtarabi.tr">
+    <title>Tafaul</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="trtarabi.tr">
+    <title>Wa Lana Waqfa Uluslararası</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="trtarabi.tr">
+    <title>Wa Lana Waqfa</title>
+  </programme>
+  <programme start="20261228203000 +0300" stop="20261228204500 +0300" channel="trtarabi.tr">
+    <title>Stories Of Resilience</title>
+  </programme>
+  <programme start="20261228204500 +0300" stop="20261228211500 +0300" channel="trtarabi.tr">
+    <title>Yeryüzleri Uluslararası</title>
+  </programme>
+  <programme start="20261228204500 +0300" stop="20261228205000 +0300" channel="trtarabi.tr">
+    <title>Yeryüzleri</title>
+  </programme>
+  <programme start="20261228205000 +0300" stop="20261228210000 +0300" channel="trtarabi.tr">
+    <title>Müzelerin Yıldızları</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="trtarabi.tr">
+    <title>Stories Of Resilience</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="trtarabi.tr">
+    <title>Ala Mewed</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="trtarabi.tr">
+    <title>Min Ankara</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228220000 +0300" channel="trtarabi.tr">
+    <title>Tafaul</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228220000 +0300" channel="trtarabi.tr">
+    <title>Stories Of Resilience</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228223000 +0300" channel="trtarabi.tr">
+    <title>News</title>
+  </programme>
+  <programme start="20261228223000 +0300" stop="20261228224500 +0300" channel="trtarabi.tr">
+    <title>Mukabala Hassa</title>
+  </programme>
+  <programme start="20261228224500 +0300" stop="20261228231500 +0300" channel="trtarabi.tr">
+    <title>Yeryüzleri</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="trtarabi.tr">
+    <title>El Alem El Yevm</title>
+  </programme>
+  <programme start="20261228235000 +0300" stop="20261229002000 +0300" channel="trtarabi.tr">
+    <title>Malafat</title>
   </programme>
   <programme start="20261228001500 +0300" stop="20261228023500 +0300" channel="trt1.tr">
     <title>Güneşli Günler</title>
@@ -4733,7 +5063,7 @@
     <title>Mukabele</title>
   </programme>
   <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="vavtv.tr">
-    <title>Doğu'dan Batı'ya Tarih Ulusal •</title>
+    <title>Doğu'dan Batı'ya Tarih Ulusal</title>
   </programme>
   <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="vavtv.tr">
     <title>Anıların İzinde</title>
@@ -4745,7 +5075,7 @@
     <title>Kur'an Yolu</title>
   </programme>
   <programme start="20261228044500 +0300" stop="20261228050000 +0300" channel="vavtv.tr">
-    <title>Hikayelerle 40 Hadis Ulusal</title>
+    <title>Hikayelerle 40 Hadis Ulusal •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="vavtv.tr">
     <title>Son Davet Ulusal</title>

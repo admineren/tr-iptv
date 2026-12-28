@@ -55,9 +55,9 @@ https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="trtgenc.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/trtgenc-logo-yeni-21660543.png" group-title="Ulusal",TRT Genç (720p)
 https://tv-trtgenc.medya.trt.com.tr/master_720.m3u8
-#EXTINF:-1 tvg-id="trtarabi.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027905.png" group-title="Uluslararası",TRT Arabiya (1080p)
+#EXTINF:-1 tvg-id="trtarabi.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027905.png" group-title="Uluslararası",TRT Arabi (1080p)
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="trtarabi.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027905.png" group-title="Uluslararası",TRT Arabiya (720p)
+#EXTINF:-1 tvg-id="trtarabi.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027905.png" group-title="Uluslararası",TRT Arabi (720p)
 https://tv-trtarabi.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="trteba.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/17936012.png" group-title="Eğitim",TRT EBA İlkokul (720p)
 https://tv-e-okul00.medya.trt.com.tr/master.m3u8

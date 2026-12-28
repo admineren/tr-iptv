@@ -22,8 +22,7 @@ TRT_NAME_TO_SLUG = {
     "TRT HABER": "trthaber", "TRT SPOR": "trtspor1", "TRT SPOR YILDIZ": "trtspor2",
     "TRT MÜZİK": "trtmuzik", "TRT ÇOCUK": "trtcocuk", "TRT DİYANET ÇOCUK": "trtdiyanetcocuk",
     "TRT TÜRK": "trtturk", "TRT AVAZ": "trtavaz", "TRT KURDÎ": "trtkurdi",
-    "TRT WORLD": "trtworld", "TRT Genç": "trtgenc", "TRT ARABİ": "trtarabi",
-    "TRT ARABI": "trtarabi", "TRT Arabiya": "trtarabi", "TRT EBA": "trteba-ortaokul",
+    "TRT WORLD": "trtworld", "TRT Genç": "trtgenc", "TRT EBA": "trteba-ortaokul",
 }
 
 

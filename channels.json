@@ -14,7 +14,7 @@
     {"id":"trtkurdi.tr","name":"TRT Kurdî","slug":"trtkurdi","subdomain":"tv-trtkurdi","tvg_logo":"https://cdn-i.pr.trt.com.tr/trttv/14812637.png","group":"Uluslararası"},
     {"id":"trtdiyanetcocuk.tr","name":"TRT Diyanet Çocuk","slug":"trtdiyanetcocuk","subdomain":"tv-trtdiyanetcocuk","tvg_logo":"https://cdn-i.pr.trt.com.tr/trttv/16370726.png","group":"Çocuk"},
     {"id":"trtgenc.tr","name":"TRT Genç","slug":"trtgenc","subdomain":"tv-trtgenc","tvg_logo":"https://cdn-i.pr.trt.com.tr/trtportal/trtgenc-logo-yeni-21660543.png","group":"Ulusal"},
-    {"id":"trtarabi.tr","name":"TRT Arabiya","slug":"trtarabi","subdomain":"tv-trtarabi","tvg_logo":"https://cdn-i.pr.trt.com.tr/trttv/7027905.png","group":"Uluslararası"},
+    {"id":"trtarabi.tr","name":"TRT Arabi","slug":"trtarabi","subdomain":"tv-trtarabi","tvg_logo":"https://cdn-i.pr.trt.com.tr/trttv/7027905.png","group":"Uluslararası","epg_slug":"trt-arabi"},
     {"id":"trteba.tr","name":"TRT EBA İlkokul","slug":"trteba-ilkokul","subdomain":"tv-e-okul00","tvg_logo":"https://cdn-i.pr.trt.com.tr/trtportal/17936012.png","group":"Eğitim"},
     {"id":"trteba.tr","name":"TRT EBA Ortaokul","slug":"trteba-ortaokul","subdomain":"tv-e-okul01","tvg_logo":"https://cdn-i.pr.trt.com.tr/trtportal/17936012.png","group":"Eğitim"},
     {"id":"trteba.tr","name":"TRT EBA Lise","slug":"trteba-lise","subdomain":"tv-e-okul02","tvg_logo":"https://cdn-i.pr.trt.com.tr/trtportal/17936012.png","group":"Eğitim"},
