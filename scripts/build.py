@@ -112,7 +112,15 @@ def get_stream_info(subdomain, stream_url_override=None, stream_url_fallback=Non
         return (f"HATA", False, f"YouTube: {height_or_err}"), stream_url_override
 
     def _try_url(url, timeout=15):
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Referer": "https://www.atv.com.tr/"})
+        # Stream URL'ye gore dinamik Referer belirle
+        ref = "https://www.atv.com.tr/"
+        if "tele1" in url: ref = "https://tele1.com.tr/"
+        elif "ensonhaber" in url: ref = "https://www.ensonhaber.com/"
+        elif "halktv" in url: ref = "https://halktv.com.tr/"
+        elif "bikanal" in url: ref = "https://www.bikanal.com/"
+        elif "beyaztv" in url: ref = "https://www.beyaztv.com.tr/"
+        elif "dogus.daioncdn" in url: ref = "https://www.ntv.com.tr/"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Referer": ref})
         with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
             return resp.read().decode("utf-8", errors="replace")
 

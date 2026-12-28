@@ -571,7 +571,7 @@
       "slug": "haberglobal",
       "tvg_logo": "https://televizyon.com.tr/logos/haber-global.webp",
       "group": "Haber",
-      "stream_url": "https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8",
+      "stream_url": "https://www.youtube.com/watch?v=EqoCJ8BPxtE",
       "subdomain": "",
       "epg_slug": "haber-global"
     },
@@ -581,7 +581,7 @@
       "slug": "haberturk",
       "tvg_logo": "https://televizyon.com.tr/logos/haberturk.webp",
       "group": "Haber",
-      "stream_url": "https://tv.ensonhaber.com/haberturk/haberturk.m3u8",
+      "stream_url": "https://www.youtube.com/watch?v=LKrcsLN1-n0",
       "subdomain": "",
       "epg_slug": "haberturk"
     },
@@ -642,7 +642,8 @@
       "tvg_logo": "https://televizyon.com.tr/logos/diyanet-tv.webp",
       "group": "Yaşam",
       "stream_url": "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8",
-      "subdomain": ""
+      "subdomain": "",
+      "epg_slug": "trt-diyanet"
     },
     {
       "id": "kontv.tr",
@@ -661,7 +662,8 @@
       "tvg_logo": "https://www.bikanal.com/frontend/img/logo-dark.webp",
       "group": "Ulusal",
       "stream_url": "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8",
-      "subdomain": ""
+      "subdomain": "",
+      "epg_slug": "bi-kanal-tv"
     },
     {
       "id": "sifirtv.tr",
@@ -672,6 +674,16 @@
       "stream_url": "https://www.youtube.com/watch?v=vlRZalOw7VI",
       "subdomain": "",
       "epg_slug": "sifir-tv"
+    },
+    {
+      "id": "turkmeneli.tr",
+      "name": "Türkmeneli TV",
+      "slug": "turkmeneli",
+      "tvg_logo": "https://imagecdn.turkmenelitv.com/logo-turk.png",
+      "group": "Ulusal",
+      "stream_url": "https://stream-135962.castr.net/5ff366a512987e2c0a3dabfe/live_c0fe2ca0d9bf11f18685530ed38e3843/index.m3u8",
+      "subdomain": "",
+      "epg_slug": "turkmeneli-tv"
     }
   ]
 }

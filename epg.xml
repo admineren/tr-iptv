@@ -273,6 +273,10 @@
     <display-name>Sıfır TV</display-name>
     <icon src="https://yt3.googleusercontent.com/IpX5UbYPLbznJounko5VwwOYI6YTC467HUpRudPQQJC84GHOVbsecIox3njypf8tFYQtUHKWG24=s900-c-k-c0x00ffffff-no-rj"/>
   </channel>
+  <channel id="turkmeneli.tr">
+    <display-name>Türkmeneli TV</display-name>
+    <icon src="https://imagecdn.turkmenelitv.com/logo-turk.png"/>
+  </channel>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="tv360.tr">
     <title>Yumurcak Veda</title>
   </programme>
@@ -2027,6 +2031,54 @@
   </programme>
   <programme start="20261228233000 +0300" stop="20261229000000 +0300" channel="beyaztv.tr">
     <title>Beyaz Futbol</title>
+  </programme>
+  <programme start="20261228001500 +0300" stop="20261228013000 +0300" channel="bikanal.tr">
+    <title>Herkül Yeniden Doğuyor</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228030000 +0300" channel="bikanal.tr">
+    <title>Meteor Kıyameti</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228043000 +0300" channel="bikanal.tr">
+    <title>Uzaylı Tehdidi</title>
+  </programme>
+  <programme start="20261228043000 +0300" stop="20261228060000 +0300" channel="bikanal.tr">
+    <title>Yüce Thor</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228073000 +0300" channel="bikanal.tr">
+    <title>Megaboa Yılan</title>
+  </programme>
+  <programme start="20261228073000 +0300" stop="20261228090000 +0300" channel="bikanal.tr">
+    <title>Top Gunner: Tehlike Bölgesi</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228103000 +0300" channel="bikanal.tr">
+    <title>Mezar İstilacısı</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228120000 +0300" channel="bikanal.tr">
+    <title>Herkül Yeniden Doğuyor</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228133000 +0300" channel="bikanal.tr">
+    <title>Android Polis</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228150000 +0300" channel="bikanal.tr">
+    <title>Meth Gator'a Saldırı</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228163000 +0300" channel="bikanal.tr">
+    <title>Mega Piton Yaratığa Karşı</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228180000 +0300" channel="bikanal.tr">
+    <title>Amerika Batıyor</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228193000 +0300" channel="bikanal.tr">
+    <title>Ben-hur Adına</title>
+  </programme>
+  <programme start="20261228193000 +0300" stop="20261228210000 +0300" channel="bikanal.tr">
+    <title>Dune Gezegeni</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228223000 +0300" channel="bikanal.tr">
+    <title>Vay Arkadaş</title>
+  </programme>
+  <programme start="20261228223000 +0300" stop="20261228230000 +0300" channel="bikanal.tr">
+    <title>Amerika Batıyor</title>
   </programme>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="cnnturk.tr">
     <title>Tarafsız Bölge</title>
@@ -7707,6 +7759,324 @@
   <programme start="20261228235000 +0300" stop="20261229002000 +0300" channel="trtcocuk.tr">
     <title>Sagun</title>
   </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="diyanettv.tr">
+    <title>Çocuk Edebiyatı</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="diyanettv.tr">
+    <title>Yeni Güne Merhaba</title>
+  </programme>
+  <programme start="20261228003000 +0300" stop="20261228013000 +0300" channel="diyanettv.tr">
+    <title>Selman Tuna İle Güzergah</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228020000 +0300" channel="diyanettv.tr">
+    <title>5 Vakit Yolda</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228020000 +0300" channel="diyanettv.tr">
+    <title>Mavera</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228020000 +0300" channel="diyanettv.tr">
+    <title>Hatırda Kalanlar</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="diyanettv.tr">
+    <title>Doğu Batı Arasında</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228024500 +0300" channel="diyanettv.tr">
+    <title>Nebiler Tarihi</title>
+  </programme>
+  <programme start="20261228024500 +0300" stop="20261228030000 +0300" channel="diyanettv.tr">
+    <title>Aşr-ı Şerif</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="diyanettv.tr">
+    <title>Diyanet Ana Haber</title>
+  </programme>
+  <programme start="20261228033000 +0300" stop="20261228040000 +0300" channel="diyanettv.tr">
+    <title>İyilik Vakti</title>
+  </programme>
+  <programme start="20261228033000 +0300" stop="20261228040000 +0300" channel="diyanettv.tr">
+    <title>Tarih ve Ötesi</title>
+  </programme>
+  <programme start="20261228033000 +0300" stop="20261228040000 +0300" channel="diyanettv.tr">
+    <title>Engel Ve Azim</title>
+  </programme>
+  <programme start="20261228033000 +0300" stop="20261228040000 +0300" channel="diyanettv.tr">
+    <title>Gençlik Makamı</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="diyanettv.tr">
+    <title>Kalemin İzinde</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="diyanettv.tr">
+    <title>5 Vakit Yolda</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="diyanettv.tr">
+    <title>İlmihal</title>
+  </programme>
+  <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="diyanettv.tr">
+    <title>Din Hizmetine Adanmış Ömürler</title>
+  </programme>
+  <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="diyanettv.tr">
+    <title>Hz. Ömer</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228051500 +0300" channel="diyanettv.tr">
+    <title>Burhan İşliyen İle Hacı Bayram Kürsüsünden</title>
+  </programme>
+  <programme start="20261228051500 +0300" stop="20261228054500 +0300" channel="diyanettv.tr">
+    <title>Manidar Kelimeler</title>
+  </programme>
+  <programme start="20261228051500 +0300" stop="20261228054500 +0300" channel="diyanettv.tr">
+    <title>İslam Alimleri</title>
+  </programme>
+  <programme start="20261228051500 +0300" stop="20261228053000 +0300" channel="diyanettv.tr">
+    <title>Kardeş Vatanlar</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="diyanettv.tr">
+    <title>Riyazüs Salihin Okumaları</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="diyanettv.tr">
+    <title>Çocuk Edebiyatı</title>
+  </programme>
+  <programme start="20261228054500 +0300" stop="20261228060000 +0300" channel="diyanettv.tr">
+    <title>Osmanlı Padişahları</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="diyanettv.tr">
+    <title>Kuran Öğreniyorum</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="diyanettv.tr">
+    <title>Kur'an Öğreniyorum</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="diyanettv.tr">
+    <title>Engel Ve Azim</title>
+  </programme>
+  <programme start="20261228063000 +0300" stop="20261228070000 +0300" channel="diyanettv.tr">
+    <title>Tesbihat</title>
+  </programme>
+  <programme start="20261228064500 +0300" stop="20261228071500 +0300" channel="diyanettv.tr">
+    <title>Esma-i Hüsna</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="diyanettv.tr">
+    <title>Mukabele</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="diyanettv.tr">
+    <title>Diyanete Soralım</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="diyanettv.tr">
+    <title>Diyanet'e Soralım</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="diyanettv.tr">
+    <title>Gündem</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="diyanettv.tr">
+    <title>Namaz</title>
+  </programme>
+  <programme start="20261228093000 +0300" stop="20261228094500 +0300" channel="diyanettv.tr">
+    <title>Kardeşim ve Ben</title>
+  </programme>
+  <programme start="20261228094500 +0300" stop="20261228101500 +0300" channel="diyanettv.tr">
+    <title>Şeker Hoca</title>
+  </programme>
+  <programme start="20261228094500 +0300" stop="20261228101500 +0300" channel="diyanettv.tr">
+    <title>Harfler Köyü</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="diyanettv.tr">
+    <title>Bir Çocuk Bir Dünya</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="diyanettv.tr">
+    <title>Birlikte Yapalım</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="diyanettv.tr">
+    <title>Dinle Konuyu Bil Soruyu</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228110000 +0300" channel="diyanettv.tr">
+    <title>Yeni Güne Merhaba</title>
+  </programme>
+  <programme start="20261228104000 +0300" stop="20261228104500 +0300" channel="diyanettv.tr">
+    <title>Çocuk Şarkıları</title>
+  </programme>
+  <programme start="20261228104500 +0300" stop="20261228110000 +0300" channel="diyanettv.tr">
+    <title>Mini Ekran</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228113000 +0300" channel="diyanettv.tr">
+    <title>Eve Dair</title>
+  </programme>
+  <programme start="20261228113000 +0300" stop="20261228114500 +0300" channel="diyanettv.tr">
+    <title>Aşr-ı Şerif</title>
+  </programme>
+  <programme start="20261228114500 +0300" stop="20261228120000 +0300" channel="diyanettv.tr">
+    <title>Osmanlı Padişahları</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="diyanettv.tr">
+    <title>Mavera</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228130000 +0300" channel="diyanettv.tr">
+    <title>Ailemizin Hekimi</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228131500 +0300" channel="diyanettv.tr">
+    <title>Cuma Vaazı -Cuma Sevinci</title>
+  </programme>
+  <programme start="20261228131500 +0300" stop="20261228132000 +0300" channel="diyanettv.tr">
+    <title>Aşr-ı Şerif</title>
+  </programme>
+  <programme start="20261228132000 +0300" stop="20261228133000 +0300" channel="diyanettv.tr">
+    <title>Yeryüzü Incileri</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228140000 +0300" channel="diyanettv.tr">
+    <title>Riyâzus Sâlihin Okumaları</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228140000 +0300" channel="diyanettv.tr">
+    <title>Sorun Değil</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228134500 +0300" channel="diyanettv.tr">
+    <title>Riyazüs Salihin Okumaları</title>
+  </programme>
+  <programme start="20261228134500 +0300" stop="20261228140000 +0300" channel="diyanettv.tr">
+    <title>Mecelle Medeniyeti</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="diyanettv.tr">
+    <title>Tarih Ve Ötesi</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="diyanettv.tr">
+    <title>Burhan İşliyen ile Hacı Bayram Kürsüsünden</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="diyanettv.tr">
+    <title>Kalemin İzinde</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228150000 +0300" channel="diyanettv.tr">
+    <title>Akraba Kelimeler</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228150000 +0300" channel="diyanettv.tr">
+    <title>Osmanlı Padişahları</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228143500 +0300" channel="diyanettv.tr">
+    <title>Manidar Kelimeler</title>
+  </programme>
+  <programme start="20261228143500 +0300" stop="20261228144500 +0300" channel="diyanettv.tr">
+    <title>Osmanlı Padişahları</title>
+  </programme>
+  <programme start="20261228144500 +0300" stop="20261228151500 +0300" channel="diyanettv.tr">
+    <title>Serlevha Ayetler</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="diyanettv.tr">
+    <title>Mukabele</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="diyanettv.tr">
+    <title>Namaz Ve Hayat</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="diyanettv.tr">
+    <title>Selman Tuna İle Güzergah</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="diyanettv.tr">
+    <title>Ailemizin Hekimi</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="diyanettv.tr">
+    <title>Anadoluda 1 Gün</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228170000 +0300" channel="diyanettv.tr">
+    <title>Sen Ne Yapardın?</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228164500 +0300" channel="diyanettv.tr">
+    <title>Farklı Bakış</title>
+  </programme>
+  <programme start="20261228164500 +0300" stop="20261228171500 +0300" channel="diyanettv.tr">
+    <title>Tek Kare</title>
+  </programme>
+  <programme start="20261228164500 +0300" stop="20261228170000 +0300" channel="diyanettv.tr">
+    <title>Manidar Kelimeler</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="diyanettv.tr">
+    <title>Kuran Öğreniyorum</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="diyanettv.tr">
+    <title>Kur'an Öğreniyorum</title>
+  </programme>
+  <programme start="20261228173000 +0300" stop="20261228180000 +0300" channel="diyanettv.tr">
+    <title>Hz. Ömer</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228181500 +0300" channel="diyanettv.tr">
+    <title>Karademlik</title>
+  </programme>
+  <programme start="20261228181500 +0300" stop="20261228184500 +0300" channel="diyanettv.tr">
+    <title>Eşsiz Sanat</title>
+  </programme>
+  <programme start="20261228181500 +0300" stop="20261228184500 +0300" channel="diyanettv.tr">
+    <title>Kardeş Vatanlar</title>
+  </programme>
+  <programme start="20261228181500 +0300" stop="20261228183000 +0300" channel="diyanettv.tr">
+    <title>Prof. Dr. İskender Pala ile Ayine-i Devran</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228190000 +0300" channel="diyanettv.tr">
+    <title>Diyanet Ana Haber</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="diyanettv.tr">
+    <title>Çocuk Edebiyatı</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="diyanettv.tr">
+    <title>5 Vakit Yolda</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="diyanettv.tr">
+    <title>Bir Ömürlük Seyahat Evliya Çelebi</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="diyanettv.tr">
+    <title>Tarih ve Ötesi</title>
+  </programme>
+  <programme start="20261228193000 +0300" stop="20261228200000 +0300" channel="diyanettv.tr">
+    <title>Vefa Sokak</title>
+  </programme>
+  <programme start="20261228193000 +0300" stop="20261228200000 +0300" channel="diyanettv.tr">
+    <title>İyilik Yolunda</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="diyanettv.tr">
+    <title>Diyanete Soralım</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="diyanettv.tr">
+    <title>Diyanet'e Soralım</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228210000 +0300" channel="diyanettv.tr">
+    <title>Sorun Değil</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="diyanettv.tr">
+    <title>Kalemin İzinde</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="diyanettv.tr">
+    <title>Engel Ve Azim</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="diyanettv.tr">
+    <title>Karademlik</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="diyanettv.tr">
+    <title>Kardeşim ve Ben</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228220000 +0300" channel="diyanettv.tr">
+    <title>Farklı Bakış</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228220000 +0300" channel="diyanettv.tr">
+    <title>İyilik Vakti</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228220000 +0300" channel="diyanettv.tr">
+    <title>Medya Okuryazarlığı</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228223000 +0300" channel="diyanettv.tr">
+    <title>Yerinde Sorular</title>
+  </programme>
+  <programme start="20261228223000 +0300" stop="20261228230000 +0300" channel="diyanettv.tr">
+    <title>Mecelle Medeniyeti</title>
+  </programme>
+  <programme start="20261228223000 +0300" stop="20261228230000 +0300" channel="diyanettv.tr">
+    <title>Namaz ve Hayat</title>
+  </programme>
+  <programme start="20261228223000 +0300" stop="20261228224500 +0300" channel="diyanettv.tr">
+    <title>Helal Kazancın Alın Teri</title>
+  </programme>
+  <programme start="20261228224500 +0300" stop="20261228230000 +0300" channel="diyanettv.tr">
+    <title>Osmanlı Padişahları</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="diyanettv.tr">
+    <title>Yunus Emre Aşkın Yolculuğu</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="diyanettv.tr">
+    <title>Bir Ömürlük Seyahat Evliya Çelebi</title>
+  </programme>
+  <programme start="20261228233000 +0300" stop="20261229000000 +0300" channel="diyanettv.tr">
+    <title>Namaz ve Hayat</title>
+  </programme>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="trtdiyanetcocuk.tr">
     <title>Düş Fırçası</title>
   </programme>
@@ -10733,6 +11103,288 @@
   </programme>
   <programme start="20261228234500 +0300" stop="20261229001500 +0300" channel="trtworld.tr">
     <title>Newsfeed</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="turkmeneli.tr">
+    <title>Gece Haberleri</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="turkmeneli.tr">
+    <title>Leyla ile Mecnun</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228023000 +0300" channel="turkmeneli.tr">
+    <title>Mor Menekşeler</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228030000 +0300" channel="turkmeneli.tr">
+    <title>Eğitim Varsa Gelecek Var</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228030000 +0300" channel="turkmeneli.tr">
+    <title>Fotoğrafçı</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228030000 +0300" channel="turkmeneli.tr">
+    <title>Savaşın Efsaneleri</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228030000 +0300" channel="turkmeneli.tr">
+    <title>İzler</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="turkmeneli.tr">
+    <title>Aşina</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228031500 +0300" channel="turkmeneli.tr">
+    <title>Haftanın Olayları</title>
+  </programme>
+  <programme start="20261228031500 +0300" stop="20261228033000 +0300" channel="turkmeneli.tr">
+    <title>Şehirden Uzakta</title>
+  </programme>
+  <programme start="20261228033000 +0300" stop="20261228040000 +0300" channel="turkmeneli.tr">
+    <title>Dolu Dizgin Yıllar</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="turkmeneli.tr">
+    <title>Küçük Hanımefendi</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228041000 +0300" channel="turkmeneli.tr">
+    <title>Şaşkın Hırsızlar</title>
+  </programme>
+  <programme start="20261228041000 +0300" stop="20261228053000 +0300" channel="turkmeneli.tr">
+    <title>Alija</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="turkmeneli.tr">
+    <title>Sanayi Savaşları</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="turkmeneli.tr">
+    <title>Mukabele Hafız</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="turkmeneli.tr">
+    <title>Sultanların İzinde</title>
+  </programme>
+  <programme start="20261228071000 +0300" stop="20261228074000 +0300" channel="turkmeneli.tr">
+    <title>İlmihal</title>
+  </programme>
+  <programme start="20261228073000 +0300" stop="20261228080000 +0300" channel="turkmeneli.tr">
+    <title>Bir Dünya Yaşam</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="turkmeneli.tr">
+    <title>Elde Var Hayat</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228081000 +0300" channel="turkmeneli.tr">
+    <title>Kumdan Kıssalar</title>
+  </programme>
+  <programme start="20261228081000 +0300" stop="20261228090000 +0300" channel="turkmeneli.tr">
+    <title>Kuzenlerim</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="turkmeneli.tr">
+    <title>Sabah Haberleri</title>
+  </programme>
+  <programme start="20261228093000 +0300" stop="20261228100000 +0300" channel="turkmeneli.tr">
+    <title>Şehirlerin Ruhu</title>
+  </programme>
+  <programme start="20261228093000 +0300" stop="20261228100000 +0300" channel="turkmeneli.tr">
+    <title>Ustalar</title>
+  </programme>
+  <programme start="20261228093000 +0300" stop="20261228095000 +0300" channel="turkmeneli.tr">
+    <title>Annemden Uzakta Rikki Roath</title>
+  </programme>
+  <programme start="20261228095000 +0300" stop="20261228100000 +0300" channel="turkmeneli.tr">
+    <title>Gags</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="turkmeneli.tr">
+    <title>Benimde Bir Sözüm Var</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="turkmeneli.tr">
+    <title>Toplumun Temeli Kadın</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="turkmeneli.tr">
+    <title>İnsanlarla</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="turkmeneli.tr">
+    <title>Mutfak Dünyası</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228110000 +0300" channel="turkmeneli.tr">
+    <title>Neden</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228110000 +0300" channel="turkmeneli.tr">
+    <title>Gündemi</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228110000 +0300" channel="turkmeneli.tr">
+    <title>Kararın Nabzı</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228104500 +0300" channel="turkmeneli.tr">
+    <title>Mekan Ve Kıyam</title>
+  </programme>
+  <programme start="20261228104500 +0300" stop="20261228110000 +0300" channel="turkmeneli.tr">
+    <title>Dosya Haber</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228113000 +0300" channel="turkmeneli.tr">
+    <title>Leyla ile Mecnun</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228123000 +0300" channel="turkmeneli.tr">
+    <title>Mor Menekşeler</title>
+  </programme>
+  <programme start="20261228123000 +0300" stop="20261228130000 +0300" channel="turkmeneli.tr">
+    <title>Klip</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="turkmeneli.tr">
+    <title>Öğle Haberleri</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="turkmeneli.tr">
+    <title>Haberler</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228140000 +0300" channel="turkmeneli.tr">
+    <title>Türkmeneli Şiir Yarışması</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228140000 +0300" channel="turkmeneli.tr">
+    <title>Türkmen Bohçası</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228140000 +0300" channel="turkmeneli.tr">
+    <title>Aman Emmoğlu</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228142000 +0300" channel="turkmeneli.tr">
+    <title>Eğitim Varsa Gelecek Var</title>
+  </programme>
+  <programme start="20261228142000 +0300" stop="20261228145000 +0300" channel="turkmeneli.tr">
+    <title>Önce Sağlık</title>
+  </programme>
+  <programme start="20261228142000 +0300" stop="20261228142500 +0300" channel="turkmeneli.tr">
+    <title>Türkmen Havası</title>
+  </programme>
+  <programme start="20261228142500 +0300" stop="20261228143000 +0300" channel="turkmeneli.tr">
+    <title>Önce Sağlık</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228144500 +0300" channel="turkmeneli.tr">
+    <title>Adım Adım Kerkük</title>
+  </programme>
+  <programme start="20261228144500 +0300" stop="20261228150000 +0300" channel="turkmeneli.tr">
+    <title>Neden</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="turkmeneli.tr">
+    <title>Haberler</title>
+  </programme>
+  <programme start="20261228151500 +0300" stop="20261228153000 +0300" channel="turkmeneli.tr">
+    <title>Enerji Analiz</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228160000 +0300" channel="turkmeneli.tr">
+    <title>Ortadoğu Gündemi</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228160000 +0300" channel="turkmeneli.tr">
+    <title>Benimde Bir Sözüm Var</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228154500 +0300" channel="turkmeneli.tr">
+    <title>Türkmeneli'nin Ses Ustaları</title>
+  </programme>
+  <programme start="20261228154500 +0300" stop="20261228160000 +0300" channel="turkmeneli.tr">
+    <title>Klip</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228160500 +0300" channel="turkmeneli.tr">
+    <title>Tarihin İzinde</title>
+  </programme>
+  <programme start="20261228160500 +0300" stop="20261228161000 +0300" channel="turkmeneli.tr">
+    <title>İnsanlarla</title>
+  </programme>
+  <programme start="20261228161000 +0300" stop="20261228163000 +0300" channel="turkmeneli.tr">
+    <title>Ustalar</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228170000 +0300" channel="turkmeneli.tr">
+    <title>Türkmen Bohçası</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228170000 +0300" channel="turkmeneli.tr">
+    <title>Türkmen Diyarı</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228170000 +0300" channel="turkmeneli.tr">
+    <title>Gündem</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228170000 +0300" channel="turkmeneli.tr">
+    <title>Gönül Coğrafyamız</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="turkmeneli.tr">
+    <title>Yeryüzünün Hafızası</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="turkmeneli.tr">
+    <title>Türkmen Havası</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="turkmeneli.tr">
+    <title>Çizgi Film</title>
+  </programme>
+  <programme start="20261228173000 +0300" stop="20261228180000 +0300" channel="turkmeneli.tr">
+    <title>İnsanlarla</title>
+  </programme>
+  <programme start="20261228173000 +0300" stop="20261228180000 +0300" channel="turkmeneli.tr">
+    <title>Gönül Coğrafyamız</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="turkmeneli.tr">
+    <title>Haberler</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="turkmeneli.tr">
+    <title>Yeryüzünün Hafızası</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228190000 +0300" channel="turkmeneli.tr">
+    <title>Özümden Sesler</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228190000 +0300" channel="turkmeneli.tr">
+    <title>Sivil Toplum Örgütleri Kurumu</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228190000 +0300" channel="turkmeneli.tr">
+    <title>Türklerin Silahları</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228184000 +0300" channel="turkmeneli.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261228184000 +0300" stop="20261228190000 +0300" channel="turkmeneli.tr">
+    <title>Bir de Bana Sor</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="turkmeneli.tr">
+    <title>Adım Adım Kerkük</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="turkmeneli.tr">
+    <title>Benimde Bir Sözüm Var</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228191500 +0300" channel="turkmeneli.tr">
+    <title>Bir Kitap Bir Yazar</title>
+  </programme>
+  <programme start="20261228191500 +0300" stop="20261228193000 +0300" channel="turkmeneli.tr">
+    <title>Osmanlı Padişahları</title>
+  </programme>
+  <programme start="20261228193000 +0300" stop="20261228200000 +0300" channel="turkmeneli.tr">
+    <title>Ana Haber</title>
+  </programme>
+  <programme start="20261228204500 +0300" stop="20261228211500 +0300" channel="turkmeneli.tr">
+    <title>Önce Sağlık</title>
+  </programme>
+  <programme start="20261228204500 +0300" stop="20261228211500 +0300" channel="turkmeneli.tr">
+    <title>Dedeler Yadigarı</title>
+  </programme>
+  <programme start="20261228204500 +0300" stop="20261228205000 +0300" channel="turkmeneli.tr">
+    <title>Neden</title>
+  </programme>
+  <programme start="20261228205000 +0300" stop="20261228210000 +0300" channel="turkmeneli.tr">
+    <title>Erbil'i Gezerken</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228211000 +0300" channel="turkmeneli.tr">
+    <title>Gündemi</title>
+  </programme>
+  <programme start="20261228211000 +0300" stop="20261228213000 +0300" channel="turkmeneli.tr">
+    <title>Eğitim Varsa Gelecek Var</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228213500 +0300" channel="turkmeneli.tr">
+    <title>Gündem</title>
+  </programme>
+  <programme start="20261228213500 +0300" stop="20261228220000 +0300" channel="turkmeneli.tr">
+    <title>Dosya Haber</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228223000 +0300" channel="turkmeneli.tr">
+    <title>Türkmen Diyarı</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228223000 +0300" channel="turkmeneli.tr">
+    <title>Mavi Kelebekler</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228223000 +0300" channel="turkmeneli.tr">
+    <title>Podcast</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228223000 +0300" channel="turkmeneli.tr">
+    <title>Hayatla Barış</title>
+  </programme>
+  <programme start="20261228223000 +0300" stop="20261228223500 +0300" channel="turkmeneli.tr">
+    <title>Yüz Yıllık Mühür</title>
+  </programme>
+  <programme start="20261228223500 +0300" stop="20261228230500 +0300" channel="turkmeneli.tr">
+    <title>Seddül Bahir 32 Saat Çanakkale</title>
   </programme>
   <programme start="20261228000000 +0300" stop="20261228010000 +0300" channel="tv100.tr">
     <title>Erdoğan Aktaş ile Eşit Ağırlık</title>
