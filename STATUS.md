@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 23:14 (+0300)
+**Son güncelleme:** 28 December 2026 23:28 (+0300)
 
 ⚠️ **Hata Veren Kanallar**
 
@@ -76,7 +76,7 @@
 | Kanal 7 | `` | 1080p | ✅ | ✅ EPG |
 | 360 | `` | 1080p | ✅ | ✅ EPG |
 | Halk TV | `` | 1080p | ✅ | ✅ EPG |
-| KRT | `` | 720p | ✅ | ✅ EPG |
+| KRT | `` | 1080p | ✅ | ✅ EPG |
 | TV100 | `` | 1080p | ✅ | ✅ EPG |
 | Tele 1 | `` | HATA | ❌ | ✅ EPG |
 | Ülke TV | `` | 1080p | ✅ | ✅ EPG |
@@ -100,4 +100,4 @@
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 23:14*
+*Otomatik oluşturulmuştur — 2026-12-28 23:28*
