@@ -145,6 +145,10 @@
     <display-name>FIFA+ Women</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg"/>
   </channel>
+  <channel id="beinsportsxtra.tr">
+    <display-name>beIN SPORTS XTRA (EN)</display-name>
+    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/BeIN_Sport_logo.svg/640px-BeIN_Sport_logo.svg.png"/>
+  </channel>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="ahaber.tr">
     <title>Gece Ajansı Haber</title>
   </programme>
@@ -3089,7 +3093,7 @@
     <title>3 Musketeers Çocuk</title>
   </programme>
   <programme start="20261228063000 +0300" stop="20261228070000 +0300" channel="minikago.tr">
-    <title>Karateci Kuzu Çocuk •</title>
+    <title>Karateci Kuzu Çocuk</title>
   </programme>
   <programme start="20261228063000 +0300" stop="20261228070000 +0300" channel="minikago.tr">
     <title>Karateci Kuzu 0</title>
@@ -3101,7 +3105,7 @@
     <title>Karateci Kuzu Çocuk</title>
   </programme>
   <programme start="20261228064800 +0300" stop="20261228065400 +0300" channel="minikago.tr">
-    <title>Karateci Kuzu Çocuk</title>
+    <title>Karateci Kuzu Çocuk •</title>
   </programme>
   <programme start="20261228065400 +0300" stop="20261228070000 +0300" channel="minikago.tr">
     <title>Karateci Kuzu Çocuk</title>
@@ -3593,7 +3597,7 @@
     <title>Emlak Avcıları genel/genel</title>
   </programme>
   <programme start="20261228063000 +0300" stop="20261228070000 +0300" channel="tlc.tr">
-    <title>Emlak Avcıları Yaşam •</title>
+    <title>Emlak Avcıları Yaşam</title>
   </programme>
   <programme start="20261228063000 +0300" stop="20261228070000 +0300" channel="tlc.tr">
     <title>Emlak Avcıları genel/genel</title>
@@ -3602,7 +3606,7 @@
     <title>Emlak Avcıları genel/genel</title>
   </programme>
   <programme start="20261228065000 +0300" stop="20261228070000 +0300" channel="tlc.tr">
-    <title>Akdeniz Rüyası Yaşam</title>
+    <title>Akdeniz Rüyası Yaşam •</title>
   </programme>
   <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="tlc.tr">
     <title>Emlak Avcıları Yaşam</title>
@@ -7049,13 +7053,13 @@
     <title>Milli Parklar</title>
   </programme>
   <programme start="20261228063000 +0300" stop="20261228070000 +0300" channel="trteba.tr">
-    <title>Genç Kanatlar •</title>
+    <title>Genç Kanatlar</title>
   </programme>
   <programme start="20261228063000 +0300" stop="20261228070000 +0300" channel="trteba.tr">
     <title>Olimpiyat Yıldızları</title>
   </programme>
-  <programme start="20261228063000 +0300" stop="20261228070000 +0300" channel="trteba.tr">
-    <title>Genç Kanatlar</title>
+  <programme start="20261228064500 +0300" stop="20261228071500 +0300" channel="trteba.tr">
+    <title>Sporcu Günlüğü •</title>
   </programme>
   <programme start="20261228064500 +0300" stop="20261228071500 +0300" channel="trteba.tr">
     <title>Sporcu Günlüğü</title>
@@ -8774,7 +8778,7 @@
     <title>Köy Havası Bölüm 26 Kültür</title>
   </programme>
   <programme start="20261228054500 +0300" stop="20261228060000 +0300" channel="trtturk.tr">
-    <title>Dijital Hayat Yaşam •</title>
+    <title>Dijital Hayat Yaşam</title>
   </programme>
   <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="trtturk.tr">
     <title>Rumeli Saati Bölüm 48 Kültür</title>

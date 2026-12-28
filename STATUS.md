@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 06:31 (+0300)
+**Son güncelleme:** 28 December 2026 06:48 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -10,9 +10,9 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 38 |
-| Çalışan stream | 38/38 |
-| EPG'li kanal | 32/38 (%84) |
+| Toplam kanal | 39 |
+| Çalışan stream | 39/39 |
+| EPG'li kanal | 32/39 (%82) |
 | Toplam program | 3145 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
@@ -58,6 +58,7 @@
 | Sıfır Bir | `` | 1080p | ✅ | ❌ EPG yok |
 | FIFA+ | `` | 720p | ✅ | ❌ EPG yok |
 | FIFA+ Women | `` | 720p | ✅ | ❌ EPG yok |
+| beIN SPORTS XTRA (EN) | `` | 1080p | ✅ | ❌ EPG yok |
 
 ## EPG Bilgisi
 
@@ -65,4 +66,4 @@
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 06:31*
+*Otomatik oluşturulmuştur — 2026-12-28 06:48*
