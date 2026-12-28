@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 05:57 (+0300)
+**Son güncelleme:** 28 December 2026 06:31 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -10,10 +10,10 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 36 |
-| Çalışan stream | 36/36 |
-| EPG'li kanal | 32/36 (%89) |
-| Toplam program | 3143 |
+| Toplam kanal | 38 |
+| Çalışan stream | 38/38 |
+| EPG'li kanal | 32/38 (%84) |
+| Toplam program | 3145 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
 ## Kanallar
@@ -56,11 +56,13 @@
 | Minika Go | `` | 720p | ✅ | ✅ EPG |
 | beIN Sports Haber | `` | 1080p | ✅ | ✅ EPG |
 | Sıfır Bir | `` | 1080p | ✅ | ❌ EPG yok |
+| FIFA+ | `` | 720p | ✅ | ❌ EPG yok |
+| FIFA+ Women | `` | 720p | ✅ | ❌ EPG yok |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (3143 program, 32 kanal)
+- **EPG dosyası:** `epg.xml` (3145 program, 32 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 05:57*
+*Otomatik oluşturulmuştur — 2026-12-28 06:31*
