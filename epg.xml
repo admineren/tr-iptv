@@ -149,6 +149,22 @@
     <display-name>beIN SPORTS XTRA (EN)</display-name>
     <icon src="https://www.beinsports.com.tr/svg/layout/logo-header.svg"/>
   </channel>
+  <channel id="esrefruya.tr">
+    <display-name>Eşref Rüya</display-name>
+    <icon src="https://yt3.ggpht.com/zourc3yYVaK-ugUBd8yShb7e-OR9sjQ8NCMMMMNTj49rQWChdGjKYaCtG7k0ttbSlh4MS-LRoQ=s900-c-k-c0x00ffffff-no-rj"/>
+  </channel>
+  <channel id="medcezir.tr">
+    <display-name>Medcezir</display-name>
+    <icon src="https://yt3.ggpht.com/cfOW7mgPB708zO99P5xl87WNMYFOnUZ5HBhwzHREGwjB2tNhpMC0nee5F1FP3dwBaARXCdZP8Q=s900-c-k-c0x00ffffff-no-rj"/>
+  </channel>
+  <channel id="kuzeyguney.tr">
+    <display-name>Kuzey Güney</display-name>
+    <icon src="https://yt3.ggpht.com/IYSskFu8LkkcG-tQjZT06DC3h598njGnWaubpOkA2nlTETHyIjIr0vTreVbBsGmVdrG80PGk=s900-c-k-c0x00ffffff-no-rj"/>
+  </channel>
+  <channel id="kurtlarvadisi.tr">
+    <display-name>Kurtlar Vadisi</display-name>
+    <icon src="https://yt3.ggpht.com/tql8fK5S3O4w5ONQcdlOqYkpy_BKAq1wcTt7GilOGf3GpkhdeqIw5f55YI1ZDo_p5_DcoDyB1A=s900-c-k-c0x00ffffff-no-rj"/>
+  </channel>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="ahaber.tr">
     <title>Gece Ajansı</title>
   </programme>

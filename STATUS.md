@@ -1,8 +1,10 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 19:35 (+0300)
+**Son güncelleme:** 28 December 2026 19:50 (+0300)
 
-✅ **Tüm kanallar aktif**
+⚠️ **Hata Veren Kanallar**
+
+- **ATV**: `The read operation timed out`
 
 ---
 
@@ -10,9 +12,9 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 39 |
-| Çalışan stream | 39/39 |
-| EPG'li kanal | 32/39 (%82) |
+| Toplam kanal | 43 |
+| Çalışan stream | 42/43 |
+| EPG'li kanal | 32/43 (%74) |
 | Toplam program | 2799 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
@@ -38,7 +40,7 @@
 | TRT EBA İlkokul | `tv-e-okul00` | 720p | ✅ | ✅ EPG |
 | TRT EBA Ortaokul | `tv-e-okul01` | 720p | ✅ | ✅ EPG |
 | TRT EBA Lise | `tv-e-okul02` | 720p | ✅ | ✅ EPG |
-| ATV | `` | 1080p | ✅ | ✅ EPG |
+| ATV | `` | HATA | ❌ | ✅ EPG |
 | A Haber | `` | 1080p | ✅ | ✅ EPG |
 | A Spor | `` | 1080p | ✅ | ✅ EPG |
 | A2 TV | `` | 1080p | ✅ | ✅ EPG |
@@ -59,6 +61,10 @@
 | FIFA+ | `` | 720p | ✅ | ❌ EPG yok |
 | FIFA+ Women | `` | 720p | ✅ | ❌ EPG yok |
 | beIN SPORTS XTRA (EN) | `` | 1080p | ✅ | ❌ EPG yok |
+| Eşref Rüya | `` | 1080p | ✅ | ❌ EPG yok |
+| Medcezir | `` | 1080p | ✅ | ❌ EPG yok |
+| Kuzey Güney | `` | 1080p | ✅ | ❌ EPG yok |
+| Kurtlar Vadisi | `` | 1080p | ✅ | ❌ EPG yok |
 
 ## EPG Bilgisi
 
@@ -66,4 +72,4 @@
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 19:35*
+*Otomatik oluşturulmuştur — 2026-12-28 19:50*
