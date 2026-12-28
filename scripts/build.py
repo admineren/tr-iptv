@@ -98,7 +98,7 @@ def resolve_youtube_live(youtube_url):
         return None, str(e)
 
 
-def get_stream_info(subdomain, stream_url_override=None):
+def get_stream_info(subdomain, stream_url_override=None, stream_url_fallback=None):
     import urllib.request, ssl
     ctx = ssl.create_default_context()
     ctx.check_hostname = False
@@ -111,41 +111,64 @@ def get_stream_info(subdomain, stream_url_override=None):
             return (f"{height_or_err}p", True, None), hls_url
         return (f"HATA", False, f"YouTube: {height_or_err}"), stream_url_override
 
-    url = stream_url_override or f"https://{subdomain}.medya.trt.com.tr/master.m3u8"
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=10, context=ctx) as resp:
-            body = resp.read().decode("utf-8", errors="replace")
-            if body.count("#EXTINF:") > 3:
-                bw = re.findall(r"BANDWIDTH=(\d+)", body)
-                ress = re.findall(r"RESOLUTION=(\d+)x(\d+)", body)
-                if ress:
-                    max_h = max(int(h) for w, h in ress)
-                    info = (f"{max_h}p", True, None) if max_h >= 1080 else (f"{max_h}p", False, None)
-                    if max_h == 0:
-                        info = ("720p", False, None)
-                    return info, url
-                if bw:
-                    max_bw = max(int(b) for b in bw)
-                    return (("1080p", True, None) if max_bw >= 5000000 else ("720p", False, None)), url
-                return ("1080p", True, None), url
+    def _try_url(url, timeout=15):
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Referer": "https://www.atv.com.tr/"})
+        with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
+            return resp.read().decode("utf-8", errors="replace")
+
+    def _parse_body(body, url):
+        if body.count("#EXTINF:") > 3:
+            bw = re.findall(r"BANDWIDTH=(\d+)", body)
             ress = re.findall(r"RESOLUTION=(\d+)x(\d+)", body)
-            if not ress:
-                return ("720p", False, None), url
-            max_h = max(int(h) for w, h in ress)
-            has_1080 = any(int(h) >= 1080 for w, h in ress)
-            if max_h >= 2160: res_info = ("2160p", has_1080, None)
-            elif max_h >= 1080: res_info = ("1080p", has_1080, None)
-            elif max_h >= 720: res_info = ("720p", False, None)
-            else: res_info = (f"{max_h}p", False, None)
-            return res_info, url
-    except Exception as e:
-        reason = str(e)
-        if "404" in reason: reason = "HTTP 404"
-        elif "403" in reason: reason = "HTTP 403"
-        elif "timeout" in reason.lower(): reason = "Zaman asimi"
-        elif "Name or service" in reason or "getaddrinfo" in reason: reason = "DNS cozulemedi"
-        return (("HATA", False, reason), url)
+            if ress:
+                max_h = max(int(h) for w, h in ress)
+                info = (f"{max_h}p", True, None) if max_h >= 1080 else (f"{max_h}p", False, None)
+                if max_h == 0:
+                    info = ("720p", False, None)
+                return info, url
+            if bw:
+                max_bw = max(int(b) for b in bw)
+                return (("1080p", True, None) if max_bw >= 5000000 else ("720p", False, None)), url
+            return ("1080p", True, None), url
+        ress = re.findall(r"RESOLUTION=(\d+)x(\d+)", body)
+        if not ress:
+            return ("720p", False, None), url
+        max_h = max(int(h) for w, h in ress)
+        has_1080 = any(int(h) >= 1080 for w, h in ress)
+        if max_h >= 2160: res_info = ("2160p", has_1080, None)
+        elif max_h >= 1080: res_info = ("1080p", has_1080, None)
+        elif max_h >= 720: res_info = ("720p", False, None)
+        else: res_info = (f"{max_h}p", False, None)
+        return res_info, url
+
+    urls_to_try = []
+    primary_url = stream_url_override or f"https://{subdomain}.medya.trt.com.tr/master.m3u8"
+    urls_to_try.append(primary_url)
+    if stream_url_fallback:
+        urls_to_try.append(stream_url_fallback)
+
+    last_error = None
+    for url in urls_to_try:
+        try:
+            body = _try_url(url, timeout=15)
+            return _parse_body(body, url)
+        except Exception as e:
+            last_error = e
+            # Ilk denemede hata aldiysak 1 kez daha dene (intermittent timeout'lara karsi)
+            try:
+                import time
+                time.sleep(1)
+                body = _try_url(url, timeout=20)
+                return _parse_body(body, url)
+            except Exception:
+                continue  # siradaki URL'ye gec
+
+    reason = str(last_error)
+    if "404" in reason: reason = "HTTP 404"
+    elif "403" in reason: reason = "HTTP 403"
+    elif "timeout" in reason.lower(): reason = "Zaman asimi"
+    elif "Name or service" in reason or "getaddrinfo" in reason: reason = "DNS cozulemedi"
+    return (("HATA", False, reason), primary_url)
 
 
 def build_m3u(channels):
@@ -160,7 +183,7 @@ def build_m3u(channels):
         name = ch["name"]
         stream_url_override = ch.get("stream_url")
         stream_url_720_override = ch.get("stream_url_720")
-        (max_res, has_higher, error_msg), master_url = get_stream_info(sub, stream_url_override)
+        (max_res, has_higher, error_msg), master_url = get_stream_info(sub, stream_url_override, stream_url_720_override)
 
         # YouTube kanallari: HLS cozulmusse kullan, cozulemezse orijinal URL'yi ekle
         is_youtube = stream_url_override and ('youtube.com/watch' in stream_url_override or 'youtu.be' in stream_url_override)
