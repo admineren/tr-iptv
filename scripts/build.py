@@ -70,11 +70,47 @@ def fetch_url(url, timeout=30):
         return resp.read().decode("utf-8", errors="replace")
 
 
+def resolve_youtube_live(youtube_url):
+    """yt-dlp ile YouTube canli yayinindan en yuksek kaliteli HLS URL'sini cikarir."""
+    import subprocess, json
+    try:
+        result = subprocess.run(
+            ['yt-dlp', '-j', '--no-playlist', youtube_url],
+            capture_output=True, text=True, timeout=30
+        )
+        if result.returncode != 0:
+            return None, f"yt-dlp: {result.stderr[:200]}"
+        data = json.loads(result.stdout)
+        best_hls = None
+        best_height = 0
+        for fmt in data.get('formats', []):
+            url = fmt.get('url', '')
+            h = fmt.get('height', 0) or 0
+            if 'm3u8' in url and h >= best_height and h <= 2160:
+                best_hls = url
+                best_height = h
+        if best_hls:
+            return best_hls, best_height
+        return None, "HLS format bulunamadi"
+    except FileNotFoundError:
+        return None, "yt-dlp kurulu degil"
+    except Exception as e:
+        return None, str(e)
+
+
 def get_stream_info(subdomain, stream_url_override=None):
     import urllib.request, ssl
     ctx = ssl.create_default_context()
     ctx.check_hostname = False
     ctx.verify_mode = ssl.CERT_NONE
+
+    # YouTube canli yayin URL'si ise yt-dlp ile coz
+    if stream_url_override and ('youtube.com/watch' in stream_url_override or 'youtu.be' in stream_url_override):
+        hls_url, height_or_err = resolve_youtube_live(stream_url_override)
+        if hls_url:
+            return (f"{height_or_err}p", True, None), hls_url
+        return (f"HATA", False, f"YouTube: {height_or_err}"), stream_url_override
+
     url = stream_url_override or f"https://{subdomain}.medya.trt.com.tr/master.m3u8"
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -85,27 +121,31 @@ def get_stream_info(subdomain, stream_url_override=None):
                 ress = re.findall(r"RESOLUTION=(\d+)x(\d+)", body)
                 if ress:
                     max_h = max(int(h) for w, h in ress)
-                    return (f"{max_h}p", True, None) if max_h >= 1080 else (f"{max_h}p", False, None)
+                    info = (f"{max_h}p", True, None) if max_h >= 1080 else (f"{max_h}p", False, None)
+                    if max_h == 0:
+                        info = ("720p", False, None)
+                    return info, url
                 if bw:
                     max_bw = max(int(b) for b in bw)
-                    return ("1080p", True, None) if max_bw >= 5000000 else ("720p", False, None)
-                return ("1080p", True, None)
+                    return (("1080p", True, None) if max_bw >= 5000000 else ("720p", False, None)), url
+                return ("1080p", True, None), url
             ress = re.findall(r"RESOLUTION=(\d+)x(\d+)", body)
             if not ress:
-                return ("720p", False, None)
+                return ("720p", False, None), url
             max_h = max(int(h) for w, h in ress)
             has_1080 = any(int(h) >= 1080 for w, h in ress)
-            if max_h >= 2160: return ("2160p", has_1080, None)
-            if max_h >= 1080: return ("1080p", has_1080, None)
-            if max_h >= 720: return ("720p", False, None)
-            return (f"{max_h}p", False, None)
+            if max_h >= 2160: res_info = ("2160p", has_1080, None)
+            elif max_h >= 1080: res_info = ("1080p", has_1080, None)
+            elif max_h >= 720: res_info = ("720p", False, None)
+            else: res_info = (f"{max_h}p", False, None)
+            return res_info, url
     except Exception as e:
         reason = str(e)
         if "404" in reason: reason = "HTTP 404"
         elif "403" in reason: reason = "HTTP 403"
         elif "timeout" in reason.lower(): reason = "Zaman asimi"
         elif "Name or service" in reason or "getaddrinfo" in reason: reason = "DNS cozulemedi"
-        return ("HATA", False, reason)
+        return (("HATA", False, reason), url)
 
 
 def build_m3u(channels):
@@ -120,18 +160,30 @@ def build_m3u(channels):
         name = ch["name"]
         stream_url_override = ch.get("stream_url")
         stream_url_720_override = ch.get("stream_url_720")
-        max_res, has_higher, error_msg = get_stream_info(sub, stream_url_override)
-        master_url = stream_url_override or f"https://{sub}.medya.trt.com.tr/master.m3u8"
+        (max_res, has_higher, error_msg), master_url = get_stream_info(sub, stream_url_override)
+
+        # YouTube URL ise master_url artik HLS URL'si; orijinal URL'yi kanala ekle
+        if stream_url_override and ('youtube.com/watch' in stream_url_override or 'youtu.be' in stream_url_override):
+            if master_url != stream_url_override:
+                # HLS cozuldu — direkt HLS kullan
+                pass
+            # HLS cozulemezse YouTube URL'sini oldugu gibi birak (Televizo desteklemez ama VLC acar)
+            if error_msg:
+                master_url = stream_url_override  # orijinal YouTube URL'si
+
         master_720_url = stream_url_720_override or (f"https://{sub}.medya.trt.com.tr/master_720.m3u8" if not stream_url_override else "")
         is_ok = error_msg is None
         if not is_ok:
-            print(f"  [m3u] HATA: {name}: {error_msg}")
-        res_label = f" ({max_res})"
-        lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{logo}" group-title="{group}",{name}{res_label}')
-        lines.append(master_url)
-        if has_higher and master_720_url:
-            lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{logo}" group-title="{group}",{name} (720p)')
-            lines.append(master_720_url)
+            print(f"  [m3u] {name}: {error_msg}")
+        elif 'youtube.com' in master_url:
+            print(f"  [m3u] {name}: YouTube URL (Televizo uyumlu degil)")
+        else:
+            res_label = f" ({max_res})"
+            lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{logo}" group-title="{group}",{name}{res_label}')
+            lines.append(master_url)
+            if has_higher and master_720_url:
+                lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{logo}" group-title="{group}",{name} (720p)')
+                lines.append(master_720_url)
         channel_streams[slug] = {
             "master": master_url, "master_720": master_720_url if has_higher else None,
             "res": max_res, "ok": is_ok, "error": error_msg,
