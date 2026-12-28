@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 03:28 (+0300)
+**Son güncelleme:** 28 December 2026 03:53 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -10,10 +10,10 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 22 |
-| Çalışan stream | 22/22 |
-| EPG'li kanal | 20/22 (%91) |
-| Toplam program | 750 |
+| Toplam kanal | 27 |
+| Çalışan stream | 27/27 |
+| EPG'li kanal | 22/27 (%81) |
+| Toplam program | 855 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
 ## Kanallar
@@ -42,11 +42,16 @@
 | A Haber | `` | 1080p | ✅ | ✅ EPG |
 | A Spor | `` | 1080p | ✅ | ✅ EPG |
 | A2 TV | `` | 1080p | ✅ | ✅ EPG |
+| A News | `` | 1080p | ✅ | ✅ EPG |
+| A Para | `` | 1080p | ✅ | ✅ EPG |
+| Vav TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Minika Çocuk | `` | 720p | ✅ | ❌ EPG yok |
+| Minika Go | `` | 720p | ✅ | ❌ EPG yok |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (750 program, 20 kanal)
+- **EPG dosyası:** `epg.xml` (855 program, 22 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 03:28*
+*Otomatik oluşturulmuştur — 2026-12-28 03:53*

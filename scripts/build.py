@@ -41,6 +41,19 @@ TURKUVAZ_EPG_URLS = {
     "a2tv": "https://www.atv.com.tr/a2tv/yayin-akisi",
 }
 
+# Ek Turkuvaz kanallari EPG
+EXTRA_EPG_URLS = {
+    "atvavrupa": "https://www.atvavrupa.tv/yayin-akisi",
+    "anews": "https://www.tvyayinakisi.com/a-news-yayin-akisi/",
+    "apara": "https://www.apara.com.tr/yayin-akisi/2026/12/28",
+}
+
+EXTRA_SLUG_MAP = {
+    "atvavrupa": None,  # stream bulunamadigi icin eklemiyoruz
+    "anews": "anews.tr",
+    "apara": "apara.tr",
+}
+
 
 def load_channels():
     with open(CHANNELS_FILE, "r", encoding="utf-8") as f:
@@ -351,6 +364,59 @@ def extract_a2tv_schedule(html):
     return progs
 
 
+def extract_atvavrupa_schedule(html):
+    """Parse atvavrupa.tv/yayin-akisi HTML.
+    Structure: <a class="time" href="...">06: 00</a> ... <h3>Program Adı</h3>"""
+    progs = []
+    pattern = re.compile(
+        r'<a\s+class="time"[^>]*>\s*(\d{2})\s*:\s*(\d{2})\s*</a>'
+        r'(?:.*?)<h3>(.*?)</h3>', re.DOTALL)
+    for m in pattern.finditer(html):
+        hh, mm, title = m.group(1), m.group(2), m.group(3).strip()
+        progs.append((f"{hh}:{mm}", title))
+    return progs
+
+
+def extract_anews_schedule(html):
+    """Parse tvyayinakisi.com/a-news-yayin-akisi/ HTML.
+    Structure: <li class="channel-flow-list__item">
+      <div class="time"><time><strong>00</strong>:00</time></div>
+      <div class="title">Newsdesk <span>...</span></div></li>"""
+    progs = []
+    # First remove scripts
+    text = re.sub(r'<script[^>]*>.*?</script>', '', html, flags=re.DOTALL)
+    pattern = re.compile(
+        r'<div\s+class="time"[^>]*>.*?<time><strong>(\d{2})</strong>:(\d{2})</time>.*?</div>'
+        r'.*?<div\s+class="title">\s*(.*?)\s*<span', re.DOTALL)
+    for m in pattern.finditer(html):
+        hh, mm, title = m.group(1), m.group(2), m.group(3).strip()
+        title = re.sub(r'<[^>]+>', '', title).strip()
+        progs.append((f"{hh}:{mm}", title))
+    if not progs:
+        # Simpler fallback
+        pattern2 = re.compile(
+            r'<div\s+class="time"[^>]*>.*?<time><strong>(\d{2})</strong>:(\d{2})</time>.*?</div>'
+            r'.*?<div\s+class="title">\s*(.*?)\s*</div>', re.DOTALL)
+        for m in pattern2.finditer(html):
+            hh, mm, title = m.group(1), m.group(2), m.group(3).strip()
+            title = re.sub(r'<[^>]+>', '', title).strip()
+            progs.append((f"{hh}:{mm}", title))
+    return progs
+
+
+def extract_apara_schedule(html):
+    """Parse apara.com.tr/yayin-akisi/... HTML.
+    Structure: <li><span class="time">01:00</span> <span class="program">SIR KÜPÜ</span></li>"""
+    progs = []
+    pattern = re.compile(
+        r'<span\s+class="time">\s*(\d{2}:\d{2})\s*</span>\s*<span\s+class="program">\s*(.*?)\s*</span>', re.DOTALL)
+    for m in pattern.finditer(html):
+        time_str = m.group(1).strip()
+        title = m.group(2).strip()
+        progs.append((time_str, title))
+    return progs
+
+
 def fetch_turkuvaz_epg():
     """Fetch Turkuvaz EPG from all sources and return slug->progs mapping."""
     all_schedules = {}
@@ -364,11 +430,41 @@ def fetch_turkuvaz_epg():
             if slug == "atv":
                 progs = extract_atv_schedule(html)
             elif slug == "ahaber":
-                progs = extract_aspor_schedule(html)  # Ayni yapi
+                progs = extract_aspor_schedule(html)
             elif slug == "aspor":
                 progs = extract_aspor_schedule(html)
             elif slug == "a2tv":
                 progs = extract_a2tv_schedule(html)
+            else:
+                progs = []
+
+            if progs:
+                all_schedules[slug] = progs
+                print(f"    {slug}: {len(progs)} program")
+                for t, p in progs[:3]:
+                    print(f"      {t} -> {p}")
+            else:
+                print(f"    {slug}: program bulunamadi")
+
+        except Exception as e:
+            print(f"    {slug}: HATA - {e}")
+
+    # Extra Turkuvaz EPG sources
+    for slug, url in EXTRA_EPG_URLS.items():
+        tvg_id = EXTRA_SLUG_MAP.get(slug)
+        if tvg_id is None:
+            continue  # skip channels without stream
+        try:
+            print(f"  [epg] Extra: {slug} -> {url}")
+            html = fetch_url(url, timeout=15)
+            print(f"    HTML {len(html)} karakter")
+
+            if slug == "atvavrupa":
+                progs = extract_atvavrupa_schedule(html)
+            elif slug == "anews":
+                progs = extract_anews_schedule(html)
+            elif slug == "apara":
+                progs = extract_apara_schedule(html)
             else:
                 progs = []
 
@@ -476,6 +572,10 @@ def build_epg(channels, schedules, today=None):
             if slug in TURKUVAZ_SCHEDULE_SLUGS:
                 tvg_id = TURKUVAZ_SCHEDULE_SLUGS[slug]
         if not tvg_id:
+            # For extra slugs
+            if slug in EXTRA_SLUG_MAP:
+                tvg_id = EXTRA_SLUG_MAP[slug]
+        if not tvg_id:
             print(f"  [epg] UYARI: {slug} icin tvg_id bulunamadi, atlaniyor")
             continue
         if not prog_list:
@@ -537,7 +637,8 @@ def build_status(channels, channel_streams, schedules, prog_count, epg_fresh, bu
                 epg_ch_ids.add(ch["id"])
         if slug in TURKUVAZ_SCHEDULE_SLUGS:
             epg_ch_ids.add(TURKUVAZ_SCHEDULE_SLUGS[slug])
-        # TRT Arabi API'den gelen slug direkt channel slug
+        if slug in EXTRA_SLUG_MAP and EXTRA_SLUG_MAP[slug]:
+            epg_ch_ids.add(EXTRA_SLUG_MAP[slug])
     if not schedules and os.path.isfile(EPG_FILE):
         with open(EPG_FILE, "r") as f:
             content = f.read()
