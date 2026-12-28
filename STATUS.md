@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 03:08 (+0300)
+**Son güncelleme:** 28 December 2026 03:14 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -12,8 +12,8 @@
 |---|---|
 | Toplam kanal | 22 |
 | Çalışan stream | 22/22 |
-| EPG'li kanal | 18/22 (%82) |
-| Toplam program | 693 |
+| EPG'li kanal | 19/22 (%86) |
+| Toplam program | 702 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
 ## Kanallar
@@ -39,14 +39,14 @@
 | TRT EBA Ortaokul | `tv-e-okul01` | 720p | ✅ | ✅ EPG |
 | TRT EBA Lise | `tv-e-okul02` | 720p | ✅ | ✅ EPG |
 | ATV | `` | 1080p | ✅ | ✅ EPG |
-| A Haber | `` | 1080p | ✅ | ❌ EPG yok |
+| A Haber | `` | 1080p | ✅ | ✅ EPG |
 | A Spor | `` | 1080p | ✅ | ✅ EPG |
 | A2 TV | `` | 1080p | ✅ | ✅ EPG |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (693 program, 18 kanal)
+- **EPG dosyası:** `epg.xml` (702 program, 19 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 03:08*
+*Otomatik oluşturulmuştur — 2026-12-28 03:14*

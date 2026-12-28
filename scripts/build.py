@@ -28,6 +28,7 @@ TRT_NAME_TO_SLUG = {
 # Turkuvaz EPG slug -> channel id
 TURKUVAZ_SCHEDULE_SLUGS = {
     "atv": "atv.tr",
+    "ahaber": "ahaber.tr",
     "aspor": "aspor.tr",
     "a2tv": "a2tv.tr",
 }
@@ -35,6 +36,7 @@ TURKUVAZ_SCHEDULE_SLUGS = {
 # Turkuvaz EPG URLs
 TURKUVAZ_EPG_URLS = {
     "atv": "https://www.atv.com.tr/yayin-akisi",
+    "ahaber": "https://www.ahaber.com.tr/yayinakisi",
     "aspor": "https://www.aspor.com.tr/yayin-akisi",
     "a2tv": "https://www.atv.com.tr/a2tv/yayin-akisi",
 }
@@ -300,6 +302,17 @@ def extract_aspor_schedule(html):
         title = title.replace("&#39;", "'").replace("&amp;", "&")
         progs.append((time_str, title))
 
+    # Temizlik: baslik icindeki "ŞİMDİ İZLE" vb. artiklari kaldir
+    cleaned = []
+    for ts, title in progs:
+        title = re.sub(r'\s{2,}', ' ', title).strip()
+        title = re.sub(r'\s*ŞİMDİ\s*(İZLE|YAYINDA)\s*$', '', title).strip()
+        title = re.sub(r'\s*Canlı\s*$', '', title).strip()
+        title = re.sub(r'\s*Bant\s*$', '', title).strip()
+        title = re.sub(r'\s*&#x15E;&#x130;MD&#x130;\s*(&#x130;ZLE|YAYINDA)\s*$', '', title).strip()
+        cleaned.append((ts, title))
+    progs = cleaned
+
     # Also try data-time-start based approach for more reliability
     if len(progs) < 5:
         pattern2 = re.compile(
@@ -350,6 +363,8 @@ def fetch_turkuvaz_epg():
 
             if slug == "atv":
                 progs = extract_atv_schedule(html)
+            elif slug == "ahaber":
+                progs = extract_aspor_schedule(html)  # Ayni yapi
             elif slug == "aspor":
                 progs = extract_aspor_schedule(html)
             elif slug == "a2tv":
