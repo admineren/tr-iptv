@@ -98,7 +98,29 @@ def resolve_youtube_live(youtube_url):
         return None, str(e)
 
 
-def get_stream_info(subdomain, stream_url_override=None):
+# Dogus CDN token'li kanallar: stream_url'leri canli sayfadan token cekilerek olusturulur
+DOGUS_LIVE_PAGES = {
+    "dmax": "https://www.dmax.com.tr/canli-izle",
+    "tlc": "https://www.tlctv.com.tr/canli-izle",
+}
+
+
+def resolve_dogus_token(channel_slug):
+    """Dogus CDN kanalinin canli yayin sayfasina gidip guncel m3u8 URL'sini ceker."""
+    page_url = DOGUS_LIVE_PAGES.get(channel_slug)
+    if not page_url:
+        return None
+    try:
+        html = fetch_url(page_url, timeout=10)
+        m = re.search(r'https?://[^"\' ]+\.m3u8\?ce=3[^"\' ]*', html)
+        if m:
+            return m.group()
+        return None
+    except:
+        return None
+
+
+def get_stream_info(subdomain, stream_url_override=None, channel_slug=None):
     import urllib.request, ssl
     ctx = ssl.create_default_context()
     ctx.check_hostname = False
@@ -110,6 +132,13 @@ def get_stream_info(subdomain, stream_url_override=None):
         if hls_url:
             return (f"{height_or_err}p", True, None), hls_url
         return (f"HATA", False, f"YouTube: {height_or_err}"), stream_url_override
+
+    # Dogus CDN token'li kanal (stream_url override olarak base URL verilmis)
+    if channel_slug and channel_slug in DOGUS_LIVE_PAGES:
+        live_url = resolve_dogus_token(channel_slug)
+        if live_url:
+            return ("1080p", True, None), live_url
+        return ("HATA", False, "Dogus CDN token alinamadi"), (stream_url_override or "")
 
     url = stream_url_override or f"https://{subdomain}.medya.trt.com.tr/master.m3u8"
     try:
@@ -160,7 +189,7 @@ def build_m3u(channels):
         name = ch["name"]
         stream_url_override = ch.get("stream_url")
         stream_url_720_override = ch.get("stream_url_720")
-        (max_res, has_higher, error_msg), master_url = get_stream_info(sub, stream_url_override)
+        (max_res, has_higher, error_msg), master_url = get_stream_info(sub, stream_url_override, channel_slug=slug)
 
         # YouTube URL ise master_url artik HLS URL'si; orijinal URL'yi kanala ekle
         if stream_url_override and ('youtube.com/watch' in stream_url_override or 'youtu.be' in stream_url_override):

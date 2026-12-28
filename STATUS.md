@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 05:18 (+0300)
+**Son güncelleme:** 28 December 2026 05:34 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -10,10 +10,10 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 33 |
-| Çalışan stream | 33/33 |
-| EPG'li kanal | 30/33 (%91) |
-| Toplam program | 2917 |
+| Toplam kanal | 35 |
+| Çalışan stream | 35/35 |
+| EPG'li kanal | 32/35 (%91) |
+| Toplam program | 3144 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
 ## Kanallar
@@ -50,14 +50,16 @@
 | Teve2 | `` | 720p | ✅ | ✅ EPG |
 | Dream Türk | `` | 720p | ✅ | ✅ EPG |
 | Euro D | `` | 720p | ✅ | ✅ EPG |
+| DMAX | `` | 1080p | ✅ | ✅ EPG |
+| TLC | `` | 1080p | ✅ | ✅ EPG |
 | Minika Çocuk | `` | 720p | ✅ | ✅ EPG |
 | Minika Go | `` | 720p | ✅ | ✅ EPG |
 | beIN Sports Haber | `` | 1080p | ✅ | ✅ EPG |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (2917 program, 30 kanal)
+- **EPG dosyası:** `epg.xml` (3144 program, 32 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 05:18*
+*Otomatik oluşturulmuştur — 2026-12-28 05:34*
