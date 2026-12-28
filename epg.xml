@@ -181,6 +181,14 @@
     <display-name>TV8</display-name>
     <icon src="https://www.tv8.com.tr/assets/images/tv8-logo.png"/>
   </channel>
+  <channel id="beyaztv.tr">
+    <display-name>Beyaz TV</display-name>
+    <icon src="https://televizyon.com.tr/logos/beyaz-tv.webp"/>
+  </channel>
+  <channel id="eurostar.tr">
+    <display-name>Euro Star</display-name>
+    <icon src="https://www.eurostartv.com.tr/img/favicon/favicon-96x96.png"/>
+  </channel>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="ahaber.tr">
     <title>Gece Ajansı</title>
   </programme>
@@ -1578,6 +1586,129 @@
   </programme>
   <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="beinsportshaber.tr">
     <title>Spor Gecesi</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="beyaztv.tr">
+    <title>Ölümcül Tırmanış</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="beyaztv.tr">
+    <title>Ne Var Ne Yok</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="beyaztv.tr">
+    <title>-</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="beyaztv.tr">
+    <title>Tetikçinin Gecesi</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228010000 +0300" channel="beyaztv.tr">
+    <title>Beyaz Futbol</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="beyaztv.tr">
+    <title>Müttefik</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="beyaztv.tr">
+    <title>İntikam</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228030000 +0300" channel="beyaztv.tr">
+    <title>Yukarıdaki Tehlike 2</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228034500 +0300" channel="beyaztv.tr">
+    <title>Sivil Cephe</title>
+  </programme>
+  <programme start="20261228034500 +0300" stop="20261228050000 +0300" channel="beyaztv.tr">
+    <title>Sonsuz Kaçış</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="beyaztv.tr">
+    <title>Masumlar Apartmanı</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="beyaztv.tr">
+    <title>Müttefik</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228054500 +0300" channel="beyaztv.tr">
+    <title>Masumlar Apartmanı</title>
+  </programme>
+  <programme start="20261228054500 +0300" stop="20261228060000 +0300" channel="beyaztv.tr">
+    <title>Belma Belen'le Geziyoruz</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="beyaztv.tr">
+    <title>Gizli Merkez</title>
+  </programme>
+  <programme start="20261228063000 +0300" stop="20261228073000 +0300" channel="beyaztv.tr">
+    <title>İntikam</title>
+  </programme>
+  <programme start="20261228073000 +0300" stop="20261228080000 +0300" channel="beyaztv.tr">
+    <title>Bircan Bali ile Sabah Kahvesi</title>
+  </programme>
+  <programme start="20261228073000 +0300" stop="20261228080000 +0300" channel="beyaztv.tr">
+    <title>Gülkibar ve Bircan'la Asıl Mesele</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="beyaztv.tr">
+    <title>Beyaz Ana Haber</title>
+  </programme>
+  <programme start="20261228083000 +0300" stop="20261228090000 +0300" channel="beyaztv.tr">
+    <title>Belma Belen'le Geziyoruz</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="beyaztv.tr">
+    <title>Hayatta Her Şey Var</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228110000 +0300" channel="beyaztv.tr">
+    <title>Kurtlar Vadisi Pusu</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228113000 +0300" channel="beyaztv.tr">
+    <title>Nermin'in Enfes Mutfağı</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228130000 +0300" channel="beyaztv.tr">
+    <title>Geçmişe Yürüyen Adam</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="beyaztv.tr">
+    <title>Esra Ezmeci İle Yeni Baştan</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228140000 +0300" channel="beyaztv.tr">
+    <title>Hayatta Her Şey Var</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228150000 +0300" channel="beyaztv.tr">
+    <title>Necmi İnce İle Zirvedekiler</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="beyaztv.tr">
+    <title>Masumlar Apartmanı</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228164500 +0300" channel="beyaztv.tr">
+    <title>Yabancı Sinema</title>
+  </programme>
+  <programme start="20261228164500 +0300" stop="20261228171500 +0300" channel="beyaztv.tr">
+    <title>Kurtlar Vadisi Pusu</title>
+  </programme>
+  <programme start="20261228165000 +0300" stop="20261228183000 +0300" channel="beyaztv.tr">
+    <title>Belma Belen'le Geziyoruz</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228193000 +0300" channel="beyaztv.tr">
+    <title>Kurtlar Vadisi Pusu</title>
+  </programme>
+  <programme start="20261228193000 +0300" stop="20261228200000 +0300" channel="beyaztv.tr">
+    <title>Sürmanşet</title>
+  </programme>
+  <programme start="20261228193000 +0300" stop="20261228200000 +0300" channel="beyaztv.tr">
+    <title>Tetikçinin Gecesi</title>
+  </programme>
+  <programme start="20261228193000 +0300" stop="20261228204500 +0300" channel="beyaztv.tr">
+    <title>Katil Avcısı</title>
+  </programme>
+  <programme start="20261228204500 +0300" stop="20261228213000 +0300" channel="beyaztv.tr">
+    <title>Görevimiz Tehlike: 5</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228220000 +0300" channel="beyaztv.tr">
+    <title>Kusursuz Soygun</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228233000 +0300" channel="beyaztv.tr">
+    <title>Cehennem Melekleri</title>
+  </programme>
+  <programme start="20261228233000 +0300" stop="20261229000000 +0300" channel="beyaztv.tr">
+    <title>Ölümcül Tırmanış</title>
+  </programme>
+  <programme start="20261228233000 +0300" stop="20261229000000 +0300" channel="beyaztv.tr">
+    <title>Tetikçinin Gecesi</title>
+  </programme>
+  <programme start="20261228233000 +0300" stop="20261229000000 +0300" channel="beyaztv.tr">
+    <title>Beyaz Futbol</title>
   </programme>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="cnnturk.tr">
     <title>Tarafsız Bölge</title>

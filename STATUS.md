@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 20:35 (+0300)
+**Son güncelleme:** 28 December 2026 20:57 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -10,10 +10,10 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 47 |
-| Çalışan stream | 47/47 |
-| EPG'li kanal | 36/47 (%77) |
-| Toplam program | 2887 |
+| Toplam kanal | 49 |
+| Çalışan stream | 49/49 |
+| EPG'li kanal | 37/49 (%76) |
+| Toplam program | 2928 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
 ## Kanallar
@@ -67,11 +67,13 @@
 | NOW TV | `` | 720p | ✅ | ✅ EPG |
 | Star TV | `` | 720p | ✅ | ✅ EPG |
 | TV8 | `` | 1080p | ✅ | ✅ EPG |
+| Beyaz TV | `` | 1080p | ✅ | ✅ EPG |
+| Euro Star | `` | 720p | ✅ | ❌ EPG yok |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (2887 program, 36 kanal)
+- **EPG dosyası:** `epg.xml` (2928 program, 37 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 20:35*
+*Otomatik oluşturulmuştur — 2026-12-28 20:57*
