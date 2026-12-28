@@ -34,6 +34,7 @@
     {"id":"tlc.tr","name":"TLC","slug":"tlc","tvg_logo":"https://img-tlctv.mncdn.com/logo.png","group":"Yaşam","stream_url":"https://www.youtube.com/watch?v=aI34It-Qtww","subdomain":"","epg_slug":"tlc"},
     {"id":"minikacocuk.tr","name":"Minika Çocuk","slug":"minikacocuk","tvg_logo":"https://i.tmgrup.com.tr/minika/site/v1/i/minika-cocuk-logo.png","group":"Çocuk","stream_url":"https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8","subdomain":"","epg_slug":"minika-cocuk"},
     {"id":"minikago.tr","name":"Minika Go","slug":"minikago","tvg_logo":"https://i.tmgrup.com.tr/minika/site/v1/i/minika-go-logo.png","group":"Çocuk","stream_url":"https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8","subdomain":"","epg_slug":"minika-go"},
-    {"id":"beinsportshaber.tr","name":"beIN Sports Haber","slug":"beinsportshaber","tvg_logo":"https://i.imgur.com/QWo0x7S.jpg","group":"Spor","stream_url":"https://www.youtube.com/watch?v=i7UpPgxfZZ8","subdomain":"","epg_slug":"bein-sports-haber"}
+    {"id":"beinsportshaber.tr","name":"beIN Sports Haber","slug":"beinsportshaber","tvg_logo":"https://i.imgur.com/QWo0x7S.jpg","group":"Spor","stream_url":"https://www.youtube.com/watch?v=i7UpPgxfZZ8","subdomain":"","epg_slug":"bein-sports-haber"},
+    {"id":"sifirbir.tr","name":"Sıfır Bir","slug":"sifirbir","tvg_logo":"https://yt3.googleusercontent.com/ytc/AIdro_k7NwFSqpTnI9bW8J4y2ccY2bJd382rdDpjORyFU7RiZg=s900-c-k-c0x00ffffff-no-rj","group":"Dizi","stream_url":"https://www.youtube.com/watch?v=kpG7f3jF8bU","subdomain":""}
   ]
 }

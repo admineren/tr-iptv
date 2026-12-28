@@ -133,6 +133,10 @@
     <display-name>beIN Sports Haber</display-name>
     <icon src="https://i.imgur.com/QWo0x7S.jpg"/>
   </channel>
+  <channel id="sifirbir.tr">
+    <display-name>Sıfır Bir</display-name>
+    <icon src="https://yt3.googleusercontent.com/ytc/AIdro_k7NwFSqpTnI9bW8J4y2ccY2bJd382rdDpjORyFU7RiZg=s900-c-k-c0x00ffffff-no-rj"/>
+  </channel>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="ahaber.tr">
     <title>Gece Ajansı Haber</title>
   </programme>
@@ -1856,10 +1860,10 @@
     <title>Hava Durumu Hava Durumu</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228055700 +0300" channel="cnnturk.tr">
-    <title>Ne Oluyor? Tartışma •</title>
+    <title>Ne Oluyor? Tartışma</title>
   </programme>
   <programme start="20261228055700 +0300" stop="20261228060000 +0300" channel="cnnturk.tr">
-    <title>Hava Durumu Hava Durumu</title>
+    <title>Hava Durumu Hava Durumu •</title>
   </programme>
   <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="cnnturk.tr">
     <title>A'dan Z'ye Haber</title>
@@ -4715,7 +4719,7 @@
     <title>Macar Bozkırından Anadolu'ya</title>
   </programme>
   <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="trtavaz.tr">
-    <title>Türk Sineması Osmanlı Subayı Film •</title>
+    <title>Türk Sineması Osmanlı Subayı Film</title>
   </programme>
   <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="trtavaz.tr">
     <title>Hanımağa'nın Gelinleri</title>
@@ -4733,7 +4737,7 @@
     <title>Anadolu Alperenleri</title>
   </programme>
   <programme start="20261228055800 +0300" stop="20261228062800 +0300" channel="trtavaz.tr">
-    <title>İstiklal Marşı Yaşam</title>
+    <title>İstiklal Marşı Yaşam •</title>
   </programme>
   <programme start="20261228055800 +0300" stop="20261228062800 +0300" channel="trtavaz.tr">
     <title>İstiklal Marşı</title>
@@ -5537,13 +5541,13 @@
     <title>Nasreddin Hoca Zaman Yolcusu</title>
   </programme>
   <programme start="20261228052500 +0300" stop="20261228055500 +0300" channel="trtcocuk.tr">
-    <title>Kare Çocuk •</title>
+    <title>Kare Çocuk</title>
   </programme>
   <programme start="20261228052500 +0300" stop="20261228055500 +0300" channel="trtcocuk.tr">
     <title>Kare</title>
   </programme>
   <programme start="20261228055000 +0300" stop="20261228062000 +0300" channel="trtcocuk.tr">
-    <title>Kaptan Pengu Ve Arkadaşları Çocuk</title>
+    <title>Kaptan Pengu Ve Arkadaşları Çocuk •</title>
   </programme>
   <programme start="20261228055000 +0300" stop="20261228062000 +0300" channel="trtcocuk.tr">
     <title>Kaptan Pengu Ve Arkadaşları</title>
@@ -6182,7 +6186,7 @@
     <title>Duyarlı Tilki</title>
   </programme>
   <programme start="20261228054500 +0300" stop="20261228061500 +0300" channel="trtdiyanetcocuk.tr">
-    <title>Gugular •</title>
+    <title>Gugular</title>
   </programme>
   <programme start="20261228054500 +0300" stop="20261228061500 +0300" channel="trtdiyanetcocuk.tr">
     <title>Galip Mülayim</title>
@@ -6194,7 +6198,7 @@
     <title>Geri Dön Çufi</title>
   </programme>
   <programme start="20261228055500 +0300" stop="20261228060000 +0300" channel="trtdiyanetcocuk.tr">
-    <title>Miş Mış</title>
+    <title>Miş Mış •</title>
   </programme>
   <programme start="20261228060000 +0300" stop="20261228060500 +0300" channel="trtdiyanetcocuk.tr">
     <title>Cümbür Cemaat (Kamptayız)</title>
@@ -7019,13 +7023,10 @@
     <title>Hayalin Mesleğin Olsun</title>
   </programme>
   <programme start="20261228044500 +0300" stop="20261228051500 +0300" channel="trteba.tr">
-    <title>YKS'ye Doğru •</title>
-  </programme>
-  <programme start="20261228044500 +0300" stop="20261228051500 +0300" channel="trteba.tr">
     <title>YKS'ye Doğru</title>
   </programme>
   <programme start="20261228055500 +0300" stop="20261228062500 +0300" channel="trteba.tr">
-    <title>Teknoloji Yolculuğumuz</title>
+    <title>Teknoloji Yolculuğumuz •</title>
   </programme>
   <programme start="20261228060500 +0300" stop="20261228063500 +0300" channel="trteba.tr">
     <title>Teknoloji Yolculuğumuz</title>
@@ -7373,13 +7374,13 @@
     <title>Hava Durumu</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trthaber.tr">
-    <title>Haber 05 Haber •</title>
+    <title>Haber 05 Haber</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trthaber.tr">
     <title>Haber 05</title>
   </programme>
   <programme start="20261228055500 +0300" stop="20261228060000 +0300" channel="trthaber.tr">
-    <title>Almanak 2026 Haber</title>
+    <title>Almanak 2026 Haber •</title>
   </programme>
   <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="trthaber.tr">
     <title>Haber 06 Haber</title>

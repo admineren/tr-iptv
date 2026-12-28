@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 05:49 (+0300)
+**Son güncelleme:** 28 December 2026 05:57 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -10,10 +10,10 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 35 |
-| Çalışan stream | 35/35 |
-| EPG'li kanal | 32/35 (%91) |
-| Toplam program | 3144 |
+| Toplam kanal | 36 |
+| Çalışan stream | 36/36 |
+| EPG'li kanal | 32/36 (%89) |
+| Toplam program | 3143 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
 ## Kanallar
@@ -55,11 +55,12 @@
 | Minika Çocuk | `` | 720p | ✅ | ✅ EPG |
 | Minika Go | `` | 720p | ✅ | ✅ EPG |
 | beIN Sports Haber | `` | 1080p | ✅ | ✅ EPG |
+| Sıfır Bir | `` | 1080p | ✅ | ❌ EPG yok |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (3144 program, 32 kanal)
+- **EPG dosyası:** `epg.xml` (3143 program, 32 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 05:49*
+*Otomatik oluşturulmuştur — 2026-12-28 05:57*
