@@ -210,6 +210,8 @@ def extract_tvyayinakisi_schedule(html):
         r'.*?<div\s+class="title">\s*(.*?)\s*</div>', re.DOTALL)
     for m in pattern.finditer(text):
         hh, mm, title = m.group(1), m.group(2), m.group(3).strip()
+        # Kategori span'ini (program-type-badge) içindeki metinle birlikte kaldır
+        title = re.sub(r'<span[^>]*>.*?</span>', '', title, flags=re.DOTALL)
         title = re.sub(r'<[^>]+>', '', title).strip()
         title = re.sub(r'\s{2,}', ' ', title).strip()
         title = _html.unescape(title)
@@ -220,6 +222,7 @@ def extract_tvyayinakisi_schedule(html):
             r'<time><strong>(\d{2})</strong>:(\d{2})</time>.*?<div\s+class="title">\s*(.*?)\s*<span', re.DOTALL)
         for m in pattern2.finditer(text):
             hh, mm, title = m.group(1), m.group(2), m.group(3).strip()
+            title = re.sub(r'<span[^>]*>.*?</span>', '', title, flags=re.DOTALL)
             title = re.sub(r'<[^>]+>', '', title).strip()
             if title:
                 progs.append((f"{hh}:{mm}", title))
