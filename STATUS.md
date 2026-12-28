@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 04:31 (+0300)
+**Son güncelleme:** 28 December 2026 04:39 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -12,8 +12,8 @@
 |---|---|
 | Toplam kanal | 32 |
 | Çalışan stream | 32/32 |
-| EPG'li kanal | 28/32 (%88) |
-| Toplam program | 1526 |
+| EPG'li kanal | 29/32 (%91) |
+| Toplam program | 1598 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
 ## Kanallar
@@ -44,7 +44,7 @@
 | A2 TV | `` | 1080p | ✅ | ✅ EPG |
 | A News | `` | 1080p | ✅ | ✅ EPG |
 | A Para | `` | 1080p | ✅ | ✅ EPG |
-| Vav TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Vav TV | `` | 1080p | ✅ | ✅ EPG |
 | Kanal D | `` | 1080p | ✅ | ✅ EPG |
 | CNN Türk | `` | 1080p | ✅ | ✅ EPG |
 | Teve2 | `` | 720p | ✅ | ✅ EPG |
@@ -55,8 +55,8 @@
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (1526 program, 28 kanal)
+- **EPG dosyası:** `epg.xml` (1598 program, 29 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 04:31*
+*Otomatik oluşturulmuştur — 2026-12-28 04:39*

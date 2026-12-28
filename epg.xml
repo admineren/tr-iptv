@@ -111,7 +111,7 @@
   </channel>
   <channel id="eurod.tr">
     <display-name>Euro D</display-name>
-    <icon src="https://image.kanald.com.tr/i/kanald/100/600x315/632c0f1e214ed8238c8f77af.jpg"/>
+    <icon src="https://www.tvyayinakisi.com/wp-content/uploads/2025/09/euro-d.webp"/>
   </channel>
   <channel id="minikacocuk.tr">
     <display-name>Minika Çocuk</display-name>
@@ -2234,13 +2234,13 @@
     <title>Alpman Çocuk</title>
   </programme>
   <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="minikago.tr">
-    <title>Mavi Gölge Çocuk •</title>
+    <title>Mavi Gölge Çocuk</title>
   </programme>
   <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="minikago.tr">
     <title>Mavi Gölge 0</title>
   </programme>
   <programme start="20261228044000 +0300" stop="20261228045000 +0300" channel="minikago.tr">
-    <title>Mavi Gölge Çocuk</title>
+    <title>Mavi Gölge Çocuk •</title>
   </programme>
   <programme start="20261228045000 +0300" stop="20261228050000 +0300" channel="minikago.tr">
     <title>Mavi Gölge Çocuk</title>
@@ -4698,5 +4698,221 @@
   </programme>
   <programme start="20261228233000 +0300" stop="20261229000000 +0300" channel="trtworld.tr">
     <title>STRAIT TALK</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="vavtv.tr">
+    <title>Açık Medeniyet</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="vavtv.tr">
+    <title>-</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="vavtv.tr">
+    <title>Mevlid Belgeseli Ulusal</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="vavtv.tr">
+    <title>Hadis İklimi</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="vavtv.tr">
+    <title>Mevlid Belgeseli</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228020000 +0300" channel="vavtv.tr">
+    <title>Vav Nağme Ulusal</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228020000 +0300" channel="vavtv.tr">
+    <title>Vav Nağme</title>
+  </programme>
+  <programme start="20261228014500 +0300" stop="20261228021500 +0300" channel="vavtv.tr">
+    <title>Aramızdaki Kelimeler Ulusal</title>
+  </programme>
+  <programme start="20261228014500 +0300" stop="20261228020000 +0300" channel="vavtv.tr">
+    <title>Aramızdaki Kelimeler</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="vavtv.tr">
+    <title>Mukabele Ulusal</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="vavtv.tr">
+    <title>Mukabele</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="vavtv.tr">
+    <title>Doğu'dan Batı'ya Tarih Ulusal •</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="vavtv.tr">
+    <title>Anıların İzinde</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="vavtv.tr">
+    <title>Doğu'dan Batı'ya Tarih</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228044500 +0300" channel="vavtv.tr">
+    <title>Kur'an Yolu</title>
+  </programme>
+  <programme start="20261228044500 +0300" stop="20261228050000 +0300" channel="vavtv.tr">
+    <title>Hikayelerle 40 Hadis Ulusal</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="vavtv.tr">
+    <title>Son Davet Ulusal</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="vavtv.tr">
+    <title>Kendini Bilmek</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="vavtv.tr">
+    <title>Son Davet</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228070000 +0300" channel="vavtv.tr">
+    <title>Cuma Sohbeti</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="vavtv.tr">
+    <title>Mukabele Ulusal</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="vavtv.tr">
+    <title>Mukabele</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="vavtv.tr">
+    <title>Rahmet Elçisi Ulusal</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="vavtv.tr">
+    <title>Vakti Geldi</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="vavtv.tr">
+    <title>Rahmet Elçisi</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228090000 +0300" channel="vavtv.tr">
+    <title>Eğitim Atölyesi</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="vavtv.tr">
+    <title>İslam'ın Işığında... Ulusal</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="vavtv.tr">
+    <title>İslamın Işığında Günümüz Meseleleri</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="vavtv.tr">
+    <title>Kendini Bilmek Ulusal</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="vavtv.tr">
+    <title>Kendini Bilmek</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228114500 +0300" channel="vavtv.tr">
+    <title>Millet Kıraathanesi</title>
+  </programme>
+  <programme start="20261228114500 +0300" stop="20261228120000 +0300" channel="vavtv.tr">
+    <title>Hikayelerle 40 Hadis Ulusal</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="vavtv.tr">
+    <title>Bizim Sanatımız Ulusal</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="vavtv.tr">
+    <title>Vaktin Nakdi</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="vavtv.tr">
+    <title>Bizim Sanatımız</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228130000 +0300" channel="vavtv.tr">
+    <title>Pergelin Ayağı</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="vavtv.tr">
+    <title>Anda Olmak Ulusal</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="vavtv.tr">
+    <title>Enderun Sohbetleri</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="vavtv.tr">
+    <title>Anda Olmak</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228140000 +0300" channel="vavtv.tr">
+    <title>Mürekkep Damlaları</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="vavtv.tr">
+    <title>Sorun Kalmasın Ulusal</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="vavtv.tr">
+    <title>Osmanlı Tarihinden Sayfalar</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="vavtv.tr">
+    <title>Sorun Kalmasın</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228150000 +0300" channel="vavtv.tr">
+    <title>Enderun Sohbetleri</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="vavtv.tr">
+    <title>Kırılma Ulusal</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="vavtv.tr">
+    <title>Kırılma</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="vavtv.tr">
+    <title>Vav Nağme</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228160000 +0300" channel="vavtv.tr">
+    <title>Medeniyet Mirası</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="vavtv.tr">
+    <title>Ayraç Ulusal</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="vavtv.tr">
+    <title>Kur'an Yolu</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="vavtv.tr">
+    <title>Ayraç</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228170000 +0300" channel="vavtv.tr">
+    <title>Düşünce ve Hayat</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="vavtv.tr">
+    <title>İslam'ın Işığında... Ulusal</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228180000 +0300" channel="vavtv.tr">
+    <title>İslamın Işığında Günümüz Meseleleri</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="vavtv.tr">
+    <title>Selçuklular Çağı Ulusal</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="vavtv.tr">
+    <title>Hayata Dokunmak</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="vavtv.tr">
+    <title>Selçuklular Çağı</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228184500 +0300" channel="vavtv.tr">
+    <title>Kırılma</title>
+  </programme>
+  <programme start="20261228184500 +0300" stop="20261228190000 +0300" channel="vavtv.tr">
+    <title>Aramızdaki Kelimeler</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="vavtv.tr">
+    <title>Mevlid Belgeseli Özel Bölüm Ulusal</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="vavtv.tr">
+    <title>Mevlid Belgeseli</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228200000 +0300" channel="vavtv.tr">
+    <title>Anda Olmak</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="vavtv.tr">
+    <title>Millet Kırathanesi Ulusal</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="vavtv.tr">
+    <title>Son Davet</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="vavtv.tr">
+    <title>Millet Kıraathanesi</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228210000 +0300" channel="vavtv.tr">
+    <title>Vaktin Nakdi</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228220000 +0300" channel="vavtv.tr">
+    <title>Osmanlı Tarihinden Sayfalar</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228223000 +0300" channel="vavtv.tr">
+    <title>Mürekkep Damlaları</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228223000 +0300" channel="vavtv.tr">
+    <title>Pergelin Ayağı</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228230000 +0300" channel="vavtv.tr">
+    <title>Gençlerle Baş Başa</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="vavtv.tr">
+    <title>Selçuklular Çağı</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="vavtv.tr">
+    <title>Açık Medeniyet</title>
   </programme>
 </tv>
