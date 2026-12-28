@@ -115,7 +115,7 @@
   </channel>
   <channel id="dmax.tr">
     <display-name>DMAX</display-name>
-    <icon src="https://www.tvyayinakisi.com/wp-content/uploads/2020/05/dmaxlogo-300x124.jpg"/>
+    <icon src="https://www.tvyayinakisi.com/wp-content/uploads/2020/05/dmaxlogo.jpg"/>
   </channel>
   <channel id="tlc.tr">
     <display-name>TLC</display-name>
@@ -1538,7 +1538,7 @@
     <title>Trendyol Süper Lig Maç Özetleri</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="beinsportshaber.tr">
-    <title>Liga Portugal Maç Özetleri (26-27) 15.hafta Spor •</title>
+    <title>Liga Portugal Maç Özetleri (26-27) 15.hafta Spor</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="beinsportshaber.tr">
     <title>Spor Gecesi</title>
@@ -1550,7 +1550,7 @@
     <title>Skor</title>
   </programme>
   <programme start="20261228054500 +0300" stop="20261228060000 +0300" channel="beinsportshaber.tr">
-    <title>Premier League Managers Daily Routines (2026) Spor</title>
+    <title>Premier League Managers Daily Routines (2026) Spor •</title>
   </programme>
   <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="beinsportshaber.tr">
     <title>Bsl (26-27) Maç Özetleri 13.hafta / Pazar Spor</title>
@@ -2807,13 +2807,13 @@
     <title>Bi' Adada Bi' Arada Çocuk</title>
   </programme>
   <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="minikacocuk.tr">
-    <title>Neşeli Dünyam Çocuk •</title>
+    <title>Neşeli Dünyam Çocuk</title>
   </programme>
   <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="minikacocuk.tr">
     <title>Neşeli Dünyam 0</title>
   </programme>
   <programme start="20261228054500 +0300" stop="20261228060000 +0300" channel="minikacocuk.tr">
-    <title>Neşeli Dünyam Çocuk</title>
+    <title>Neşeli Dünyam Çocuk •</title>
   </programme>
   <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="minikacocuk.tr">
     <title>Sam &amp; Julia 0</title>
@@ -3059,13 +3059,13 @@
     <title>Neşeli Dünyam Çocuk</title>
   </programme>
   <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="minikago.tr">
-    <title>Servis Çocuk •</title>
+    <title>Servis Çocuk</title>
   </programme>
   <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="minikago.tr">
     <title>Servis 0</title>
   </programme>
   <programme start="20261228054500 +0300" stop="20261228060000 +0300" channel="minikago.tr">
-    <title>Servis Çocuk</title>
+    <title>Servis Çocuk •</title>
   </programme>
   <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="minikago.tr">
     <title>3 Musketeers Çocuk</title>
@@ -6179,10 +6179,10 @@
     <title>7 Kıtadan İyilik Habercileri</title>
   </programme>
   <programme start="20261228053500 +0300" stop="20261228054500 +0300" channel="trtdiyanetcocuk.tr">
-    <title>Duyarlı Tilki •</title>
+    <title>Duyarlı Tilki</title>
   </programme>
   <programme start="20261228054500 +0300" stop="20261228061500 +0300" channel="trtdiyanetcocuk.tr">
-    <title>Gugular</title>
+    <title>Gugular •</title>
   </programme>
   <programme start="20261228054500 +0300" stop="20261228061500 +0300" channel="trtdiyanetcocuk.tr">
     <title>Galip Mülayim</title>
@@ -8750,7 +8750,7 @@
     <title>Aklı Selim</title>
   </programme>
   <programme start="20261228051500 +0300" stop="20261228052000 +0300" channel="trtturk.tr">
-    <title>Gönül Verenler Yaşam •</title>
+    <title>Gönül Verenler Yaşam</title>
   </programme>
   <programme start="20261228052000 +0300" stop="20261228054000 +0300" channel="trtturk.tr">
     <title>Seksenler</title>
@@ -8759,7 +8759,7 @@
     <title>Köy Havası Bölüm 26 Kültür</title>
   </programme>
   <programme start="20261228054500 +0300" stop="20261228060000 +0300" channel="trtturk.tr">
-    <title>Dijital Hayat Yaşam</title>
+    <title>Dijital Hayat Yaşam •</title>
   </programme>
   <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="trtturk.tr">
     <title>Rumeli Saati Bölüm 48 Kültür</title>
