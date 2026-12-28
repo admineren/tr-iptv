@@ -17,6 +17,10 @@
     {"id":"trtarabi.tr","name":"TRT Arabiya","slug":"trtarabi","subdomain":"tv-trtarabi","tvg_logo":"https://cdn-i.pr.trt.com.tr/trttv/7027905.png","group":"Uluslararası"},
     {"id":"trteba.tr","name":"TRT EBA İlkokul","slug":"trteba-ilkokul","subdomain":"tv-e-okul00","tvg_logo":"https://cdn-i.pr.trt.com.tr/trtportal/17936012.png","group":"Eğitim"},
     {"id":"trteba.tr","name":"TRT EBA Ortaokul","slug":"trteba-ortaokul","subdomain":"tv-e-okul01","tvg_logo":"https://cdn-i.pr.trt.com.tr/trtportal/17936012.png","group":"Eğitim"},
-    {"id":"trteba.tr","name":"TRT EBA Lise","slug":"trteba-lise","subdomain":"tv-e-okul02","tvg_logo":"https://cdn-i.pr.trt.com.tr/trtportal/17936012.png","group":"Eğitim"}
+    {"id":"trteba.tr","name":"TRT EBA Lise","slug":"trteba-lise","subdomain":"tv-e-okul02","tvg_logo":"https://cdn-i.pr.trt.com.tr/trtportal/17936012.png","group":"Eğitim"},
+    {"id":"atv.tr","name":"ATV","slug":"atv","tvg_logo":"https://iatv.tmgrup.com.tr/site/v2/i/atv-logo.png","group":"Ulusal","stream_url":"https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8","stream_url_720":"https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_720p.m3u8","subdomain":""},
+    {"id":"ahaber.tr","name":"A Haber","slug":"ahaber","tvg_logo":"https://iahbr.tmgrup.com.tr/site/v2/i/ahaber2.png","group":"Haber","stream_url":"https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8","subdomain":""},
+    {"id":"aspor.tr","name":"A Spor","slug":"aspor","tvg_logo":"https://iaspr.tmgrup.com.tr/site/v3/i/aspor-logo-2.png","group":"Spor","stream_url":"https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8","subdomain":""},
+    {"id":"a2tv.tr","name":"A2 TV","slug":"a2tv","tvg_logo":"https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png","group":"Ulusal","stream_url":"https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8","subdomain":""}
   ]
 }

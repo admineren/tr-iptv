@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 02:53 (+0300)
+**Son güncelleme:** 28 December 2026 03:08 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -10,15 +10,15 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 18 |
-| Çalışan stream | 18/18 |
-| EPG'li kanal | 16/18 (%89) |
-| Toplam program | 615 |
-| EPG tarihi | 2026-12-28 (güncel ✅) |
+| Toplam kanal | 22 |
+| Çalışan stream | 22/22 |
+| EPG'li kanal | 18/22 (%82) |
+| Toplam program | 693 |
+| EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
 ## Kanallar
 
-| Kanal | Subdomain | Çözünürlük | Stream | EPG |
+| Kanal | Subdomain/Stream | Çözünürlük | Stream | EPG |
 |---|---|---|---|---|
 | TRT 1 | `tv-trt1` | 1440p | ✅ | ✅ EPG |
 | TRT 2 | `tv-trt2` | 1440p | ✅ | ✅ EPG |
@@ -34,16 +34,19 @@
 | TRT Kurdî | `tv-trtkurdi` | 1440p | ✅ | ✅ EPG |
 | TRT Diyanet Çocuk | `tv-trtdiyanetcocuk` | 1440p | ✅ | ✅ EPG |
 | TRT Genç | `tv-trtgenc` | 1440p | ✅ | ✅ EPG |
-| TRT Arabiya | `tv-trtarabi` | 1440p | ✅ | ✅ EPG |
+| TRT Arabiya | `tv-trtarabi` | 1440p | ✅ | ❌ EPG yok |
 | TRT EBA İlkokul | `tv-e-okul00` | 720p | ✅ | ✅ EPG |
 | TRT EBA Ortaokul | `tv-e-okul01` | 720p | ✅ | ✅ EPG |
 | TRT EBA Lise | `tv-e-okul02` | 720p | ✅ | ✅ EPG |
+| ATV | `` | 1080p | ✅ | ✅ EPG |
+| A Haber | `` | 1080p | ✅ | ❌ EPG yok |
+| A Spor | `` | 1080p | ✅ | ✅ EPG |
+| A2 TV | `` | 1080p | ✅ | ✅ EPG |
 
 ## EPG Bilgisi
 
-- **Kaynak:** `https://www.trt.net.tr/yayin-akisi`
-- **EPG dosyası:** `epg.xml` (615 program, 16 kanal)
+- **EPG dosyası:** `epg.xml` (693 program, 18 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 02:53*
+*Otomatik oluşturulmuştur — 2026-12-28 03:08*
