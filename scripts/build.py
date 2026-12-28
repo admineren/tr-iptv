@@ -162,30 +162,34 @@ def build_m3u(channels):
         stream_url_720_override = ch.get("stream_url_720")
         (max_res, has_higher, error_msg), master_url = get_stream_info(sub, stream_url_override)
 
-        # YouTube URL ise master_url artik HLS URL'si; orijinal URL'yi kanala ekle
-        if stream_url_override and ('youtube.com/watch' in stream_url_override or 'youtu.be' in stream_url_override):
-            if master_url != stream_url_override:
-                # HLS cozuldu — direkt HLS kullan
-                pass
-            # HLS cozulemezse YouTube URL'sini oldugu gibi birak (Televizo desteklemez ama VLC acar)
+        # YouTube kanallari: HLS cozulmusse kullan, cozulemezse orijinal URL'yi ekle
+        is_youtube = stream_url_override and ('youtube.com/watch' in stream_url_override or 'youtu.be' in stream_url_override)
+        if is_youtube:
             if error_msg:
-                master_url = stream_url_override  # orijinal YouTube URL'si
+                # HLS cozulemedi -> orijinal YouTube URL'sini kullan (VLC'de acilir)
+                master_url = stream_url_override
+                max_res = "720p"
+                error_msg = None  # Kanali hatali isaretleme, sadece YouTube URL olarak ekle
+                print(f"  [m3u] {name}: HLS cozulemedi, YouTube URL eklendi ({stream_url_override})")
+            else:
+                print(f"  [m3u] {name}: HLS cozuldu ({max_res})")
 
         master_720_url = stream_url_720_override or (f"https://{sub}.medya.trt.com.tr/master_720.m3u8" if not stream_url_override else "")
         is_ok = error_msg is None
+
+        # Kanali her zaman ekle (YouTube dahil)
+        res_label = f" ({max_res})"
+        lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{logo}" group-title="{group}",{name}{res_label}')
+        lines.append(master_url)
+        if has_higher and master_720_url and not is_youtube:
+            lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{logo}" group-title="{group}",{name} (720p)')
+            lines.append(master_720_url)
+
         if not is_ok:
             print(f"  [m3u] {name}: {error_msg}")
-        elif 'youtube.com' in master_url:
-            print(f"  [m3u] {name}: YouTube URL (Televizo uyumlu degil)")
-        else:
-            res_label = f" ({max_res})"
-            lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{logo}" group-title="{group}",{name}{res_label}')
-            lines.append(master_url)
-            if has_higher and master_720_url:
-                lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{logo}" group-title="{group}",{name} (720p)')
-                lines.append(master_720_url)
+
         channel_streams[slug] = {
-            "master": master_url, "master_720": master_720_url if has_higher else None,
+            "master": master_url, "master_720": master_720_url if has_higher and not is_youtube else None,
             "res": max_res, "ok": is_ok, "error": error_msg,
         }
     content = "\n".join(lines) + "\n"

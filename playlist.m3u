@@ -11,6 +11,22 @@ https://tv-trt2.medya.trt.com.tr/master_720.m3u8
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="trthaber.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/8971102.png" group-title="Haber",TRT Haber (720p)
 https://tv-trthaber.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtspor1.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/13687983.png" group-title="Spor",TRT Spor 1 (1080p)
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="trtspor1.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/13687983.png" group-title="Spor",TRT Spor 1 (720p)
+https://tv-trtspor1.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtspor2.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/11290418.png" group-title="Spor",TRT Spor 2 (1080p)
+https://tv-trtspor2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="trtspor2.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/11290418.png" group-title="Spor",TRT Spor 2 (720p)
+https://tv-trtspor2.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtbelgesel.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/8114410.png" group-title="Belgesel",TRT Belgesel (1080p)
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="trtbelgesel.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/8114410.png" group-title="Belgesel",TRT Belgesel (720p)
+https://tv-trtbelgesel.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtcocuk.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/13060701.png" group-title="Çocuk",TRT Çocuk (1080p)
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="trtcocuk.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/13060701.png" group-title="Çocuk",TRT Çocuk (720p)
+https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="trtmuzik.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/12382043.png" group-title="Müzik",TRT Müzik (1080p)
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="trtmuzik.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/12382043.png" group-title="Müzik",TRT Müzik (720p)
@@ -35,6 +51,10 @@ https://tv-trtkurdi.medya.trt.com.tr/master_720.m3u8
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="trtdiyanetcocuk.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/16370726.png" group-title="Çocuk",TRT Diyanet Çocuk (720p)
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trtgenc.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/trtgenc-logo-yeni-21660543.png" group-title="Ulusal",TRT Genç (1080p)
+https://tv-trtgenc.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="trtgenc.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/trtgenc-logo-yeni-21660543.png" group-title="Ulusal",TRT Genç (720p)
+https://tv-trtgenc.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="trtarabi.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027905.png" group-title="Uluslararası",TRT Arabi (1080p)
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="trtarabi.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027905.png" group-title="Uluslararası",TRT Arabi (720p)
@@ -71,10 +91,18 @@ https://live.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 #EXTINF:-1 tvg-id="eurod.tr" tvg-logo="https://www.tvyayinakisi.com/wp-content/uploads/2025/09/euro-d.webp" group-title="Uluslararası",Euro D (720p)
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+#EXTINF:-1 tvg-id="dmax.tr" tvg-logo="https://www.tvyayinakisi.com/wp-content/uploads/2020/05/dmaxlogo.jpg" group-title="Belgesel",DMAX (1080p)
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798480498/ei/Ek4ya9iCBLGDp-oPia6xoQ4/ip/85.110.193.34/id/M14UOzJZ9MQ.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr4---sn-u0g3uxax3-xnce7.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/gcr/tr/ss/1/ssa/1/bui/AZIlyCjlye6tqhqalaYZYJm-uLMSec7L9tLQNEnTHk6hEjbUYWZRLpqlON787EJaK3hdLnNhT7LSFCYF/spc/nfZ8ZgZ2e0ISCoYWiQF06MFyi37ntO2UJ6DLNj4g4BjBi60ZXBg1zv2DJRRa/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1787750/met/1798458898,/mh/aF/mm/44/mn/sn-u0g3uxax3-xnce7/ms/lva/mv/m/mvi/4/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116,52227521,52240176,52338434/mt/1798458302/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,gcr,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhAMoOZep-F_PzO03uofy-rZ5uv7aNfrQ2-SW_03dUukJsAiA1406wg3F9pKY0BFsvCMt_kHOX6ecdgHoRXxWwUaULfg%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgdMOktkKK1R2vK9ekjdvNcTCIdh6t60aXSizje5ValXcCIHw5XBOkoY5zL2Mo2qb6V-oUcER8S0xNCo5NEqVRVQnr/playlist/index.m3u8
+#EXTINF:-1 tvg-id="tlc.tr" tvg-logo="https://img-tlctv.mncdn.com/logo.png" group-title="Yaşam",TLC (1080p)
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798480505/ei/GU4ya7T_EeX46dsP_vzkYQ/ip/85.110.193.34/id/aI34It-Qtww.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-u0g3uxax3-xnce7.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/gcr/tr/ss/1/ssa/1/bui/AZIlyCjtwzwy_oWB_8M1eLa2ala2mIL4PcNGnth6lkmUYlHNkZGYEbgrrJn37FpyqoHdE-w9fSmfH_C5/spc/nfZ8ZhnV1M2a9izq7Bk3sJYdTv6xKd7AFhRWNOWvLVoHdbLPbbgATibBaU07/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1787750/met/1798458906,/mh/qk/mm/44/mn/sn-u0g3uxax3-xnce7/ms/lva/mv/m/mvi/2/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115/mt/1798458302/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,gcr,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgKim5eJhATtu79-5XyBG9QagckdSmVQgTjf7B2UM3nSECIBpcLwm_JkskaecolpY3NxetQWq2QXJN9_2wM4k8Bkti/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhAKr3oLSYJCEeE7oPkJuBotrGw5Rv2AbVGUxc1dobRda1AiEA80rlbhoHWVTD3tg0KfPyIUGClH6akC1G0fez2_OY1ic%3D/playlist/index.m3u8
 #EXTINF:-1 tvg-id="minikacocuk.tr" tvg-logo="https://i.tmgrup.com.tr/minika/site/v1/i/minika-cocuk-logo.png" group-title="Çocuk",Minika Çocuk (720p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-id="minikago.tr" tvg-logo="https://i.tmgrup.com.tr/minika/site/v1/i/minika-go-logo.png" group-title="Çocuk",Minika Go (720p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+#EXTINF:-1 tvg-id="beinsportshaber.tr" tvg-logo="https://i.imgur.com/QWo0x7S.jpg" group-title="Spor",beIN Sports Haber (1080p)
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798480513/ei/IU4ya72AJtWYhc4P8_7ooAg/ip/85.110.193.34/id/i7UpPgxfZZ8.2/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr3---sn-u0g3uxax3-xncl.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCgAmGjULSN6-EnfNZiqSoGx8vgnhyoXLzQgFiXHSXBHvPlDryNPJ_mIL9hgnPko1BBIlt_8jrSS/spc/nfZ8ZrllI6M3kgpJRpv4mWvQl9bKQKqws_bfVQVpSjpNbmlvjh-F14pUz6sg/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1787750/met/1798458914,/mh/FN/mm/44/mn/sn-u0g3uxax3-xncl/ms/lva/mv/m/mvi/3/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115/mt/1798458302/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgfMuujthvXQdY7oRjl38yd-6eLAI8jMMUrrWUbas47PYCIQCpC3AMYDIgAL35YiD3U4RJqUGwlLhnrKvExIWkcWytVg%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgQvtoXjMsXRfu6jd0yIrdLijn93zNDMnfJWfSbJDALf0CIEKbVXF1qFzgZnMMRotIlQ-qARwlhd9zuSs1h0eAH4ma/playlist/index.m3u8
+#EXTINF:-1 tvg-id="sifirbir.tr" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_k7NwFSqpTnI9bW8J4y2ccY2bJd382rdDpjORyFU7RiZg=s900-c-k-c0x00ffffff-no-rj" group-title="Dizi",Sıfır Bir (1080p)
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798480523/ei/K04ya7PxLPGYhc4Pv_aX2Q8/ip/85.110.193.34/id/kpG7f3jF8bU.1/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr3---sn-u0g3uxax3-xnce7.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/ss/1/ssa/1/bui/AZIlyCiCOBEXH_C5s5yVch65Afiqvieca_anZ5pKiku0SpozZJPQnChKCNpFDxNY2PYTweAl5UHdkdnJ/spc/nfZ8ZkFw8aRArrLCrTGr56AAY1h6i7hgm1jMhSSwo6g1XAWRLGz7vAGS7Luc/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1787750/met/1798458924,/mh/Lj/mm/44/mn/sn-u0g3uxax3-xnce7/ms/lva/mv/m/mvi/3/pl/21/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116/mt/1798458302/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIhALG3rzFDZ4ClqigOllmn_8y4dskq8eRXTD3q9agoET77AiB2zn56VJGC8znswyrB9BBTfc4EMOqaqV14enujNOCkMQ%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAMOixrD_einEwcMK9pFDsVakreKzZmem4KTsVhoyzDD0AiBEOtQeYFAPv4TGDKM2hei7Ulu7OSLbmoTd4nmxXeSIVw%3D%3D/playlist/index.m3u8
 #EXTINF:-1 tvg-id="fifaplus.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg" group-title="Spor",FIFA+ (720p)
 https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="fifapluswomen.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg" group-title="Spor",FIFA+ Women (720p)
