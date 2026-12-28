@@ -121,6 +121,10 @@
     <display-name>Minika Go</display-name>
     <icon src="https://i.tmgrup.com.tr/minika/site/v1/i/minika-go-logo.png"/>
   </channel>
+  <channel id="beinsportshaber.tr">
+    <display-name>beIN Sports Haber</display-name>
+    <icon src="https://i.imgur.com/QWo0x7S.jpg"/>
+  </channel>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="ahaber.tr">
     <title>Gece Ajansı Haber</title>
   </programme>
@@ -137,7 +141,7 @@
     <title>A Haber Gece 0</title>
   </programme>
   <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="ahaber.tr">
-    <title>Canan Barlas ile Gündem Tartışma •</title>
+    <title>Canan Barlas ile Gündem Tartışma</title>
   </programme>
   <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="ahaber.tr">
     <title>Memleket Meselesi (T) 0</title>
@@ -146,7 +150,7 @@
     <title>Melih Altınok İle Sebep Sonuç (T) 0</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="ahaber.tr">
-    <title>Ajans Yeni Gün Haber</title>
+    <title>Ajans Yeni Gün Haber •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="ahaber.tr">
     <title>Ajans Yeni Gün 0</title>
@@ -1157,7 +1161,7 @@
     <title>90+1</title>
   </programme>
   <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="aspor.tr">
-    <title>Avrupa'da Türk Takımları Spor •</title>
+    <title>Avrupa'da Türk Takımları Spor</title>
   </programme>
   <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="aspor.tr">
     <title>UEFA Uluslar Ligi Özetler</title>
@@ -1166,7 +1170,7 @@
     <title>Avrupa'da Türk Takımları</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="aspor.tr">
-    <title>Bir Zamanlar Futbol Spor</title>
+    <title>Bir Zamanlar Futbol Spor •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="aspor.tr">
     <title>Bir Zamanlar Futbol</title>
@@ -1280,13 +1284,13 @@
     <title>Yahşi Cazibe</title>
   </programme>
   <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="a2tv.tr">
-    <title>Sıla Ulusal •</title>
+    <title>Sıla Ulusal</title>
   </programme>
   <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="a2tv.tr">
     <title>Sıla</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="a2tv.tr">
-    <title>Canım Ailem Ulusal</title>
+    <title>Canım Ailem Ulusal •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="a2tv.tr">
     <title>Canım Ailem</title>
@@ -1444,6 +1448,354 @@
   <programme start="20261228232000 +0300" stop="20261228235000 +0300" channel="atv.tr">
     <title>Ölümcül Çarpışma</title>
   </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="beinsportshaber.tr">
+    <title>Haber 26 Dk - Bant Spor</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="beinsportshaber.tr">
+    <title>Trendyol Süper Lig Maç Özetleri</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="beinsportshaber.tr">
+    <title>Skor</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="beinsportshaber.tr">
+    <title>Spor Gecesi</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında Premier League En Güzel Goller</title>
+  </programme>
+  <programme start="20261228003000 +0300" stop="20261228010000 +0300" channel="beinsportshaber.tr">
+    <title>Tff 1.lig Maç Özetleri (26-27) 15.hafta Spor</title>
+  </programme>
+  <programme start="20261228003000 +0300" stop="20261228010000 +0300" channel="beinsportshaber.tr">
+    <title>Skor</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="beinsportshaber.tr">
+    <title>Süper Lig Maç Özetleri (26-27) 12.hafta Spor</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="beinsportshaber.tr">
+    <title>Spor Gecesi</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228020000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında Süper Lig En Güzel 100 Gol</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="beinsportshaber.tr">
+    <title>Haber 26 Dk - Bant Spor</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="beinsportshaber.tr">
+    <title>Premier League Maç Özetleri</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="beinsportshaber.tr">
+    <title>Trendyol Süper Lig Maç Özetleri</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="beinsportshaber.tr">
+    <title>Spor Gecesi</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında Ligue 1 En Güzel Goller</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228024500 +0300" channel="beinsportshaber.tr">
+    <title>Ligue 1 Maç Özetleri (26-27) 10.hafta Spor</title>
+  </programme>
+  <programme start="20261228024500 +0300" stop="20261228030000 +0300" channel="beinsportshaber.tr">
+    <title>Skor</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="beinsportshaber.tr">
+    <title>Premier League Maç Özetleri (26-27) 17.hafta - Haber Spor</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="beinsportshaber.tr">
+    <title>Spor Gecesi</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="beinsportshaber.tr">
+    <title>Skor</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228040000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında TFF 1.Lig En Güzel Goller</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="beinsportshaber.tr">
+    <title>Haber 26 Dk - Bant Spor</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="beinsportshaber.tr">
+    <title>Trendyol Süper Lig Maç Özetleri</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında BSL Top 50 Hareket</title>
+  </programme>
+  <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="beinsportshaber.tr">
+    <title>Ligue 2 Maç Özetleri (26-27) 11.hafta Spor</title>
+  </programme>
+  <programme start="20261228043000 +0300" stop="20261228044500 +0300" channel="beinsportshaber.tr">
+    <title>Spor Gecesi</title>
+  </programme>
+  <programme start="20261228044500 +0300" stop="20261228050000 +0300" channel="beinsportshaber.tr">
+    <title>Trendyol Süper Lig Maç Özetleri</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="beinsportshaber.tr">
+    <title>Liga Portugal Maç Özetleri (26-27) 15.hafta Spor •</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="beinsportshaber.tr">
+    <title>Spor Gecesi</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında Türk Sporu</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="beinsportshaber.tr">
+    <title>Skor</title>
+  </programme>
+  <programme start="20261228054500 +0300" stop="20261228060000 +0300" channel="beinsportshaber.tr">
+    <title>Premier League Managers Daily Routines (2026) Spor</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="beinsportshaber.tr">
+    <title>Bsl (26-27) Maç Özetleri 13.hafta / Pazar Spor</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="beinsportshaber.tr">
+    <title>Trendyol Süper Lig Maç Özetleri</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="beinsportshaber.tr">
+    <title>Skor</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228070000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında Dünyada Spor</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="beinsportshaber.tr">
+    <title>Süper Lig Maç Özetleri (26-27) 12.hafta Spor</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="beinsportshaber.tr">
+    <title>Premier League Maç Özetleri</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında Basketbol</title>
+  </programme>
+  <programme start="20261228073000 +0300" stop="20261228080000 +0300" channel="beinsportshaber.tr">
+    <title>Trendyol 1. Lig Maç Özetleri</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="beinsportshaber.tr">
+    <title>Premier League Maç Özetleri (26-27) 17.hafta - Haber Spor</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="beinsportshaber.tr">
+    <title>beIN Tenis</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="beinsportshaber.tr">
+    <title>Premier League Maç Özetleri</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228090000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında Tenis</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="beinsportshaber.tr">
+    <title>Bein Sabah 55 Dk / Canlı Spor</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="beinsportshaber.tr">
+    <title>beIN Sabah</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="beinsportshaber.tr">
+    <title>BeIN SQUAD</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228100000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında Formula 1</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="beinsportshaber.tr">
+    <title>Bsl (26-27) Maç Özetleri 13.hafta / Pazar Spor</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="beinsportshaber.tr">
+    <title>Basketbol Süper Lig Özetler</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="beinsportshaber.tr">
+    <title>Haber</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="beinsportshaber.tr">
+    <title>Taraftar (26-27) 21.Bölüm</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228110000 +0300" channel="beinsportshaber.tr">
+    <title>Trendyol 1. Lig Maç Özetleri</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228110000 +0300" channel="beinsportshaber.tr">
+    <title>İki Yıldız</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228110000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında Süper Lig Yılın İstastikleri</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228113000 +0300" channel="beinsportshaber.tr">
+    <title>Bein Manşet / Canlı Spor</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228113000 +0300" channel="beinsportshaber.tr">
+    <title>BeIN Manşet</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228113000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında Dünyada Futbol</title>
+  </programme>
+  <programme start="20261228113000 +0300" stop="20261228120000 +0300" channel="beinsportshaber.tr">
+    <title>Derbi Analiz</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="beinsportshaber.tr">
+    <title>Süper Lig Maç Özetleri (26-27) 12.hafta Spor</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="beinsportshaber.tr">
+    <title>Trendyol Süper Lig Maç Özetleri</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="beinsportshaber.tr">
+    <title>Kadro Tercihi</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında Türk Futbolu</title>
+  </programme>
+  <programme start="20261228123000 +0300" stop="20261228125900 +0300" channel="beinsportshaber.tr">
+    <title>Bir Derbi Günü</title>
+  </programme>
+  <programme start="20261228125900 +0300" stop="20261228130000 +0300" channel="beinsportshaber.tr">
+    <title>Gün Ortası</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="beinsportshaber.tr">
+    <title>Gün Ortası 85 Dk / Canlı Spor</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="beinsportshaber.tr">
+    <title>Gün Ortası</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="beinsportshaber.tr">
+    <title>Geçmişten Günümüze</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228140000 +0300" channel="beinsportshaber.tr">
+    <title>Gün Ortası 85 DK / Canlı</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="beinsportshaber.tr">
+    <title>Lig Merkezi</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228150000 +0300" channel="beinsportshaber.tr">
+    <title>Ligue 1 Haftanın Golleri (26-27) 10.hafta Spor</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228144500 +0300" channel="beinsportshaber.tr">
+    <title>Premier League Haftanın Golleri (26-27) 18.Hafta</title>
+  </programme>
+  <programme start="20261228144500 +0300" stop="20261228151500 +0300" channel="beinsportshaber.tr">
+    <title>Ligue 2 Haftanın Golleri (26-27) 11.hafta Spor</title>
+  </programme>
+  <programme start="20261228144500 +0300" stop="20261228150000 +0300" channel="beinsportshaber.tr">
+    <title>Liga Portugal Haftanın Golleri (26-27) 16.Hafta</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="beinsportshaber.tr">
+    <title>Bsl (26-27) Maç Özetleri 13.hafta / Pazar Spor</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="beinsportshaber.tr">
+    <title>Kadro Tercihi</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="beinsportshaber.tr">
+    <title>Taraftar (26-27) 21.Bölüm</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228160000 +0300" channel="beinsportshaber.tr">
+    <title>Rekabetin En Güzel 10 Golü</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228154500 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında Lejyonerler</title>
+  </programme>
+  <programme start="20261228154500 +0300" stop="20261228160000 +0300" channel="beinsportshaber.tr">
+    <title>Rekabetin En Güzel 10 Golü</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="beinsportshaber.tr">
+    <title>Premier League Maç Özetleri (26-27) 17.hafta - Haber Spor</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="beinsportshaber.tr">
+    <title>Geçmişten Günümüze</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228170000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında Premier League</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="beinsportshaber.tr">
+    <title>Bein Tenis (26-27) 21.bölüm / Canlı Spor</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="beinsportshaber.tr">
+    <title>beIN Tenis</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="beinsportshaber.tr">
+    <title>Ana Haber</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228174000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında Ligue 1</title>
+  </programme>
+  <programme start="20261228174000 +0300" stop="20261228175000 +0300" channel="beinsportshaber.tr">
+    <title>Maç Başlıyor</title>
+  </programme>
+  <programme start="20261228175000 +0300" stop="20261228180000 +0300" channel="beinsportshaber.tr">
+    <title>Ortak Yayın</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="beinsportshaber.tr">
+    <title>Haber 26 Dk - Canlı Spor</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="beinsportshaber.tr">
+    <title>Haber</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="beinsportshaber.tr">
+    <title>beIN Maç Zamanı</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="beinsportshaber.tr">
+    <title>Türkiye Sigorta Basketbol Süper Ligi</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="beinsportshaber.tr">
+    <title>Haber 26 DK - Canlı</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228190000 +0300" channel="beinsportshaber.tr">
+    <title>Ligue 1 Haftanın Golleri (26-27) 10.hafta Spor</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228183500 +0300" channel="beinsportshaber.tr">
+    <title>Gearing Up (2026) 11.Bölüm</title>
+  </programme>
+  <programme start="20261228183500 +0300" stop="20261228184500 +0300" channel="beinsportshaber.tr">
+    <title>Ortak Yayın</title>
+  </programme>
+  <programme start="20261228184500 +0300" stop="20261228190000 +0300" channel="beinsportshaber.tr">
+    <title>Ligue 2 Haftanın Golleri (26-27) 11.hafta Spor</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="beinsportshaber.tr">
+    <title>European Le Mans (2026) Season Reviews / Özet Spor</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228200000 +0300" channel="beinsportshaber.tr">
+    <title>(2026) Yılında Süper Lig En Güzel 100 Gol</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="beinsportshaber.tr">
+    <title>Bein Akşam 85 Dk / Canlı Spor</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="beinsportshaber.tr">
+    <title>beIN Akşam</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="beinsportshaber.tr">
+    <title>Maç Sonu</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228200500 +0300" channel="beinsportshaber.tr">
+    <title>beIN Akşam 85 DK / Canlı</title>
+  </programme>
+  <programme start="20261228200500 +0300" stop="20261228201000 +0300" channel="beinsportshaber.tr">
+    <title>Ortak Yayın</title>
+  </programme>
+  <programme start="20261228201000 +0300" stop="20261228201500 +0300" channel="beinsportshaber.tr">
+    <title>Tanıtım Ve Klip</title>
+  </programme>
+  <programme start="20261228201500 +0300" stop="20261228203000 +0300" channel="beinsportshaber.tr">
+    <title>Derbi Haftası</title>
+  </programme>
+  <programme start="20261228203000 +0300" stop="20261228210000 +0300" channel="beinsportshaber.tr">
+    <title>Kadro Tercihi</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="beinsportshaber.tr">
+    <title>Trendyol 1. Lig Maç Özetleri</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228214500 +0300" channel="beinsportshaber.tr">
+    <title>This is Paris</title>
+  </programme>
+  <programme start="20261228214500 +0300" stop="20261228220000 +0300" channel="beinsportshaber.tr">
+    <title>Skor</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228223000 +0300" channel="beinsportshaber.tr">
+    <title>Keşfet</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228221500 +0300" channel="beinsportshaber.tr">
+    <title>Premier League Haftanın Golleri</title>
+  </programme>
+  <programme start="20261228221500 +0300" stop="20261228223000 +0300" channel="beinsportshaber.tr">
+    <title>Ligue 1 Haftanın Golleri</title>
+  </programme>
+  <programme start="20261228223000 +0300" stop="20261228230000 +0300" channel="beinsportshaber.tr">
+    <title>Skor</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="beinsportshaber.tr">
+    <title>Spor Gecesi</title>
+  </programme>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="cnnturk.tr">
     <title>Tarafsız Bölge</title>
   </programme>
@@ -1490,13 +1842,13 @@
     <title>Hava Durumu Hava Durumu</title>
   </programme>
   <programme start="20261228040000 +0300" stop="20261228045700 +0300" channel="cnnturk.tr">
-    <title>Ne Oluyor? Tartışma •</title>
+    <title>Ne Oluyor? Tartışma</title>
   </programme>
   <programme start="20261228045700 +0300" stop="20261228050000 +0300" channel="cnnturk.tr">
     <title>Hava Durumu Hava Durumu</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228055700 +0300" channel="cnnturk.tr">
-    <title>Ne Oluyor? Tartışma</title>
+    <title>Ne Oluyor? Tartışma •</title>
   </programme>
   <programme start="20261228055700 +0300" stop="20261228060000 +0300" channel="cnnturk.tr">
     <title>Hava Durumu Hava Durumu</title>
@@ -1769,6 +2121,9 @@
     <title>Üç Kiz Kardeş TEKRAR •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="eurod.tr">
+    <title>Küçük Ağa TEKRAR •</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="eurod.tr">
     <title>Küçük Ağa TEKRAR</title>
   </programme>
   <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="eurod.tr">
@@ -1832,7 +2187,7 @@
     <title>Gelinim Mutfakta</title>
   </programme>
   <programme start="20261228023000 +0300" stop="20261228030000 +0300" channel="kanald.tr">
-    <title>Güller ve Günahlar Dizi •</title>
+    <title>Güller ve Günahlar Dizi</title>
   </programme>
   <programme start="20261228030000 +0300" stop="20261228034500 +0300" channel="kanald.tr">
     <title>Gelinim Mutfakta 0</title>
@@ -1841,7 +2196,7 @@
     <title>Üç Kız Kardeş</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="kanald.tr">
-    <title>Üç Kız Kardeş Dizi</title>
+    <title>Üç Kız Kardeş Dizi •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228070000 +0300" channel="kanald.tr">
     <title>Üç Kız Kardeş 0</title>
@@ -1994,10 +2349,10 @@
     <title>Maceracı Yüzgeçler 0</title>
   </programme>
   <programme start="20261228044500 +0300" stop="20261228050000 +0300" channel="minikacocuk.tr">
-    <title>Maceracı Yüzgeçler Çocuk •</title>
+    <title>Maceracı Yüzgeçler Çocuk</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="minikacocuk.tr">
-    <title>Bi' Adada Bi' Arada Çocuk</title>
+    <title>Bi' Adada Bi' Arada Çocuk •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="minikacocuk.tr">
     <title>Şarkılar (Kukuli - Maceracı Yüzgeçer - Neşeli Dünyam 0</title>
@@ -2243,10 +2598,10 @@
     <title>Mavi Gölge Çocuk</title>
   </programme>
   <programme start="20261228045000 +0300" stop="20261228050000 +0300" channel="minikago.tr">
-    <title>Mavi Gölge Çocuk •</title>
+    <title>Mavi Gölge Çocuk</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="minikago.tr">
-    <title>Neşeli Dünyam Çocuk</title>
+    <title>Neşeli Dünyam Çocuk •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="minikago.tr">
     <title>Neşeli Dünyam 0</title>
@@ -2627,13 +2982,10 @@
     <title>Çocuklar Duymasın 0</title>
   </programme>
   <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="teve2.tr">
-    <title>Çocuklar Duymasın 0 •</title>
-  </programme>
-  <programme start="20261228040000 +0300" stop="20261228050000 +0300" channel="teve2.tr">
     <title>Çocuklar Duymasın 0</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="teve2.tr">
-    <title>Yeşil Doğa 0</title>
+    <title>Yeşil Doğa 0 •</title>
   </programme>
   <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="teve2.tr">
     <title>Müzik 0</title>
@@ -2927,7 +3279,7 @@
     <title>Işıkla Gölge Arasında: Mehmet Akif Belgesel</title>
   </programme>
   <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="trt2.tr">
-    <title>Yankı Kültür &amp; Sanat •</title>
+    <title>Yankı Kültür &amp; Sanat</title>
   </programme>
   <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="trt2.tr">
     <title>Müstesna Bölüm 20 Kültür</title>
@@ -2945,7 +3297,7 @@
     <title>İstiklal Marşı</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trt2.tr">
-    <title>Hülya Koçyiğit ile Film Gibi Hayatlar Kültür &amp; Sanat</title>
+    <title>Hülya Koçyiğit ile Film Gibi Hayatlar Kültür &amp; Sanat •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trt2.tr">
     <title>Sinematograf Bölüm 45 Sinema</title>
@@ -3326,7 +3678,7 @@
     <title>Malafat</title>
   </programme>
   <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="trtarabi.tr">
-    <title>Wa Lana Waqfa Uluslararası •</title>
+    <title>Wa Lana Waqfa Uluslararası</title>
   </programme>
   <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="trtarabi.tr">
     <title>Wa Lana Waqfa</title>
@@ -3341,7 +3693,7 @@
     <title>Müzelerin Yıldızları</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trtarabi.tr">
-    <title>News Uluslararası</title>
+    <title>News Uluslararası •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trtarabi.tr">
     <title>News</title>
@@ -4484,13 +4836,13 @@
     <title>Elif ve Arkadaşları</title>
   </programme>
   <programme start="20261228043500 +0300" stop="20261228050500 +0300" channel="trtcocuk.tr">
-    <title>Maysa ve Bulut Çocuk •</title>
+    <title>Maysa ve Bulut Çocuk</title>
   </programme>
   <programme start="20261228043500 +0300" stop="20261228050500 +0300" channel="trtcocuk.tr">
     <title>Maysa ve Bulut</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trtcocuk.tr">
-    <title>Nasreddin Hoca Zaman Yolcusu Çocuk</title>
+    <title>Nasreddin Hoca Zaman Yolcusu Çocuk •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trtcocuk.tr">
     <title>Nasreddin Hoca Zaman Yolcusu</title>
@@ -5105,7 +5457,7 @@
     <title>Gugular</title>
   </programme>
   <programme start="20261228045000 +0300" stop="20261228045500 +0300" channel="trtdiyanetcocuk.tr">
-    <title>Mimikolar •</title>
+    <title>Mimikolar</title>
   </programme>
   <programme start="20261228045500 +0300" stop="20261228052500 +0300" channel="trtdiyanetcocuk.tr">
     <title>Duyarlı Tilki</title>
@@ -5114,7 +5466,7 @@
     <title>Geri Dön Çufi</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228050500 +0300" channel="trtdiyanetcocuk.tr">
-    <title>Zekice İşler</title>
+    <title>Zekice İşler •</title>
   </programme>
   <programme start="20261228050500 +0300" stop="20261228051000 +0300" channel="trtdiyanetcocuk.tr">
     <title>Gugular</title>
@@ -6323,7 +6675,7 @@
     <title>Haber 04</title>
   </programme>
   <programme start="20261228044000 +0300" stop="20261228051000 +0300" channel="trthaber.tr">
-    <title>İşte Bu Benim Hikayem Belgesel •</title>
+    <title>İşte Bu Benim Hikayem Belgesel</title>
   </programme>
   <programme start="20261228044000 +0300" stop="20261228051000 +0300" channel="trthaber.tr">
     <title>İşte Bu Benim Hikayem</title>
@@ -6332,7 +6684,7 @@
     <title>Hava Durumu</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trthaber.tr">
-    <title>Haber 05 Haber</title>
+    <title>Haber 05 Haber •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trthaber.tr">
     <title>Haber 05</title>
@@ -6812,7 +7164,7 @@
     <title>Batıdan Doğudan</title>
   </programme>
   <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="trtmuzik.tr">
-    <title>Muhammed Yıldırır İle Virtüozite Müzik •</title>
+    <title>Muhammed Yıldırır İle Virtüozite Müzik</title>
   </programme>
   <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="trtmuzik.tr">
     <title>Züleyha ile Sınırsız Ezgiler Müzik - Eğlence</title>
@@ -6824,7 +7176,7 @@
     <title>Aşk Özünden</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trtmuzik.tr">
-    <title>Sinan'la Sahnede Müzik</title>
+    <title>Sinan'la Sahnede Müzik •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trtmuzik.tr">
     <title>Sinan'la Sahnede</title>
@@ -7346,7 +7698,7 @@
     <title>Olimpiyat Yıldızları Spor</title>
   </programme>
   <programme start="20261228030000 +0300" stop="20261228030500 +0300" channel="trtspor2.tr">
-    <title>Galatasaray M. - Spor Toto Spor •</title>
+    <title>Galatasaray M. - Spor Toto Spor</title>
   </programme>
   <programme start="20261228030500 +0300" stop="20261228033500 +0300" channel="trtspor2.tr">
     <title>Tur Günlükleri</title>
@@ -7361,7 +7713,7 @@
     <title>Kardeşler Takımı</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228050500 +0300" channel="trtspor2.tr">
-    <title>Toprak Razgatlıoğlu-Elturko Belgesel</title>
+    <title>Toprak Razgatlıoğlu-Elturko Belgesel •</title>
   </programme>
   <programme start="20261228050500 +0300" stop="20261228051500 +0300" channel="trtspor2.tr">
     <title>Peyk Serüven</title>
@@ -8063,7 +8415,7 @@
     <title>Newsfeed Haber</title>
   </programme>
   <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="trtworld.tr">
-    <title>Nextech Haber •</title>
+    <title>Nextech Haber</title>
   </programme>
   <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="trtworld.tr">
     <title>Beyond Borders</title>
@@ -8075,7 +8427,7 @@
     <title>Africa Matters</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trtworld.tr">
-    <title>News Haber</title>
+    <title>News Haber •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trtworld.tr">
     <title>News</title>
@@ -8354,10 +8706,10 @@
     <title>Kur'an Yolu</title>
   </programme>
   <programme start="20261228044500 +0300" stop="20261228050000 +0300" channel="vavtv.tr">
-    <title>Hikayelerle 40 Hadis Ulusal •</title>
+    <title>Hikayelerle 40 Hadis Ulusal</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="vavtv.tr">
-    <title>Son Davet Ulusal</title>
+    <title>Son Davet Ulusal •</title>
   </programme>
   <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="vavtv.tr">
     <title>Kendini Bilmek</title>

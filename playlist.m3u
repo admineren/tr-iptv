@@ -95,3 +95,5 @@ https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-id="minikago.tr" tvg-logo="https://i.tmgrup.com.tr/minika/site/v1/i/minika-go-logo.png" group-title="Çocuk",Minika Go (720p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+#EXTINF:-1 tvg-id="beinsportshaber.tr" tvg-logo="https://i.imgur.com/QWo0x7S.jpg" group-title="Spor",beIN Sports Haber (1080p)
+https://raw.githubusercontent.com/sunarproje/yt/main/streams/beinsports-haber.m3u8
