@@ -372,9 +372,11 @@
   </channel>
   <channel id="fmtv.tr">
     <display-name>FMTV</display-name>
+    <icon src="https://yt3.googleusercontent.com/ytc/AIdro_kv7TOpRy8qd3gRpz5BAlJLcKcxlv4eeXXkUtVYPlZ3TX0=s900-c-k-c0x00ffffff-no-rj"/>
   </channel>
   <channel id="meltemtv.tr">
     <display-name>Meltem TV</display-name>
+    <icon src="https://meltemtv.com.tr/uploads/favicon.jpg"/>
   </channel>
   <channel id="atvavrupa.tr">
     <display-name>ATV Avrupa</display-name>
@@ -387,15 +389,19 @@
   </channel>
   <channel id="semerkandtv.tr">
     <display-name>Semerkand TV</display-name>
+    <icon src="https://www.semerkandtv.com.tr/assets/brand/favicon.ico"/>
   </channel>
   <channel id="powertv.tr">
     <display-name>Power TV</display-name>
+    <icon src="https://cdn.powergroup.com.tr/image/700x700/powerapp/new_logo_v2.png?v=1054"/>
   </channel>
   <channel id="kanal7avrupa.tr">
     <display-name>Kanal 7 Avrupa</display-name>
+    <icon src="https://cdn.kanal7.com/kanal7/wp-content/themes/kanal7avrupa/images/kanal7_icon.png"/>
   </channel>
   <channel id="tvnet.tr">
     <display-name>Tvnet</display-name>
+    <icon src="http://www.tvnet.com.tr/img/index-image.jpg"/>
   </channel>
   <channel id="tjktv.tr">
     <display-name>TJK TV</display-name>
@@ -408,15 +414,19 @@
   </channel>
   <channel id="denizpostasi.tr">
     <display-name>Deniz Postası TV</display-name>
+    <icon src="https://kayserihabercom.teimg.com/kayserihaber-com/uploads/2026/05/logolar/kayseri-haber-logo1.png"/>
   </channel>
   <channel id="erciyestv.tr">
     <display-name>Erciyes TV</display-name>
+    <icon src="https://s.erciyestv.com.tr/dosya/logo/erciyes-tv-og.jpg"/>
   </channel>
   <channel id="grt.tr">
     <display-name>GRT</display-name>
+    <icon src="https://static.daktilo.com/sites/1525/uploads/2023/11/28/social.png"/>
   </channel>
   <channel id="hunattv.tr">
     <display-name>Hunat TV</display-name>
+    <icon src="https://www.hunattv.com.tr/burningswell.svg"/>
   </channel>
   <channel id="diyartv.tr">
     <display-name>Diyar TV</display-name>
@@ -435,18 +445,22 @@
   </channel>
   <channel id="kaytv.tr">
     <display-name>Kay TV</display-name>
+    <icon src="https://s.kaytv.com.tr/dosya/logo/kay-tv-og.jpg"/>
   </channel>
   <channel id="kentturktv.tr">
     <display-name>Kent Türk TV</display-name>
   </channel>
   <channel id="konyaolaytv.tr">
     <display-name>Konya Olay TV</display-name>
+    <icon src="https://konyaolaytv.com.tr/resimler/logo.webp"/>
   </channel>
   <channel id="kozatv.tr">
     <display-name>Koza TV</display-name>
+    <icon src="https://www.kozatv.com.tr/og-v2.png"/>
   </channel>
   <channel id="lifetv.tr">
     <display-name>Life TV</display-name>
+    <icon src="https://www.lifetv.com.tr/favicon.png"/>
   </channel>
   <channel id="mercantv.tr">
     <display-name>Mercan TV</display-name>
@@ -462,12 +476,14 @@
   </channel>
   <channel id="sat7turk.tr">
     <display-name>Sat7 Türk</display-name>
+    <icon src="https://www.sat7turk.com/favicon.png"/>
   </channel>
   <channel id="sunrtv.tr">
     <display-name>Sun RTV</display-name>
   </channel>
   <channel id="tontv.tr">
     <display-name>Ton TV</display-name>
+    <icon src="https://static.daktilo.com/sites/1705/uploads/2025/11/01/sosyal-medya-logo.png"/>
   </channel>
   <channel id="tv41.tr">
     <display-name>TV 41</display-name>
@@ -480,12 +496,18 @@
   </channel>
   <channel id="aksutv.tr">
     <display-name>Aksu TV</display-name>
+    <icon src="https://www.aksutv.com.tr/favicon.ico"/>
   </channel>
   <channel id="etv.tr">
     <display-name>ETV</display-name>
+    <icon src="https://www.etv.com.tr/wp-content/uploads/2019/12/cropped-logo-1-1-32x32.png"/>
   </channel>
   <channel id="estv.tr">
     <display-name>ES TV</display-name>
+    <icon src="https://www.estv.com.tr/vendor/te/assets/images/placeholder.png"/>
+  </channel>
+  <channel id="brtv.tr">
+    <display-name>BRTV</display-name>
   </channel>
   <programme start="20261229000000 +0300" stop="20261229003000 +0300" channel="kanal24.tr">
     <title>-</title>

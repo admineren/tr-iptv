@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 29 December 2026 02:23 (+0300)
+**Son güncelleme:** 29 December 2026 02:39 (+0300)
 
 ⚠️ **Hata Veren Kanallar**
 
@@ -12,9 +12,9 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 134 |
-| Çalışan stream | 133/134 |
-| EPG'li kanal | 80/134 (%60) |
+| Toplam kanal | 135 |
+| Çalışan stream | 134/135 |
+| EPG'li kanal | 80/135 (%59) |
 | Toplam program | 4224 |
 | EPG tarihi | 2026-12-29 (yeniden çekildi) |
 
@@ -156,6 +156,7 @@
 | Aksu TV | `` | 1080p | ✅ | ✅ EPG |
 | ETV | `` | 1080p | ✅ | ❌ EPG yok |
 | ES TV | `` | 1080p | ✅ | ❌ EPG yok |
+| BRTV | `` | 1080p | ✅ | ❌ EPG yok |
 
 ## EPG Bilgisi
 
@@ -163,4 +164,4 @@
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-29 02:23*
+*Otomatik oluşturulmuştur — 2026-12-29 02:39*
