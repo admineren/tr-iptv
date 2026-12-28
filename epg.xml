@@ -165,6 +165,22 @@
     <display-name>Kurtlar Vadisi</display-name>
     <icon src="https://yt3.ggpht.com/tql8fK5S3O4w5ONQcdlOqYkpy_BKAq1wcTt7GilOGf3GpkhdeqIw5f55YI1ZDo_p5_DcoDyB1A=s900-c-k-c0x00ffffff-no-rj"/>
   </channel>
+  <channel id="showtv.tr">
+    <display-name>Show TV</display-name>
+    <icon src="https://www.showtv.com.tr/assets/images/other/showtv_social_media.jpg"/>
+  </channel>
+  <channel id="nowtv.tr">
+    <display-name>NOW TV</display-name>
+    <icon src="https://tejedd76pluu.merlincdn.net/img/NOWLogo.jpg"/>
+  </channel>
+  <channel id="startv.tr">
+    <display-name>Star TV</display-name>
+    <icon src="https://media.startv.com.tr/star-tv/images/logopic.jpg?height=160"/>
+  </channel>
+  <channel id="tv8.tr">
+    <display-name>TV8</display-name>
+    <icon src="https://www.tv8.com.tr/assets/images/tv8-logo.png"/>
+  </channel>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="ahaber.tr">
     <title>Gece Ajansı</title>
   </programme>
@@ -3137,6 +3153,231 @@
   </programme>
   <programme start="20261228233000 +0300" stop="20261229000000 +0300" channel="minikago.tr">
     <title>Buddybot</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="nowtv.tr">
+    <title>Efsane Futbol</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="nowtv.tr">
+    <title>Ömür Usta</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="nowtv.tr">
+    <title>Yeraltı</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="nowtv.tr">
+    <title>-</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228020000 +0300" channel="nowtv.tr">
+    <title>Anne Yarısı</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228020000 +0300" channel="nowtv.tr">
+    <title>Sevdam Karadeniz</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228030000 +0300" channel="nowtv.tr">
+    <title>Şevkat Yerimdar</title>
+  </programme>
+  <programme start="20261228034500 +0300" stop="20261228041500 +0300" channel="nowtv.tr">
+    <title>Şevkat Yerimdar</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228044500 +0300" channel="nowtv.tr">
+    <title>Şevkat Yerimdar</title>
+  </programme>
+  <programme start="20261228044500 +0300" stop="20261228051500 +0300" channel="nowtv.tr">
+    <title>Şahane Hayatım</title>
+  </programme>
+  <programme start="20261228044500 +0300" stop="20261228051500 +0300" channel="nowtv.tr">
+    <title>Yasak Elma</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228060000 +0300" channel="nowtv.tr">
+    <title>Şahane Hayatım</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="nowtv.tr">
+    <title>Karagül</title>
+  </programme>
+  <programme start="20261228071500 +0300" stop="20261228074500 +0300" channel="nowtv.tr">
+    <title>Zafer Söken ile İlk Bakış</title>
+  </programme>
+  <programme start="20261228071500 +0300" stop="20261228074500 +0300" channel="nowtv.tr">
+    <title>İlk Bakış</title>
+  </programme>
+  <programme start="20261228073000 +0300" stop="20261228080000 +0300" channel="nowtv.tr">
+    <title>Fatih Savaş ile Sabah Sohbetleri</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="nowtv.tr">
+    <title>İlker Karagöz İle Çalar Saat Hafta Sonu</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="nowtv.tr">
+    <title>İlker Karagöz ile Çalar Saat</title>
+  </programme>
+  <programme start="20261228083000 +0300" stop="20261228090000 +0300" channel="nowtv.tr">
+    <title>Çalar Saat Hafta Sonu</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228113000 +0300" channel="nowtv.tr">
+    <title>Çağla ile Yeni Bir Gün</title>
+  </programme>
+  <programme start="20261228111500 +0300" stop="20261228114500 +0300" channel="nowtv.tr">
+    <title>Kamera Arkası</title>
+  </programme>
+  <programme start="20261228114500 +0300" stop="20261228121500 +0300" channel="nowtv.tr">
+    <title>Anne Yarısı</title>
+  </programme>
+  <programme start="20261228124500 +0300" stop="20261228131500 +0300" channel="nowtv.tr">
+    <title>Acemi Misafir</title>
+  </programme>
+  <programme start="20261228144500 +0300" stop="20261228151500 +0300" channel="nowtv.tr">
+    <title>Halef</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="nowtv.tr">
+    <title>Ömür Usta</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="nowtv.tr">
+    <title>Yeraltı</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="nowtv.tr">
+    <title>Yeraltı</title>
+  </programme>
+  <programme start="20261228173000 +0300" stop="20261228180000 +0300" channel="nowtv.tr">
+    <title>Ali İhsan Varol ile Kumbara</title>
+  </programme>
+  <programme start="20261228173000 +0300" stop="20261228180000 +0300" channel="nowtv.tr">
+    <title>Ali İhsan Varol İle Kumbara</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="nowtv.tr">
+    <title>Ozan Gündoğdu ile NOW Ana Haber</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="nowtv.tr">
+    <title>Ozan Gündoğdu İle Now Ana Haber</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="nowtv.tr">
+    <title>Deniz Uras ile NOW Ana Haber Hafta Sonu</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="nowtv.tr">
+    <title>Anne Yarısı</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="nowtv.tr">
+    <title>Yeraltı - Özet</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="nowtv.tr">
+    <title>Ömür Usta</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="nowtv.tr">
+    <title>Yeraltı</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228231500 +0300" channel="nowtv.tr">
+    <title>Ömür Usta</title>
+  </programme>
+  <programme start="20261228231500 +0300" stop="20261228234500 +0300" channel="nowtv.tr">
+    <title>Yeraltı</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228014500 +0300" channel="showtv.tr">
+    <title>Gece Hattı</title>
+  </programme>
+  <programme start="20261228014500 +0300" stop="20261228021500 +0300" channel="showtv.tr">
+    <title>Avanak Abdi</title>
+  </programme>
+  <programme start="20261228014500 +0300" stop="20261228030000 +0300" channel="showtv.tr">
+    <title>Yedi Bela Hüsnü</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228031500 +0300" channel="showtv.tr">
+    <title>Kapıcılar Kralı</title>
+  </programme>
+  <programme start="20261228031500 +0300" stop="20261228043000 +0300" channel="showtv.tr">
+    <title>Gerzek Şaban</title>
+  </programme>
+  <programme start="20261228043000 +0300" stop="20261228044500 +0300" channel="showtv.tr">
+    <title>Beynelmilel</title>
+  </programme>
+  <programme start="20261228044500 +0300" stop="20261228060000 +0300" channel="showtv.tr">
+    <title>Şaşkın Damat</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="showtv.tr">
+    <title>Aile</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="showtv.tr">
+    <title>Sandık Kokusu</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228113000 +0300" channel="showtv.tr">
+    <title>Menekşe</title>
+  </programme>
+  <programme start="20261228123000 +0300" stop="20261228130000 +0300" channel="showtv.tr">
+    <title>Gelin Evi</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="showtv.tr">
+    <title>Bahar</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228170000 +0300" channel="showtv.tr">
+    <title>Menekşe</title>
+  </programme>
+  <programme start="20261228182500 +0300" stop="20261228185500 +0300" channel="showtv.tr">
+    <title>Show Ana Haber</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228234500 +0300" channel="showtv.tr">
+    <title>Güldür Güldür Show</title>
+  </programme>
+  <programme start="20261228234500 +0300" stop="20261229001500 +0300" channel="showtv.tr">
+    <title>Gece Hattı</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="startv.tr">
+    <title>Wonder Woman</title>
+  </programme>
+  <programme start="20261228003000 +0300" stop="20261228030000 +0300" channel="startv.tr">
+    <title>Sevdiğim Sensin</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="startv.tr">
+    <title>Türk Müziği</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="startv.tr">
+    <title>Fazilet Hanım ve Kızları</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228050000 +0300" channel="startv.tr">
+    <title>Hayat Bazen Tatlıdır</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="startv.tr">
+    <title>Hayat Bazen Tatlıdır</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228063000 +0300" channel="startv.tr">
+    <title>Fazilet Hanım ve Kızları</title>
+  </programme>
+  <programme start="20261228063000 +0300" stop="20261228070000 +0300" channel="startv.tr">
+    <title>Baba Ocağı</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="startv.tr">
+    <title>Kaderimin Oyunu</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="startv.tr">
+    <title>Hayat Bazen Tatlıdır</title>
+  </programme>
+  <programme start="20261228081500 +0300" stop="20261228084500 +0300" channel="startv.tr">
+    <title>Bugün'e Başlarken</title>
+  </programme>
+  <programme start="20261228083000 +0300" stop="20261228090000 +0300" channel="startv.tr">
+    <title>Cansu Canan ile Bugün</title>
+  </programme>
+  <programme start="20261228101500 +0300" stop="20261228104500 +0300" channel="startv.tr">
+    <title>Sefirin Kızı</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228120000 +0300" channel="startv.tr">
+    <title>Tülin Şahin ile Moda</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228131500 +0300" channel="startv.tr">
+    <title>Vahe ile Evdeki Mutluluk</title>
+  </programme>
+  <programme start="20261228131500 +0300" stop="20261228134500 +0300" channel="startv.tr">
+    <title>Fazilet Hanım ve Kızları</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="startv.tr">
+    <title>Bir Şansım Olsa</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="startv.tr">
+    <title>Didem Arslan Yılmaz'la Vazgeçme</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="startv.tr">
+    <title>Star Haber</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228224500 +0300" channel="startv.tr">
+    <title>Wonder Woman</title>
+  </programme>
+  <programme start="20261228224500 +0300" stop="20261228231500 +0300" channel="startv.tr">
+    <title>Wonder Woman</title>
   </programme>
   <programme start="20261228000000 +0300" stop="20261228004500 +0300" channel="teve2.tr">
     <title>Kanıt</title>
@@ -8387,6 +8628,45 @@
   </programme>
   <programme start="20261228234500 +0300" stop="20261229001500 +0300" channel="trtworld.tr">
     <title>Newsfeed</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228001500 +0300" channel="tv8.tr">
+    <title>MasterChef Türkiye</title>
+  </programme>
+  <programme start="20261228001500 +0300" stop="20261228004500 +0300" channel="tv8.tr">
+    <title>Survivor 2027 Seçmeler</title>
+  </programme>
+  <programme start="20261228011500 +0300" stop="20261228021500 +0300" channel="tv8.tr">
+    <title>Survivor 2027 Seçmeler</title>
+  </programme>
+  <programme start="20261228021500 +0300" stop="20261228024500 +0300" channel="tv8.tr">
+    <title>Gazete Magazin</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="tv8.tr">
+    <title>Gençlik Rüzgarı</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="tv8.tr">
+    <title>Tuzak</title>
+  </programme>
+  <programme start="20261228071500 +0300" stop="20261228074500 +0300" channel="tv8.tr">
+    <title>Ebru ile 8'de Sağlık</title>
+  </programme>
+  <programme start="20261228083000 +0300" stop="20261228090000 +0300" channel="tv8.tr">
+    <title>Oynat Bakalım</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="tv8.tr">
+    <title>Gel Konuşalım</title>
+  </programme>
+  <programme start="20261228113000 +0300" stop="20261228120000 +0300" channel="tv8.tr">
+    <title>Survivor 2027 Seçmeler</title>
+  </programme>
+  <programme start="20261228124500 +0300" stop="20261228131500 +0300" channel="tv8.tr">
+    <title>Temizlik Benim İşim</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="tv8.tr">
+    <title>Zuhal Topal'la Yemekteyiz</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="tv8.tr">
+    <title>MasterChef Türkiye</title>
   </programme>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="vavtv.tr">
     <title>Açık Medeniyet</title>

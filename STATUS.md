@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 20:01 (+0300)
+**Son güncelleme:** 28 December 2026 20:35 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -10,10 +10,10 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 43 |
-| Çalışan stream | 43/43 |
-| EPG'li kanal | 32/43 (%74) |
-| Toplam program | 2799 |
+| Toplam kanal | 47 |
+| Çalışan stream | 47/47 |
+| EPG'li kanal | 36/47 (%77) |
+| Toplam program | 2887 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
 ## Kanallar
@@ -63,11 +63,15 @@
 | Medcezir | `` | 1080p | ✅ | ❌ EPG yok |
 | Kuzey Güney | `` | 1080p | ✅ | ❌ EPG yok |
 | Kurtlar Vadisi | `` | 1080p | ✅ | ❌ EPG yok |
+| Show TV | `` | 1080p | ✅ | ✅ EPG |
+| NOW TV | `` | 720p | ✅ | ✅ EPG |
+| Star TV | `` | 720p | ✅ | ✅ EPG |
+| TV8 | `` | 1080p | ✅ | ✅ EPG |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (2799 program, 32 kanal)
+- **EPG dosyası:** `epg.xml` (2887 program, 36 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 20:01*
+*Otomatik oluşturulmuştur — 2026-12-28 20:35*
