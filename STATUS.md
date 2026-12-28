@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 29 December 2026 00:10 (+0300)
+**Son güncelleme:** 29 December 2026 00:18 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -13,7 +13,7 @@
 | Toplam kanal | 81 |
 | Çalışan stream | 81/81 |
 | EPG'li kanal | 67/81 (%83) |
-| Toplam program | 3460 |
+| Toplam program | 3714 |
 | EPG tarihi | 2026-12-29 (yeniden çekildi) |
 
 ## Kanallar
@@ -88,7 +88,7 @@
 | Bengütürk | `` | 720p | ✅ | ✅ EPG |
 | Diyanet TV | `` | 1080p | ✅ | ✅ EPG |
 | Kon TV | `` | 720p | ✅ | ✅ EPG |
-| BiKanal | `` | 720p | ✅ | ✅ EPG |
+| BiKanal | `` | 720p | ✅ | ❌ EPG yok |
 | Sıfır TV | `` | 720p | ✅ | ✅ EPG |
 | Türkmeneli TV | `` | 1080p | ✅ | ✅ EPG |
 | 24 TV | `` | 1080p | ✅ | ✅ EPG |
@@ -100,12 +100,12 @@
 | AS TV | `` | 1080p | ✅ | ✅ EPG |
 | Lider Haber | `` | 720p | ✅ | ✅ EPG |
 | Kanal B | `` | 1080p | ✅ | ✅ EPG |
-| Kanal Avrupa | `` | 1080p | ✅ | ❌ EPG yok |
+| Kanal Avrupa | `` | 1080p | ✅ | ✅ EPG |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (3460 program, 67 kanal)
+- **EPG dosyası:** `epg.xml` (3714 program, 67 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-29 00:10*
+*Otomatik oluşturulmuştur — 2026-12-29 00:18*

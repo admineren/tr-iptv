@@ -782,7 +782,8 @@
       "tvg_logo": "https://televizyon.com.tr/logos/kanal-avrupa.webp",
       "group": "Ulusal",
       "stream_url": "https://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v1a1/mono.m3u8",
-      "subdomain": ""
+      "subdomain": "",
+      "epg_slug": "kanal-avrupa-tv"
     }
   ]
 }
