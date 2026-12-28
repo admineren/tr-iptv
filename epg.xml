@@ -147,7 +147,7 @@
   </channel>
   <channel id="beinsportsxtra.tr">
     <display-name>beIN SPORTS XTRA (EN)</display-name>
-    <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/BeIN_Sport_logo.svg/640px-BeIN_Sport_logo.svg.png"/>
+    <icon src="https://www.beinsports.com.tr/svg/layout/logo-header.svg"/>
   </channel>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="ahaber.tr">
     <title>Gece Ajansı Haber</title>
@@ -180,13 +180,13 @@
     <title>Ajans Yeni Gün 0</title>
   </programme>
   <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="ahaber.tr">
-    <title>Sabah Ajansı Haber •</title>
+    <title>Sabah Ajansı Haber</title>
   </programme>
   <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="ahaber.tr">
     <title>Sabah Ajansı 0</title>
   </programme>
   <programme start="20261228065500 +0300" stop="20261228072500 +0300" channel="ahaber.tr">
-    <title>Hava Durumu Hava Durumu</title>
+    <title>Hava Durumu Hava Durumu •</title>
   </programme>
   <programme start="20261228065500 +0300" stop="20261228070000 +0300" channel="ahaber.tr">
     <title>Hava Durumu 0</title>
@@ -369,10 +369,10 @@
     <title>Finance And Markets Finans</title>
   </programme>
   <programme start="20261228063000 +0300" stop="20261228065000 +0300" channel="anews.tr">
-    <title>Newshour Haber •</title>
+    <title>Newshour Haber</title>
   </programme>
   <programme start="20261228065000 +0300" stop="20261228070000 +0300" channel="anews.tr">
-    <title>Sports Spor</title>
+    <title>Sports Spor •</title>
   </programme>
   <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="anews.tr">
     <title>Newshour Haber</title>
@@ -3105,10 +3105,10 @@
     <title>Karateci Kuzu Çocuk</title>
   </programme>
   <programme start="20261228064800 +0300" stop="20261228065400 +0300" channel="minikago.tr">
-    <title>Karateci Kuzu Çocuk •</title>
+    <title>Karateci Kuzu Çocuk</title>
   </programme>
   <programme start="20261228065400 +0300" stop="20261228070000 +0300" channel="minikago.tr">
-    <title>Karateci Kuzu Çocuk</title>
+    <title>Karateci Kuzu Çocuk •</title>
   </programme>
   <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="minikago.tr">
     <title>Hızlı Ayaklar Çocuk</title>
@@ -5232,10 +5232,10 @@
     <title>Gümrük 24 Saat</title>
   </programme>
   <programme start="20261228062500 +0300" stop="20261228065500 +0300" channel="trtbelgesel.tr">
-    <title>Evvel Zaman Tarifleri Belgesel •</title>
+    <title>Evvel Zaman Tarifleri Belgesel</title>
   </programme>
   <programme start="20261228065500 +0300" stop="20261228072500 +0300" channel="trtbelgesel.tr">
-    <title>Tanıtım Diğer</title>
+    <title>Tanıtım Diğer •</title>
   </programme>
   <programme start="20261228065500 +0300" stop="20261228072500 +0300" channel="trtbelgesel.tr">
     <title>Tanıtım</title>
@@ -5574,13 +5574,13 @@
     <title>İstiklal Marşı</title>
   </programme>
   <programme start="20261228063000 +0300" stop="20261228070000 +0300" channel="trtcocuk.tr">
-    <title>Eymen İle Çimen Çocuk •</title>
+    <title>Eymen İle Çimen Çocuk</title>
   </programme>
   <programme start="20261228063000 +0300" stop="20261228070000 +0300" channel="trtcocuk.tr">
     <title>Eymen İle Çimen</title>
   </programme>
   <programme start="20261228065500 +0300" stop="20261228072500 +0300" channel="trtcocuk.tr">
-    <title>Ege ile Gaga Çocuk</title>
+    <title>Ege ile Gaga Çocuk •</title>
   </programme>
   <programme start="20261228065500 +0300" stop="20261228072500 +0300" channel="trtcocuk.tr">
     <title>Ege ile Gaga</title>
@@ -6228,9 +6228,6 @@
     <title>Temel'den Öğreniyorum</title>
   </programme>
   <programme start="20261228062700 +0300" stop="20261228065700 +0300" channel="trtdiyanetcocuk.tr">
-    <title>İstiklal Marşı Çocuk •</title>
-  </programme>
-  <programme start="20261228062700 +0300" stop="20261228063000 +0300" channel="trtdiyanetcocuk.tr">
     <title>İstiklal Marşı Çocuk</title>
   </programme>
   <programme start="20261228063000 +0300" stop="20261228064500 +0300" channel="trtdiyanetcocuk.tr">
@@ -6240,7 +6237,7 @@
     <title>Kara İle Keçe</title>
   </programme>
   <programme start="20261228065500 +0300" stop="20261228072500 +0300" channel="trtdiyanetcocuk.tr">
-    <title>Kara İle Keçe</title>
+    <title>Kara İle Keçe •</title>
   </programme>
   <programme start="20261228065500 +0300" stop="20261228070000 +0300" channel="trtdiyanetcocuk.tr">
     <title>Sevimli Sabahlar</title>
@@ -7401,13 +7398,13 @@
     <title>Almanak 2026 Haber</title>
   </programme>
   <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="trthaber.tr">
-    <title>Haber 06 Haber •</title>
+    <title>Haber 06 Haber</title>
   </programme>
   <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="trthaber.tr">
     <title>Haber 06</title>
   </programme>
   <programme start="20261228065500 +0300" stop="20261228070000 +0300" channel="trthaber.tr">
-    <title>Almanak 2026 Haber</title>
+    <title>Almanak 2026 Haber •</title>
   </programme>
   <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="trthaber.tr">
     <title>TRT HABER'de Dün Bugün Haber</title>

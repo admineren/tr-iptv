@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 06:48 (+0300)
+**Son güncelleme:** 28 December 2026 06:54 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -13,7 +13,7 @@
 | Toplam kanal | 39 |
 | Çalışan stream | 39/39 |
 | EPG'li kanal | 32/39 (%82) |
-| Toplam program | 3145 |
+| Toplam program | 3144 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
 ## Kanallar
@@ -62,8 +62,8 @@
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (3145 program, 32 kanal)
+- **EPG dosyası:** `epg.xml` (3144 program, 32 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 06:48*
+*Otomatik oluşturulmuştur — 2026-12-28 06:54*
