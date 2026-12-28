@@ -167,15 +167,15 @@
   </channel>
   <channel id="showtv.tr">
     <display-name>Show TV</display-name>
-    <icon src="https://www.showtv.com.tr/assets/images/other/showtv_social_media.jpg"/>
+    <icon src="https://televizyon.com.tr/logos/show-tv.webp"/>
   </channel>
   <channel id="nowtv.tr">
     <display-name>NOW TV</display-name>
-    <icon src="https://tejedd76pluu.merlincdn.net/img/NOWLogo.jpg"/>
+    <icon src="https://tpsbayxekmes.merlincdn.net//img/logos/logo.svg"/>
   </channel>
   <channel id="startv.tr">
     <display-name>Star TV</display-name>
-    <icon src="https://media.startv.com.tr/star-tv/images/logopic.jpg?height=160"/>
+    <icon src="https://www.startv.com.tr/images/logo.svg"/>
   </channel>
   <channel id="tv8.tr">
     <display-name>TV8</display-name>
@@ -187,7 +187,7 @@
   </channel>
   <channel id="eurostar.tr">
     <display-name>Euro Star</display-name>
-    <icon src="https://www.eurostartv.com.tr/img/favicon/favicon-96x96.png"/>
+    <icon src="https://www.eurostartv.com.tr/img/favicon/apple-touch-icon.png"/>
   </channel>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="ahaber.tr">
     <title>Gece Ajansı</title>
