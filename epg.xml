@@ -115,7 +115,7 @@
   </channel>
   <channel id="dmax.tr">
     <display-name>DMAX</display-name>
-    <icon src="https://www.dmax.com.tr/img/logo.svg"/>
+    <icon src="https://www.tvyayinakisi.com/wp-content/uploads/2020/05/dmaxlogo-300x124.jpg"/>
   </channel>
   <channel id="tlc.tr">
     <display-name>TLC</display-name>
@@ -5195,7 +5195,7 @@
     <title>Doğu'nun Kayıp Silüetleri</title>
   </programme>
   <programme start="20261228043500 +0300" stop="20261228050500 +0300" channel="trtbelgesel.tr">
-    <title>Ailenin Yeni Üyesi Belgesel •</title>
+    <title>Ailenin Yeni Üyesi Belgesel</title>
   </programme>
   <programme start="20261228043500 +0300" stop="20261228050500 +0300" channel="trtbelgesel.tr">
     <title>Sıradan Birkaç Gün</title>
@@ -5207,7 +5207,7 @@
     <title>Dağ Gibi</title>
   </programme>
   <programme start="20261228054000 +0300" stop="20261228055000 +0300" channel="trtbelgesel.tr">
-    <title>Ulak Belgesel</title>
+    <title>Ulak Belgesel •</title>
   </programme>
   <programme start="20261228055000 +0300" stop="20261228062000 +0300" channel="trtbelgesel.tr">
     <title>Su Altı Ustaları</title>
