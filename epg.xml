@@ -342,6 +342,150 @@
   <programme start="20261228234500 +0300" stop="20261229001500 +0300" channel="trt2.tr">
     <title>Antik Masallar</title>
   </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="trtarabi.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228003000 +0300" stop="20261228010000 +0300" channel="trtarabi.tr">
+    <title>JUST 2 DEGREES</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="trtarabi.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228020000 +0300" channel="trtarabi.tr">
+    <title>ROUNDTABLE</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="trtarabi.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228024500 +0300" channel="trtarabi.tr">
+    <title>SCORELINE</title>
+  </programme>
+  <programme start="20261228024500 +0300" stop="20261228030000 +0300" channel="trtarabi.tr">
+    <title>DIGITAL DOCUMENTARIES</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="trtarabi.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228033000 +0300" stop="20261228040000 +0300" channel="trtarabi.tr">
+    <title>ACROSS THE BALKANS</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228041500 +0300" channel="trtarabi.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228041500 +0300" stop="20261228043000 +0300" channel="trtarabi.tr">
+    <title>NEWSFEED</title>
+  </programme>
+  <programme start="20261228043000 +0300" stop="20261228050000 +0300" channel="trtarabi.tr">
+    <title>NEXTECH</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="trtarabi.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="trtarabi.tr">
+    <title>MONEY TALKS</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="trtarabi.tr">
+    <title>THE NEWSMAKERS</title>
+  </programme>
+  <programme start="20261228063000 +0300" stop="20261228070000 +0300" channel="trtarabi.tr">
+    <title>AFRICA MATTERS</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="trtarabi.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228073000 +0300" stop="20261228080000 +0300" channel="trtarabi.tr">
+    <title>STRAIT TALK</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="trtarabi.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228083000 +0300" stop="20261228090000 +0300" channel="trtarabi.tr">
+    <title>ROUNDTABLE</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="trtarabi.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228093000 +0300" stop="20261228100000 +0300" channel="trtarabi.tr">
+    <title>BIGGER THAN FIVE</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="trtarabi.tr">
+    <title>BUSINESS NEWS</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228110000 +0300" channel="trtarabi.tr">
+    <title>NEXUS</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228120000 +0300" channel="trtarabi.tr">
+    <title>NEWSHOUR</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228125000 +0300" channel="trtarabi.tr">
+    <title>STORYTELLER</title>
+  </programme>
+  <programme start="20261228125000 +0300" stop="20261228130000 +0300" channel="trtarabi.tr">
+    <title>DIGITAL DOCUMENTARIES</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="trtarabi.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228140000 +0300" channel="trtarabi.tr">
+    <title>BUSINESS NEWS</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="trtarabi.tr">
+    <title>THE LONGEST DAY</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228150000 +0300" channel="trtarabi.tr">
+    <title>ACROSS THE BALKANS</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228160000 +0300" channel="trtarabi.tr">
+    <title>NEWSHOUR</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="trtarabi.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228170000 +0300" channel="trtarabi.tr">
+    <title>AFRICA MATTERS</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="trtarabi.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228173000 +0300" stop="20261228180000 +0300" channel="trtarabi.tr">
+    <title>STRAIT TALK</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="trtarabi.tr">
+    <title>ROUNDTABLE</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228190000 +0300" channel="trtarabi.tr">
+    <title>THE NEWSMAKERS</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228200000 +0300" channel="trtarabi.tr">
+    <title>NEWSHOUR</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="trtarabi.tr">
+    <title>NEXUS</title>
+  </programme>
+  <programme start="20261228203000 +0300" stop="20261228210000 +0300" channel="trtarabi.tr">
+    <title>JUST 2 DEGREES</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228211500 +0300" channel="trtarabi.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228211500 +0300" stop="20261228213000 +0300" channel="trtarabi.tr">
+    <title>NEWSFEED</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228220000 +0300" channel="trtarabi.tr">
+    <title>THE LONGEST DAY</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228223000 +0300" channel="trtarabi.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228223000 +0300" stop="20261228230000 +0300" channel="trtarabi.tr">
+    <title>DIGITAL DOCUMENTARIES</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="trtarabi.tr">
+    <title>NEWS</title>
+  </programme>
+  <programme start="20261228233000 +0300" stop="20261229000000 +0300" channel="trtarabi.tr">
+    <title>STRAIT TALK</title>
+  </programme>
   <programme start="20261228003000 +0300" stop="20261228010000 +0300" channel="trtavaz.tr">
     <title>Avaz Gündem</title>
   </programme>

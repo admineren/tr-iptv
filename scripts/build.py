@@ -386,6 +386,55 @@ def fetch_turkuvaz_epg():
     return all_schedules
 
 
+# ===================== TRT Arabi EPG (JSON API) =====================
+
+TRT_ARABI_API_URL = "https://etelevizyon.trt.net.tr/TRT.etelevizyon/api/Schedule/GetPlannedSchedulesWithActualDate"
+TRT_ARABI_CHANNEL_ID = 31
+
+
+def fetch_trtarabi_epg():
+    """Fetch TRT Arabi EPG from etelevizyon API.
+    API: GetPlannedSchedulesWithActualDate?channelId=31&date=YYYY-MM-DD
+    Returns list of (time_str, title) tuples."""
+    today_str = datetime.now(TURKEY_TZ).strftime("%Y-%m-%d")
+    url = f"{TRT_ARABI_API_URL}?channelId={TRT_ARABI_CHANNEL_ID}&date={today_str}"
+    print(f"  [epg] TRT Arabi API: {url}")
+    try:
+        import urllib.request, ssl, json
+        ctx = ssl.create_default_context()
+        ctx.check_hostname = False
+        ctx.verify_mode = ssl.CERT_NONE
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=15, context=ctx) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+    except Exception as e:
+        print(f"    HATA: {e}")
+        return {}
+
+    if not isinstance(data, list) or not data:
+        print(f"    Veri bulunamadi")
+        return {}
+
+    progs = []
+    for item in data:
+        dt_str = item.get("planDateTimeLocal", "")
+        title = item.get("programName", "") or item.get("comment", "")
+        if not dt_str or not title:
+            continue
+        try:
+            dt = datetime.fromisoformat(dt_str)
+            time_str = dt.strftime("%H:%M")
+            progs.append((time_str, title))
+        except:
+            continue
+
+    print(f"    {len(progs)} program")
+    for t, p in progs[:3]:
+        print(f"      {t} -> {p}")
+
+    return {"trtarabi": progs} if progs else {}
+
+
 def build_epg(channels, schedules, today=None):
     """Program listesini XMLTV formatina (Türkiye saati +0300) donusturur."""
     slug_to_id = {ch["slug"]: ch["id"] for ch in channels}
@@ -488,6 +537,7 @@ def build_status(channels, channel_streams, schedules, prog_count, epg_fresh, bu
                 epg_ch_ids.add(ch["id"])
         if slug in TURKUVAZ_SCHEDULE_SLUGS:
             epg_ch_ids.add(TURKUVAZ_SCHEDULE_SLUGS[slug])
+        # TRT Arabi API'den gelen slug direkt channel slug
     if not schedules and os.path.isfile(EPG_FILE):
         with open(EPG_FILE, "r") as f:
             content = f.read()
@@ -596,6 +646,11 @@ def main():
         print("[epg] Turkuvaz yayin akisi...")
         turkuvaz_schedules = fetch_turkuvaz_epg()
         schedules.update(turkuvaz_schedules)
+
+        # --- TRT Arabi EPG (JSON API) ---
+        print("[epg] TRT Arabi API...")
+        trtarabi_schedules = fetch_trtarabi_epg()
+        schedules.update(trtarabi_schedules)
 
         if schedules:
             prog_count, _ = build_epg(channels, schedules)

@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 03:14 (+0300)
+**Son güncelleme:** 28 December 2026 03:22 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -12,8 +12,8 @@
 |---|---|
 | Toplam kanal | 22 |
 | Çalışan stream | 22/22 |
-| EPG'li kanal | 19/22 (%86) |
-| Toplam program | 702 |
+| EPG'li kanal | 20/22 (%91) |
+| Toplam program | 750 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
 ## Kanallar
@@ -34,7 +34,7 @@
 | TRT Kurdî | `tv-trtkurdi` | 1440p | ✅ | ✅ EPG |
 | TRT Diyanet Çocuk | `tv-trtdiyanetcocuk` | 1440p | ✅ | ✅ EPG |
 | TRT Genç | `tv-trtgenc` | 1440p | ✅ | ✅ EPG |
-| TRT Arabiya | `tv-trtarabi` | 1440p | ✅ | ❌ EPG yok |
+| TRT Arabiya | `tv-trtarabi` | 1440p | ✅ | ✅ EPG |
 | TRT EBA İlkokul | `tv-e-okul00` | 720p | ✅ | ✅ EPG |
 | TRT EBA Ortaokul | `tv-e-okul01` | 720p | ✅ | ✅ EPG |
 | TRT EBA Lise | `tv-e-okul02` | 720p | ✅ | ✅ EPG |
@@ -45,8 +45,8 @@
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (702 program, 19 kanal)
+- **EPG dosyası:** `epg.xml` (750 program, 20 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 03:14*
+*Otomatik oluşturulmuştur — 2026-12-28 03:22*
