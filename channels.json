@@ -943,16 +943,6 @@
       "subdomain": ""
     },
     {
-      "id": "atvavrupa.tr",
-      "name": "ATV Avrupa",
-      "slug": "atvavrupa",
-      "tvg_logo": "",
-      "group": "Uluslararası",
-      "stream_url": "https://trkvz-live.ercdn.net/atvavrupa/atvavrupa_576p.m3u8",
-      "subdomain": "",
-      "epg_slug": "atv-avrupa"
-    },
-    {
       "id": "turkhaber.tr",
       "name": "TürkHaber TV",
       "slug": "turkhaber",
