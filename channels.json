@@ -32,6 +32,6 @@
     {"id":"eurod.tr","name":"Euro D","slug":"eurod","tvg_logo":"https://www.tvyayinakisi.com/wp-content/uploads/2025/09/euro-d.webp","group":"Uluslararası","stream_url":"https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8","subdomain":"","epg_slug":"euro-d"},
     {"id":"minikacocuk.tr","name":"Minika Çocuk","slug":"minikacocuk","tvg_logo":"https://i.tmgrup.com.tr/minika/site/v1/i/minika-cocuk-logo.png","group":"Çocuk","stream_url":"https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8","subdomain":"","epg_slug":"minika-cocuk"},
     {"id":"minikago.tr","name":"Minika Go","slug":"minikago","tvg_logo":"https://i.tmgrup.com.tr/minika/site/v1/i/minika-go-logo.png","group":"Çocuk","stream_url":"https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8","subdomain":"","epg_slug":"minika-go"},
-    {"id":"beinsportshaber.tr","name":"beIN Sports Haber","slug":"beinsportshaber","tvg_logo":"https://i.imgur.com/QWo0x7S.jpg","group":"Spor","stream_url":"https://raw.githubusercontent.com/sunarproje/yt/main/streams/beinsports-haber.m3u8","subdomain":"","epg_slug":"bein-sports-haber"}
+    {"id":"beinsportshaber.tr","name":"beIN Sports Haber","slug":"beinsportshaber","tvg_logo":"https://i.imgur.com/QWo0x7S.jpg","group":"Spor","stream_url":"https://www.youtube.com/watch?v=i7UpPgxfZZ8","subdomain":"","epg_slug":"bein-sports-haber"}
   ]
 }
