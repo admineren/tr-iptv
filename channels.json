@@ -494,6 +494,75 @@
       "stream_url": "https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8",
       "subdomain": "",
       "epg_slug": "kanal-7"
+    },
+    {
+      "id": "tv360.tr",
+      "name": "360",
+      "slug": "tv360",
+      "tvg_logo": "https://televizyon.com.tr/logos/360.webp",
+      "group": "Haber",
+      "stream_url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8",
+      "subdomain": "",
+      "epg_slug": "360"
+    },
+    {
+      "id": "halktv.tr",
+      "name": "Halk TV",
+      "slug": "halktv",
+      "tvg_logo": "https://televizyon.com.tr/logos/halk-tv.webp",
+      "group": "Haber",
+      "stream_url": "https://halktv-live.daioncdn.net/halktv/halktv.m3u8",
+      "subdomain": "",
+      "epg_slug": "halk-tv"
+    },
+    {
+      "id": "krt.tr",
+      "name": "KRT",
+      "slug": "krt",
+      "tvg_logo": "https://s.krttv.com.tr/assets/web/favicons/android-icon-192x192.png",
+      "group": "Haber",
+      "stream_url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8",
+      "subdomain": "",
+      "epg_slug": "krt"
+    },
+    {
+      "id": "tv100.tr",
+      "name": "TV100",
+      "slug": "tv100",
+      "tvg_logo": "https://televizyon.com.tr/logos/tv-100.webp",
+      "group": "Haber",
+      "stream_url": "https://www.youtube.com/watch?v=4WSvLRk83-c",
+      "subdomain": ""
+    },
+    {
+      "id": "tele1.tr",
+      "name": "Tele 1",
+      "slug": "tele1",
+      "tvg_logo": "https://televizyon.com.tr/logos/tele-1.webp",
+      "group": "Haber",
+      "stream_url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8",
+      "subdomain": "",
+      "epg_slug": "tele-1"
+    },
+    {
+      "id": "ulketv.tr",
+      "name": "Ülke TV",
+      "slug": "ulketv",
+      "tvg_logo": "https://televizyon.com.tr/logos/ulke-tv.webp",
+      "group": "Haber",
+      "stream_url": "https://www.youtube.com/watch?v=ZjNKzPq0Fww",
+      "subdomain": "",
+      "epg_slug": "ulke-tv"
+    },
+    {
+      "id": "tgrthaber.tr",
+      "name": "TGRT Haber",
+      "slug": "tgrthaber",
+      "tvg_logo": "https://televizyon.com.tr/logos/tgrt-haber.webp",
+      "group": "Haber",
+      "stream_url": "https://canli.tgrthaber.com/tgrt.m3u8",
+      "subdomain": "",
+      "epg_slug": "tgrt-haber"
     }
   ]
 }
