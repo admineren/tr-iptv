@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 04:16 (+0300)
+**Son güncelleme:** 28 December 2026 04:26 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -12,8 +12,8 @@
 |---|---|
 | Toplam kanal | 32 |
 | Çalışan stream | 32/32 |
-| EPG'li kanal | 23/32 (%72) |
-| Toplam program | 867 |
+| EPG'li kanal | 27/32 (%84) |
+| Toplam program | 1038 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
 ## Kanallar
@@ -46,17 +46,17 @@
 | A Para | `` | 1080p | ✅ | ✅ EPG |
 | Vav TV | `` | 1080p | ✅ | ❌ EPG yok |
 | Kanal D | `` | 1080p | ✅ | ✅ EPG |
-| CNN Türk | `` | 1080p | ✅ | ❌ EPG yok |
-| Teve2 | `` | 720p | ✅ | ❌ EPG yok |
-| Dream Türk | `` | 720p | ✅ | ❌ EPG yok |
-| Euro D | `` | 720p | ✅ | ❌ EPG yok |
+| CNN Türk | `` | 1080p | ✅ | ✅ EPG |
+| Teve2 | `` | 720p | ✅ | ✅ EPG |
+| Dream Türk | `` | 720p | ✅ | ✅ EPG |
+| Euro D | `` | 720p | ✅ | ✅ EPG |
 | Minika Çocuk | `` | 720p | ✅ | ❌ EPG yok |
 | Minika Go | `` | 720p | ✅ | ❌ EPG yok |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (867 program, 23 kanal)
+- **EPG dosyası:** `epg.xml` (1038 program, 27 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 04:16*
+*Otomatik oluşturulmuştur — 2026-12-28 04:26*
