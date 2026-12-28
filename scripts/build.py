@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """tr-iptv build script: generates playlist.m3u, epg.xml and STATUS.md.
-TRT EPG from trt.net.tr; other channels from tvyayinakisi.com via epg_slug field."""
+All EPG from tvyayinakisi.com via epg_slug field in channels.json."""
 
 import json, os, re, sys, html as _html
 from datetime import datetime, timezone, timedelta
@@ -15,15 +15,6 @@ EPG_URL = "https://raw.githubusercontent.com/admineren/tr-iptv/main/epg.xml"
 
 TZ_OFFSET = "+0300"
 TURKEY_TZ = timezone(timedelta(hours=3))
-
-# TRT EPG name -> slug mapping
-TRT_NAME_TO_SLUG = {
-    "TRT 1": "trt1", "TRT 2": "trt2", "TRT BELGESEL": "trtbelgesel",
-    "TRT HABER": "trthaber", "TRT SPOR": "trtspor1", "TRT SPOR YILDIZ": "trtspor2",
-    "TRT MÜZİK": "trtmuzik", "TRT ÇOCUK": "trtcocuk", "TRT DİYANET ÇOCUK": "trtdiyanetcocuk",
-    "TRT TÜRK": "trtturk", "TRT AVAZ": "trtavaz", "TRT KURDÎ": "trtkurdi",
-    "TRT WORLD": "trtworld", "TRT Genç": "trtgenc", "TRT EBA": "trteba-ortaokul",
-}
 
 
 def load_channels():
@@ -80,7 +71,6 @@ def fetch_url(url, timeout=30):
 
 
 def get_stream_info(subdomain, stream_url_override=None):
-    """Get stream resolution info. Returns (res_str, has_higher, error_msg|None)."""
     import urllib.request, ssl
     ctx = ssl.create_default_context()
     ctx.check_hostname = False
@@ -153,54 +143,12 @@ def build_m3u(channels):
     return channel_streams
 
 
-# ===================== EPG PARSERS =====================
-
-def extract_trt_schedules(html):
-    """Parse TRT yayin-akisi HTML."""
-    schedules = {}
-    channel_pattern = re.compile(
-        r'<h2 class="card-texts">\s*(.+?)\s+Yayın Akışı\s*</h2>(.*?)(?=<h2 class="card-texts">|\Z)', re.DOTALL)
-    seen_slugs = set()
-    found = 0
-    for m in channel_pattern.finditer(html):
-        name_raw = m.group(1).strip()
-        content = m.group(2)
-        slug = TRT_NAME_TO_SLUG.get(name_raw)
-        if not slug:
-            for key, val in TRT_NAME_TO_SLUG.items():
-                if key.lower() == name_raw.lower():
-                    slug = val
-                    break
-        if not slug:
-            continue
-        prog_pattern = re.compile(
-            r'livestream-time">\s*(\d+)[\.:](\d+)\s*</span>\s*'
-            r'<span class="livestream-title">\s*(.*?)\s*</span>', re.DOTALL)
-        progs = []
-        for pm in prog_pattern.finditer(content):
-            hh, mm, title = pm.group(1), pm.group(2), pm.group(3)
-            title = title.replace("&quot;", "\"").replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")
-            progs.append((f"{hh}:{mm}", title.strip()))
-        if progs and slug not in seen_slugs:
-            seen_slugs.add(slug)
-            schedules[slug] = progs
-            found += 1
-            print(f"  [epg] TRT: {name_raw} ({slug}): {len(progs)} program")
-    print(f"  [epg] TRT: {found} kanal")
-    return schedules
-
+# ===================== EPG — TEK FONKSIYON =====================
 
 def extract_tvyayinakisi_schedule(html):
-    """Genel tvyayinakisi.com EPG ayrıştırıcısı — tüm kanallar aynı HTML yapısını kullanır.
-    Structure per channel page:
-      <li class="channel-flow-list__item">
-        <div class="time"><time><strong>HH</strong>:MM</time></div>
-        <div class="title">Program Adı <span>...</span></div>
-      </li>
-    Returns list of (time_str, title) tuples (haftanin tum gunleri)."""
+    """Genel tvyayinakisi.com EPG ayrıştırıcısı — tüm kanallar aynı HTML yapısını kullanır."""
     text = re.sub(r'<script[^>]*>.*?</script>', '', html, flags=re.DOTALL)
     progs = []
-    # Ana pattern
     pattern = re.compile(
         r'<div\s+class="time"[^>]*>.*?<time><strong>(\d{2})</strong>:(\d{2})</time>.*?</div>'
         r'.*?<div\s+class="title">\s*(.*?)\s*</div>', re.DOTALL)
@@ -212,7 +160,6 @@ def extract_tvyayinakisi_schedule(html):
         if title:
             progs.append((f"{hh}:{mm}", title))
     if not progs:
-        # Fallback
         pattern2 = re.compile(
             r'<time><strong>(\d{2})</strong>:(\d{2})</time>.*?<div\s+class="title">\s*(.*?)\s*<span', re.DOTALL)
         for m in pattern2.finditer(text):
@@ -223,20 +170,17 @@ def extract_tvyayinakisi_schedule(html):
     return progs
 
 
-def fetch_tvyayinakisi_epg(channels):
-    """Tek bir genel fonksiyon: epg_slug alanı olan tüm kanalların EPG'sini
-    tvyayinakisi.com adresinden çeker. TRT kanallari burada atlanir (kendi parser'lari var)."""
+def fetch_epg(channels):
+    """Tek EPG fonksiyonu: epg_slug alanı olan tüm kanalların EPG'sini
+    tvyayinakisi.com adresinden çeker. Slug'ı olmayan kanallar atlanır."""
     schedules = {}
-    slug_to_id = {}
     for ch in channels:
         epg_slug = ch.get("epg_slug")
-        if epg_slug:
-            slug_to_id[epg_slug] = ch["id"]
-
-    for epg_slug in sorted(slug_to_id.keys()):
+        if not epg_slug:
+            continue
         url = f"https://www.tvyayinakisi.com/{epg_slug}-yayin-akisi/"
         try:
-            print(f"  [epg] tvyayinakisi: {epg_slug} -> {url}")
+            print(f"  [epg] {epg_slug} -> {url}")
             html = fetch_url(url, timeout=15)
             print(f"    HTML {len(html)} karakter")
             progs = extract_tvyayinakisi_schedule(html)
@@ -249,18 +193,12 @@ def fetch_tvyayinakisi_epg(channels):
                 print(f"    {epg_slug}: program bulunamadi")
         except Exception as e:
             print(f"    {epg_slug}: HATA - {e}")
-
     return schedules
 
 
 def build_epg(channels, schedules, today=None):
     """Program listesini XMLTV formatina (Türkiye saati +0300) donusturur."""
-    slug_to_id = {ch["slug"]: ch["id"] for ch in channels}
-    # epg_slug -> channel id mapping
-    for ch in channels:
-        es = ch.get("epg_slug")
-        if es:
-            slug_to_id[es] = ch["id"]
+    slug_to_id = {ch.get("epg_slug", ch["slug"]): ch["id"] for ch in channels}
     now_turkey = datetime.now(TURKEY_TZ)
     if today is None:
         today = now_turkey.date()
@@ -346,10 +284,7 @@ def build_status(channels, channel_streams, schedules, prog_count, epg_fresh, bu
     for ch in channels:
         cid = ch["id"]
         es = ch.get("epg_slug", "")
-        slug = ch["slug"]
         if es and es in schedules:
-            epg_ch_ids.add(cid)
-        elif slug in schedules:
             epg_ch_ids.add(cid)
     if not schedules and os.path.isfile(EPG_FILE):
         with open(EPG_FILE, "r") as f:
@@ -429,15 +364,12 @@ def main():
     args = parser.parse_args()
 
     build_time = datetime.now(TURKEY_TZ)
-
     print("[build] tr-iptv build basliyor...")
     channels = load_channels()
     print(f"[build] {len(channels)} kanal yuklendi")
 
-    # M3U her zaman yeniden olusur
     channel_streams = build_m3u(channels)
 
-    # EPG akilli onbellekleme
     prog_count = 0
     schedules = {}
     epg_fresh = False
@@ -446,19 +378,9 @@ def main():
         epg_fresh = True
         prog_count = count_epg_programmes(EPG_FILE)
     else:
-        # --- TRT EPG (orijinal TRT sayfasindan) ---
-        print("[epg] TRT yayin akisi...")
-        try:
-            trt_html = fetch_url("https://www.trt.net.tr/yayin-akisi", timeout=30)
-            trt_schedules = extract_trt_schedules(trt_html)
-            schedules.update(trt_schedules)
-        except Exception as e:
-            print(f"  [epg] TRT HATA: {e}")
-
-        # --- tvyayinakisi.com EPG (epg_slug alanina gore tum kanallar) ---
-        print("[epg] tvyayinakisi.com (epg_slug)...")
-        tvy_schedules = fetch_tvyayinakisi_epg(channels)
-        schedules.update(tvy_schedules)
+        # --- TEK KAYNAK: tvyayinakisi.com (epg_slug alanina gore tum kanallar) ---
+        print("[epg] tvyayinakisi.com...")
+        schedules = fetch_epg(channels)
 
         if schedules:
             prog_count, _ = build_epg(channels, schedules)
@@ -468,10 +390,8 @@ def main():
                 prog_count = count_epg_programmes(EPG_FILE)
                 print(f"[epg] Mevcut EPG korunuyor ({prog_count} program)")
 
-    # STATUS.md
     build_status(channels, channel_streams, schedules, prog_count, epg_fresh, build_time)
 
-    # Ozet
     if epg_fresh:
         ch_ids_in_epg = set()
         if os.path.isfile(EPG_FILE):
@@ -485,10 +405,7 @@ def main():
         for ch in channels:
             cid = ch["id"]
             es = ch.get("epg_slug", "")
-            slug = ch["slug"]
             if es and es in schedules:
-                epg_ch_ids_built.add(cid)
-            elif slug in schedules:
                 epg_ch_ids_built.add(cid)
         channels_with_epg = len(epg_ch_ids_built)
         missing = [ch["name"] for ch in channels if ch["id"] not in epg_ch_ids_built]
