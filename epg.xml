@@ -9655,6 +9655,39 @@
   <programme start="20261228234500 +0300" stop="20261229001500 +0300" channel="trtworld.tr">
     <title>Newsfeed</title>
   </programme>
+  <programme start="20261228000000 +0300" stop="20261228010000 +0300" channel="tv100.tr">
+    <title>Erdoğan Aktaş ile Eşit Ağırlık</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="tv100.tr">
+    <title>Erdoğan Aktaş ile Eşit Ağırlık</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228040000 +0300" channel="tv100.tr">
+    <title>Başak Şengül ile Doğru Yorum</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="tv100.tr">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="tv100.tr">
+    <title>Gün'den Kalan</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="tv100.tr">
+    <title>Mesut Yar ile Gün Uyanıyor</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="tv100.tr">
+    <title>Günün Rotası</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="tv100.tr">
+    <title>Haberde Gün Ortası</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="tv100.tr">
+    <title>Başlıklar</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228190000 +0300" channel="tv100.tr">
+    <title>Ana Haber Bülteni</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="tv100.tr">
+    <title>Erdoğan Aktaş ile Eşit Ağırlık</title>
+  </programme>
   <programme start="20261228000000 +0300" stop="20261228001500 +0300" channel="tv8.tr">
     <title>MasterChef Türkiye</title>
   </programme>

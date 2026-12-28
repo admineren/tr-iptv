@@ -521,7 +521,7 @@
       "slug": "krt",
       "tvg_logo": "https://s.krttv.com.tr/assets/web/favicons/android-icon-192x192.png",
       "group": "Haber",
-      "stream_url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8",
+      "stream_url": "https://www.youtube.com/watch?v=UXLLOPSixVY",
       "subdomain": "",
       "epg_slug": "krt"
     },
@@ -532,7 +532,8 @@
       "tvg_logo": "https://televizyon.com.tr/logos/tv-100.webp",
       "group": "Haber",
       "stream_url": "https://www.youtube.com/watch?v=4WSvLRk83-c",
-      "subdomain": ""
+      "subdomain": "",
+      "epg_slug": "tv100"
     },
     {
       "id": "tele1.tr",
