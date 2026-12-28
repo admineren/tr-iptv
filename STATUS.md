@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 22:33 (+0300)
+**Son güncelleme:** 28 December 2026 22:52 (+0300)
 
 ⚠️ **Hata Veren Kanallar**
 
@@ -12,10 +12,10 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 59 |
-| Çalışan stream | 58/59 |
-| EPG'li kanal | 47/59 (%80) |
-| Toplam program | 3269 |
+| Toplam kanal | 70 |
+| Çalışan stream | 69/70 |
+| EPG'li kanal | 56/70 (%80) |
+| Toplam program | 3681 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
 ## Kanallar
@@ -76,16 +76,27 @@
 | Kanal 7 | `` | 1080p | ✅ | ✅ EPG |
 | 360 | `` | 1080p | ✅ | ✅ EPG |
 | Halk TV | `` | 1080p | ✅ | ✅ EPG |
-| KRT | `` | 1080p | ✅ | ✅ EPG |
+| KRT | `` | 720p | ✅ | ✅ EPG |
 | TV100 | `` | 1080p | ✅ | ✅ EPG |
 | Tele 1 | `` | HATA | ❌ | ✅ EPG |
 | Ülke TV | `` | 1080p | ✅ | ✅ EPG |
 | TGRT Haber | `` | 1080p | ✅ | ✅ EPG |
+| Haber Global | `` | 720p | ✅ | ✅ EPG |
+| Habertürk | `` | 1080p | ✅ | ✅ EPG |
+| NTV | `` | 1080p | ✅ | ✅ EPG |
+| Sözcü TV | `` | 1080p | ✅ | ✅ EPG |
+| TV4 | `` | 1080p | ✅ | ✅ EPG |
+| Tivi6 | `` | 720p | ✅ | ✅ EPG |
+| Bengütürk | `` | 720p | ✅ | ✅ EPG |
+| Diyanet TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Kon TV | `` | 720p | ✅ | ✅ EPG |
+| BiKanal | `` | 720p | ✅ | ❌ EPG yok |
+| Sıfır TV | `` | 720p | ✅ | ✅ EPG |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (3269 program, 47 kanal)
+- **EPG dosyası:** `epg.xml` (3681 program, 56 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 22:33*
+*Otomatik oluşturulmuştur — 2026-12-28 22:52*
