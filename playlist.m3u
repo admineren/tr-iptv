@@ -81,6 +81,16 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/a
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 #EXTINF:-1 tvg-id="vavtv.tr" tvg-logo="https://i.tmgrup.com.tr/vavtv/site/v2/c/i/vavtv-logo.svg" group-title="Ulusal",Vav TV (1080p)
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
+#EXTINF:-1 tvg-id="kanald.tr" tvg-logo="https://static.kanald.com.tr/images/kanald-logo.png" group-title="Ulusal",Kanal D (1080p)
+https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 tvg-id="cnnturk.tr" tvg-logo="https://image.cnnturk.com/i/cnnturk/75/1200x675/632c0f1e214ed8238c8f77af.jpg" group-title="Haber",CNN Türk (1080p)
+http://85.117.61.84/cnnturk/index.m3u8
+#EXTINF:-1 tvg-id="teve2.tr" tvg-logo="https://image.tv2.com.tr/i/tv2/100/1200x630/655241fd3ab1662a383aa949.jpg" group-title="Ulusal",Teve2 (720p)
+https://live.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
+#EXTINF:-1 tvg-id="dreamturk.tr" tvg-logo="https://static.dreamturk.com.tr/assets/dist/images/dream-turk-logoV2.png" group-title="Müzik",Dream Türk (720p)
+https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+#EXTINF:-1 tvg-id="eurod.tr" tvg-logo="https://image.kanald.com.tr/i/kanald/100/600x315/632c0f1e214ed8238c8f77af.jpg" group-title="Uluslararası",Euro D (720p)
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 #EXTINF:-1 tvg-id="minikacocuk.tr" tvg-logo="https://i.tmgrup.com.tr/minika/site/v1/i/minika-cocuk-logo.png" group-title="Çocuk",Minika Çocuk (720p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
 #EXTINF:-1 tvg-id="minikago.tr" tvg-logo="https://i.tmgrup.com.tr/minika/site/v1/i/minika-go-logo.png" group-title="Çocuk",Minika Go (720p)

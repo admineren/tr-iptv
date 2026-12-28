@@ -482,6 +482,234 @@ def fetch_turkuvaz_epg():
     return all_schedules
 
 
+# ===================== Demirören Medya EPG Parsers =====================
+
+DEMIROREN_EPG_URLS = {
+    "kanald": "https://www.kanald.com.tr/yayin-akisi",
+    # cnnturk, teve2, dreamturk JS ile dinamik yukleniyor, statik HTML ayrıstiricisi mumkun degil
+}
+
+DEMIROREN_SLUG_MAP = {
+    "kanald": "kanald.tr",
+    "cnnturk": "cnnturk.tr",
+    "teve2": "teve2.tr",
+    "dreamturk": "dreamturk.tr",
+}
+
+
+def extract_kanald_schedule(html):
+    """Parse kanald.com.tr/yayin-akisi HTML.
+    Kanal D uses: <div data-time="07:00">...<a href="/program-adi">...<figure>...</figure></a>...</div>
+    Title comes from the href path slug, converted to title case."""
+    progs = []
+
+    # Pattern: data-time="HH:MM" ... <a href="/slug"> ... </a>
+    pattern = re.compile(
+        r'data-time=\"(\d{2}:\d{2})\"[^>]*>.*?<a href=\"([^\"]+)\"[^>]*>.*?</a>', re.DOTALL)
+    for m in pattern.finditer(html):
+        time_str = m.group(1)
+        href = m.group(2)
+        # Extract title from href: /program-adi -> Program Adi
+        slug = href.strip('/').rsplit('/', 1)[-1]
+        title = slug.replace('-', ' ').replace('_', ' ').title()
+        # Also look for a figcaption or alt text inside the link
+        link_content = m.group(0)
+        figcap = re.search(r'<figcaption[^>]*>\s*(.*?)\s*</figcaption>', link_content, re.DOTALL)
+        if figcap:
+            alt_title = re.sub(r'<[^>]+>', '', figcap.group(1)).strip()
+            if alt_title:
+                title = alt_title
+        else:
+            alt_m = re.search(r'alt=\"([^\"]+)\"', link_content)
+            if alt_m and alt_m.group(1).strip():
+                title = alt_m.group(1).strip()
+        # Clean HTML entities - comprehensive
+        import html as _html
+        title = _html.unescape(title)
+        # Fix common leftover entities
+        title = title.replace('&#xDC;', 'Ü').replace('&#xE7;', 'ç').replace('&#x131;', 'ı')
+        title = title.replace('&#x15F;', 'ş').replace('&#x11F;', 'ğ').replace('&#x130;', 'İ')
+        title = title.replace('&#x6F;', 'ö')
+        # Remove inline time and "YAYINDA" artifacts
+        title = re.sub(r'\s+\d{2}:\d{2}\s+YAYINDA\s*$', '', title)
+        title = re.sub(r'\s+YAYINDA\s*$', '', title)
+        title = re.sub(r'\s{2,}', ' ', title).strip()
+        progs.append((time_str, title))
+
+    # If no results, try simpler time + text extraction
+    if len(progs) < 3:
+        pattern2 = re.compile(
+            r'data-time=\"(\d{2}:\d{2})\"[^>]*>.*?<a[^>]*href=\"([^\"]+)\"[^>]*>', re.DOTALL)
+        seen = set()
+        for m in pattern2.finditer(html):
+            time_str = m.group(1)
+            href = m.group(2)
+            dedup = f"{time_str}|{href}"
+            if dedup in seen:
+                continue
+            seen.add(dedup)
+            slug = href.strip('/').rsplit('/', 1)[-1]
+            title = slug.replace('-', ' ').replace('_', ' ').title()
+            progs.append((time_str, title))
+
+    return progs
+
+
+def extract_cnnturk_schedule(html):
+    """Parse cnnturk.com/yayin-akisi HTML.
+    Structure varies but usually <li><span class="hour">08:00</span><span class="program">Haber</span></li>
+    or schedule table entries."""
+    progs = []
+
+    # Pattern 1: hour + program class
+    pattern1 = re.compile(
+        r'<span[^>]*class="[^"]*(?:hour|time|clock)[^"]*"[^>]*>\s*(\d{2})[.:](\d{2})\s*</span>'
+        r'(?:.*?)<span[^>]*class="[^"]*(?:program|title|name)[^"]*"[^>]*>\s*(.*?)\s*</span>', re.DOTALL)
+    for m in pattern1.finditer(html):
+        hh, mm, title = m.group(1), m.group(2), m.group(3).strip()
+        title = re.sub(r'<[^>]+>', '', title).strip()
+        title = re.sub(r'\s{2,}', ' ', title)
+        progs.append((f"{hh}:{mm}", title))
+
+    # Pattern 2: table rows
+    if len(progs) < 5:
+        pattern2 = re.compile(
+            r'<tr[^>]*>.*?<td[^>]*>\s*(\d{2})[.:](\d{2})\s*</td>'
+            r'.*?<td[^>]*>\s*(.*?)\s*</td>', re.DOTALL)
+        for m in pattern2.finditer(html):
+            hh, mm, title = m.group(1), m.group(2), m.group(3).strip()
+            title = re.sub(r'<[^>]+>', '', title).strip()
+            progs.append((f"{hh}:{mm}", title))
+
+    # Pattern 3: Generic li-based with time in strong/span
+    if len(progs) < 5:
+        pattern3 = re.compile(
+            r'<li[^>]*>.*?<strong[^>]*>\s*(\d{2})[.:](\d{2})\s*</strong>'
+            r'.*?(?:<p>|<span>|<a[^>]*>)\s*(.*?)\s*(?:</p>|</span>|</a>)', re.DOTALL)
+        for m in pattern3.finditer(html):
+            hh, mm, title = m.group(1), m.group(2), m.group(3).strip()
+            title = re.sub(r'<[^>]+>', '', title).strip()
+            title = re.sub(r'\s{2,}', ' ', title)
+            if len(title) > 5:
+                progs.append((f"{hh}:{mm}", title))
+
+    return progs
+
+
+def extract_teve2_schedule(html):
+    """Parse teve2.com.tr/yayin-akisi HTML.
+    Structure: <div class="broadcast-item"><div class="time">08:00</div><div class="title">Program</div></div>
+    or <div class="schedule-row"><div class="s-time">08:00</div><div class="s-title">Program</div></div>"""
+    progs = []
+
+    # Pattern 1: broadcast-item
+    pattern1 = re.compile(
+        r'<div[^>]*class="[^"]*broadcast-item[^"]*"[^>]*>'
+        r'.*?<div[^>]*class="[^"]*time[^"]*"[^>]*>\s*(\d{2})[.:](\d{2})\s*</div>'
+        r'.*?<div[^>]*class="[^"]*title[^"]*"[^>]*>\s*(.*?)\s*</div>', re.DOTALL)
+    for m in pattern1.finditer(html):
+        hh, mm, title = m.group(1), m.group(2), m.group(3).strip()
+        title = re.sub(r'<[^>]+>', '', title).strip()
+        progs.append((f"{hh}:{mm}", title))
+
+    # Pattern 2: schedule-row
+    if len(progs) < 5:
+        pattern2 = re.compile(
+            r'<div[^>]*class="[^"]*schedule-row[^"]*"[^>]*>'
+            r'.*?<div[^>]*class="[^"]*s-time[^"]*"[^>]*>\s*(\d{2})[.:](\d{2})\s*</div>'
+            r'.*?<div[^>]*class="[^"]*s-title[^"]*"[^>]*>\s*(.*?)\s*</div>', re.DOTALL)
+        for m in pattern2.finditer(html):
+            hh, mm, title = m.group(1), m.group(2), m.group(3).strip()
+            title = re.sub(r'<[^>]+>', '', title).strip()
+            progs.append((f"{hh}:{mm}", title))
+
+    # Pattern 3: Generic span-based
+    if len(progs) < 5:
+        pattern3 = re.compile(
+            r'<span[^>]*class="[^"]*(?:time|hour|clock)[^"]*"[^>]*>\s*(\d{2})[.:](\d{2})\s*</span>'
+            r'.*?<span[^>]*class="[^"]*(?:program|title|name)[^"]*"[^>]*>\s*(.*?)\s*</span>', re.DOTALL)
+        for m in pattern3.finditer(html):
+            hh, mm, title = m.group(1), m.group(2), m.group(3).strip()
+            title = re.sub(r'<[^>]+>', '', title).strip()
+            progs.append((f"{hh}:{mm}", title))
+
+    return progs
+
+
+def extract_dreamturk_schedule(html):
+    """Parse dreamturk.com.tr/yayin-akisi HTML.
+    Usually <tr><td>08:00</td><td>Program</td></tr> or similar table structure."""
+    progs = []
+
+    # Pattern 1: Table rows
+    pattern1 = re.compile(
+        r'<tr[^>]*>.*?<td[^>]*>\s*(\d{2})[.:](\d{2})\s*</td>'
+        r'.*?<td[^>]*>\s*(.*?)\s*</td>', re.DOTALL)
+    for m in pattern1.finditer(html):
+        hh, mm, title = m.group(1), m.group(2), m.group(3).strip()
+        title = re.sub(r'<[^>]+>', '', title).strip()
+        title = re.sub(r'\s{2,}', ' ', title)
+        if len(title) > 2:
+            progs.append((f"{hh}:{mm}", title))
+
+    # Pattern 2: li + time + span
+    if len(progs) < 5:
+        pattern2 = re.compile(
+            r'<li[^>]*>.*?<span[^>]*class="[^"]*time[^"]*"[^>]*>\s*(\d{2})[.:](\d{2})\s*</span>'
+            r'.*?<span[^>]*class="[^"]*(?:program|title|name)[^"]*"[^>]*>\s*(.*?)\s*</span>', re.DOTALL)
+        for m in pattern2.finditer(html):
+            hh, mm, title = m.group(1), m.group(2), m.group(3).strip()
+            title = re.sub(r'<[^>]+>', '', title).strip()
+            progs.append((f"{hh}:{mm}", title))
+
+    return progs
+
+
+def fetch_demiroren_epg():
+    """Fetch Demirören Medya EPG from all sources and return slug->progs mapping."""
+    all_schedules = {}
+
+    for slug, url in DEMIROREN_EPG_URLS.items():
+        try:
+            print(f"  [epg] Demirören: {slug} -> {url}")
+            html = fetch_url(url, timeout=15)
+            print(f"    HTML {len(html)} karakter")
+
+            if slug == "kanald":
+                progs = extract_kanald_schedule(html)
+            elif slug == "cnnturk":
+                progs = extract_cnnturk_schedule(html)
+            elif slug == "teve2":
+                progs = extract_teve2_schedule(html)
+            elif slug == "dreamturk":
+                progs = extract_dreamturk_schedule(html)
+            else:
+                progs = []
+
+            if progs:
+                all_schedules[slug] = progs
+                print(f"    {slug}: {len(progs)} program")
+                for t, p in progs[:3]:
+                    print(f"      {t} -> {p}")
+            else:
+                print(f"    {slug}: program bulunamadi (deneniyor: genel cozumleyici)")
+                # Fallback: find any HH:MM pattern with nearby text
+                fallback = re.findall(r'(\d{2})[.:](\d{2})\s*[-\u2013]\s*([^\n<]{3,120})', html)
+                if fallback:
+                    progs = [(f"{h}:{m}", re.sub(r'<[^>]+>', '', t).strip()) for h, m, t in fallback[:30]]
+                    progs = [(t, p) for t, p in progs if len(p) > 3]
+                    if progs:
+                        all_schedules[slug] = progs
+                        print(f"    {slug} (fallback): {len(progs)} program")
+                        for t, p in progs[:3]:
+                            print(f"      {t} -> {p}")
+
+        except Exception as e:
+            print(f"    {slug}: HATA - {e}")
+
+    return all_schedules
+
+
 # ===================== TRT Arabi EPG (JSON API) =====================
 
 TRT_ARABI_API_URL = "https://etelevizyon.trt.net.tr/TRT.etelevizyon/api/Schedule/GetPlannedSchedulesWithActualDate"
@@ -576,6 +804,9 @@ def build_epg(channels, schedules, today=None):
             if slug in EXTRA_SLUG_MAP:
                 tvg_id = EXTRA_SLUG_MAP[slug]
         if not tvg_id:
+            if slug in DEMIROREN_SLUG_MAP:
+                tvg_id = DEMIROREN_SLUG_MAP[slug]
+        if not tvg_id:
             print(f"  [epg] UYARI: {slug} icin tvg_id bulunamadi, atlaniyor")
             continue
         if not prog_list:
@@ -639,6 +870,8 @@ def build_status(channels, channel_streams, schedules, prog_count, epg_fresh, bu
             epg_ch_ids.add(TURKUVAZ_SCHEDULE_SLUGS[slug])
         if slug in EXTRA_SLUG_MAP and EXTRA_SLUG_MAP[slug]:
             epg_ch_ids.add(EXTRA_SLUG_MAP[slug])
+        if slug in DEMIROREN_SLUG_MAP:
+            epg_ch_ids.add(DEMIROREN_SLUG_MAP[slug])
     if not schedules and os.path.isfile(EPG_FILE):
         with open(EPG_FILE, "r") as f:
             content = f.read()
@@ -748,6 +981,11 @@ def main():
         turkuvaz_schedules = fetch_turkuvaz_epg()
         schedules.update(turkuvaz_schedules)
 
+        # --- Demirören Medya EPG ---
+        print("[epg] Demirören Medya yayin akisi...")
+        demiroren_schedules = fetch_demiroren_epg()
+        schedules.update(demiroren_schedules)
+
         # --- TRT Arabi EPG (JSON API) ---
         print("[epg] TRT Arabi API...")
         trtarabi_schedules = fetch_trtarabi_epg()
@@ -781,6 +1019,8 @@ def main():
                     epg_ch_ids_built.add(ch["id"])
             if slug in TURKUVAZ_SCHEDULE_SLUGS:
                 epg_ch_ids_built.add(TURKUVAZ_SCHEDULE_SLUGS[slug])
+            if slug in DEMIROREN_SLUG_MAP:
+                epg_ch_ids_built.add(DEMIROREN_SLUG_MAP[slug])
         channels_with_epg = len(epg_ch_ids_built)
         missing = [ch["name"] for ch in channels if ch["id"] not in epg_ch_ids_built]
 
