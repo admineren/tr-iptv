@@ -1,8 +1,10 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 29 December 2026 01:35 (+0300)
+**Son güncelleme:** 29 December 2026 02:23 (+0300)
 
-✅ **Tüm kanallar aktif**
+⚠️ **Hata Veren Kanallar**
+
+- **ATV Avrupa**: `HTTP 403`
 
 ---
 
@@ -10,10 +12,10 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 94 |
-| Çalışan stream | 94/94 |
-| EPG'li kanal | 74/94 (%79) |
-| Toplam program | 3994 |
+| Toplam kanal | 134 |
+| Çalışan stream | 133/134 |
+| EPG'li kanal | 80/134 (%60) |
+| Toplam program | 4224 |
 | EPG tarihi | 2026-12-29 (yeniden çekildi) |
 
 ## Kanallar
@@ -114,11 +116,51 @@
 | Kıbrıs TV | `` | 1080p | ✅ | ❌ EPG yok |
 | Sim TV | `` | 1080p | ✅ | ❌ EPG yok |
 | TV 2020 | `` | 1080p | ✅ | ❌ EPG yok |
+| Kanal 26 | `` | 1080p | ✅ | ✅ EPG |
+| FMTV | `` | 720p | ✅ | ❌ EPG yok |
+| Meltem TV | `` | 720p | ✅ | ❌ EPG yok |
+| ATV Avrupa | `` | HATA | ❌ | ✅ EPG |
+| TürkHaber TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Çiftçi TV | `` | 1080p | ✅ | ✅ EPG |
+| Semerkand TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Power TV | `` | 720p | ✅ | ❌ EPG yok |
+| Kanal 7 Avrupa | `` | 720p | ✅ | ✅ EPG |
+| Tvnet | `` | 720p | ✅ | ✅ EPG |
+| TJK TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Anadolu Net TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Tempo TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Deniz Postası TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Erciyes TV | `` | 1080p | ✅ | ❌ EPG yok |
+| GRT | `` | 1080p | ✅ | ❌ EPG yok |
+| Hunat TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Diyar TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Kanal 12 | `` | 1080p | ✅ | ❌ EPG yok |
+| Kanal 15 | `` | 1080p | ✅ | ❌ EPG yok |
+| Kanal 58 | `` | 1080p | ✅ | ❌ EPG yok |
+| Kanal Fırat | `` | 1080p | ✅ | ❌ EPG yok |
+| Kay TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Kent Türk TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Konya Olay TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Koza TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Life TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Mercan TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Mavi Karadeniz | `` | 1080p | ✅ | ❌ EPG yok |
+| Olay Türk | `` | 1080p | ✅ | ❌ EPG yok |
+| On4 TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Sat7 Türk | `` | 1080p | ✅ | ❌ EPG yok |
+| Sun RTV | `` | 1080p | ✅ | ❌ EPG yok |
+| Ton TV | `` | 1080p | ✅ | ❌ EPG yok |
+| TV 41 | `` | 1080p | ✅ | ❌ EPG yok |
+| Urfa Natik TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Van 65 | `` | 1080p | ✅ | ❌ EPG yok |
+| Aksu TV | `` | 1080p | ✅ | ✅ EPG |
+| ETV | `` | 1080p | ✅ | ❌ EPG yok |
+| ES TV | `` | 1080p | ✅ | ❌ EPG yok |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (3994 program, 74 kanal)
+- **EPG dosyası:** `epg.xml` (4224 program, 80 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-29 01:35*
+*Otomatik oluşturulmuştur — 2026-12-29 02:23*

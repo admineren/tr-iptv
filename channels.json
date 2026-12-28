@@ -912,6 +912,404 @@
       "stream_url": "https://edge.kuzeykibrissmart.tv/tv2020/bant1/chunks.m3u8",
       "subdomain": "",
       "epg_slug": "tv-2020"
+    },
+    {
+      "id": "kanal26.tr",
+      "name": "Kanal 26",
+      "slug": "kanal26",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "kanal-26"
+    },
+    {
+      "id": "fmtv.tr",
+      "name": "FMTV",
+      "slug": "fmtv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://www.youtube.com/watch?v=JkBebF8EoHI",
+      "subdomain": "",
+      "epg_slug": "fmtv"
+    },
+    {
+      "id": "meltemtv.tr",
+      "name": "Meltem TV",
+      "slug": "meltemtv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://vhxyrsly.rocketcdn.com/meltemtv/meltemtv.m3u8",
+      "subdomain": ""
+    },
+    {
+      "id": "atvavrupa.tr",
+      "name": "ATV Avrupa",
+      "slug": "atvavrupa",
+      "tvg_logo": "",
+      "group": "Uluslararası",
+      "stream_url": "https://trkvz-live.ercdn.net/atvavrupa/atvavrupa_576p.m3u8",
+      "subdomain": "",
+      "epg_slug": "atv-avrupa"
+    },
+    {
+      "id": "turkhaber.tr",
+      "name": "TürkHaber TV",
+      "slug": "turkhaber",
+      "tvg_logo": "",
+      "group": "Haber",
+      "stream_url": "https://edge2.taksimbilisim.com/turkhaber/bant1/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "turk-haber"
+    },
+    {
+      "id": "ciftcitv.tr",
+      "name": "Çiftçi TV",
+      "slug": "ciftcitv",
+      "tvg_logo": "",
+      "group": "Yaşam",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "ciftci-tv"
+    },
+    {
+      "id": "semerkandtv.tr",
+      "name": "Semerkand TV",
+      "slug": "semerkandtv",
+      "tvg_logo": "",
+      "group": "Yaşam",
+      "stream_url": "https://www.youtube.com/watch?v=yekgywg1_qg",
+      "subdomain": "",
+      "epg_slug": "semerkand"
+    },
+    {
+      "id": "powertv.tr",
+      "name": "Power TV",
+      "slug": "powertv",
+      "tvg_logo": "",
+      "group": "Müzik",
+      "stream_url": "https://livetv.powerapp.com.tr/powerTV/powerhd.smil/chunklist_b2096000_sltur.m3u8",
+      "subdomain": ""
+    },
+    {
+      "id": "kanal7avrupa.tr",
+      "name": "Kanal 7 Avrupa",
+      "slug": "kanal7avrupa",
+      "tvg_logo": "",
+      "group": "Uluslararası",
+      "stream_url": "https://livetv.radyotvonline.net/kanal7live/kanal7avr/chunklist.m3u8",
+      "subdomain": "",
+      "epg_slug": "kanal-7-avrupa"
+    },
+    {
+      "id": "tvnet.tr",
+      "name": "Tvnet",
+      "slug": "tvnet",
+      "tvg_logo": "",
+      "group": "Haber",
+      "stream_url": "https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/chunklist.m3u8",
+      "subdomain": "",
+      "epg_slug": "tvnet"
+    },
+    {
+      "id": "tjktv.tr",
+      "name": "TJK TV",
+      "slug": "tjktv",
+      "tvg_logo": "",
+      "group": "Spor",
+      "stream_url": "https://tjktv-live.tjk.org/taytv/taytv.m3u8",
+      "subdomain": "",
+      "epg_slug": "tjk-tv"
+    },
+    {
+      "id": "anadolunet.tr",
+      "name": "Anadolu Net TV",
+      "slug": "anadolunet",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "anadolu-net"
+    },
+    {
+      "id": "tempotv.tr",
+      "name": "Tempo TV",
+      "slug": "tempotv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "tempotv"
+    },
+    {
+      "id": "denizpostasi.tr",
+      "name": "Deniz Postası TV",
+      "slug": "denizpostasi",
+      "tvg_logo": "",
+      "group": "Haber",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "deniz-postasi"
+    },
+    {
+      "id": "erciyestv.tr",
+      "name": "Erciyes TV",
+      "slug": "erciyestv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "erciyes-tv"
+    },
+    {
+      "id": "grt.tr",
+      "name": "GRT",
+      "slug": "grt",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "grt"
+    },
+    {
+      "id": "hunattv.tr",
+      "name": "Hunat TV",
+      "slug": "hunattv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "hunat-tv"
+    },
+    {
+      "id": "diyartv.tr",
+      "name": "Diyar TV",
+      "slug": "diyartv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "diyar-tv"
+    },
+    {
+      "id": "kanal12.tr",
+      "name": "Kanal 12",
+      "slug": "kanal12",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "kanal-12"
+    },
+    {
+      "id": "kanal15.tr",
+      "name": "Kanal 15",
+      "slug": "kanal15",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "kanal-15"
+    },
+    {
+      "id": "kanal58.tr",
+      "name": "Kanal 58",
+      "slug": "kanal58",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "kanal-58"
+    },
+    {
+      "id": "kanalfirat.tr",
+      "name": "Kanal Fırat",
+      "slug": "kanalfirat",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "kanal-firat"
+    },
+    {
+      "id": "kaytv.tr",
+      "name": "Kay TV",
+      "slug": "kaytv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "kay-tv"
+    },
+    {
+      "id": "kentturktv.tr",
+      "name": "Kent Türk TV",
+      "slug": "kentturktv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "kent-turk"
+    },
+    {
+      "id": "konyaolaytv.tr",
+      "name": "Konya Olay TV",
+      "slug": "konyaolaytv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "konya-olay-tv"
+    },
+    {
+      "id": "kozatv.tr",
+      "name": "Koza TV",
+      "slug": "kozatv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "koza-tv"
+    },
+    {
+      "id": "lifetv.tr",
+      "name": "Life TV",
+      "slug": "lifetv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "life-tv"
+    },
+    {
+      "id": "mercantv.tr",
+      "name": "Mercan TV",
+      "slug": "mercantv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "mercan-tv"
+    },
+    {
+      "id": "mavikaradeniz.tr",
+      "name": "Mavi Karadeniz",
+      "slug": "mavikaradeniz",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "mavi-karadeniz"
+    },
+    {
+      "id": "olayturk.tr",
+      "name": "Olay Türk",
+      "slug": "olayturk",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "olay-turk"
+    },
+    {
+      "id": "on4tv.tr",
+      "name": "On4 TV",
+      "slug": "on4tv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "on4-tv"
+    },
+    {
+      "id": "sat7turk.tr",
+      "name": "Sat7 Türk",
+      "slug": "sat7turk",
+      "tvg_logo": "",
+      "group": "Yaşam",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "sat7-turk"
+    },
+    {
+      "id": "sunrtv.tr",
+      "name": "Sun RTV",
+      "slug": "sunrtv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "sun-rtv"
+    },
+    {
+      "id": "tontv.tr",
+      "name": "Ton TV",
+      "slug": "tontv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_tontv/tontv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "ton-tv"
+    },
+    {
+      "id": "tv41.tr",
+      "name": "TV 41",
+      "slug": "tv41",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_tv41/tv41/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "tv-41"
+    },
+    {
+      "id": "urfanatiktv.tr",
+      "name": "Urfa Natik TV",
+      "slug": "urfanatiktv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "urfa-natik-tv"
+    },
+    {
+      "id": "van65.tr",
+      "name": "Van 65",
+      "slug": "van65",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_van65/van65/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "van-65"
+    },
+    {
+      "id": "aksutv.tr",
+      "name": "Aksu TV",
+      "slug": "aksutv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "aksu-tv"
+    },
+    {
+      "id": "etv.tr",
+      "name": "ETV",
+      "slug": "etv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_etv/etv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "etv"
+    },
+    {
+      "id": "estv.tr",
+      "name": "ES TV",
+      "slug": "estv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_estv/estv/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "estv"
     }
   ]
 }
