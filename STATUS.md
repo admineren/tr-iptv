@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 21:08 (+0300)
+**Son güncelleme:** 28 December 2026 21:38 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -10,10 +10,10 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 49 |
-| Çalışan stream | 49/49 |
-| EPG'li kanal | 37/49 (%76) |
-| Toplam program | 2928 |
+| Toplam kanal | 52 |
+| Çalışan stream | 52/52 |
+| EPG'li kanal | 40/52 (%77) |
+| Toplam program | 3079 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
 ## Kanallar
@@ -69,11 +69,14 @@
 | TV8 | `` | 1080p | ✅ | ✅ EPG |
 | Beyaz TV | `` | 1080p | ✅ | ✅ EPG |
 | Euro Star | `` | 720p | ✅ | ❌ EPG yok |
+| TV8,5 | `` | 1080p | ✅ | ✅ EPG |
+| FB TV | `` | 720p | ✅ | ✅ EPG |
+| Kanal 7 | `` | 1080p | ✅ | ✅ EPG |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (2928 program, 37 kanal)
+- **EPG dosyası:** `epg.xml` (3079 program, 40 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 21:08*
+*Otomatik oluşturulmuştur — 2026-12-28 21:38*
