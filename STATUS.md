@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 29 December 2026 00:18 (+0300)
+**Son güncelleme:** 29 December 2026 00:44 (+0300)
 
 ✅ **Tüm kanallar aktif**
 
@@ -10,10 +10,10 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 81 |
-| Çalışan stream | 81/81 |
-| EPG'li kanal | 67/81 (%83) |
-| Toplam program | 3714 |
+| Toplam kanal | 85 |
+| Çalışan stream | 85/85 |
+| EPG'li kanal | 70/85 (%82) |
+| Toplam program | 3836 |
 | EPG tarihi | 2026-12-29 (yeniden çekildi) |
 
 ## Kanallar
@@ -101,11 +101,15 @@
 | Lider Haber | `` | 720p | ✅ | ✅ EPG |
 | Kanal B | `` | 1080p | ✅ | ✅ EPG |
 | Kanal Avrupa | `` | 1080p | ✅ | ✅ EPG |
+| Kanal 23 | `` | 1080p | ✅ | ✅ EPG |
+| Yaban TV | `` | 720p | ✅ | ✅ EPG |
+| Flash Haber | `` | 1080p | ✅ | ✅ EPG |
+| On6 TV | `` | 1080p | ✅ | ❌ EPG yok |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (3714 program, 67 kanal)
+- **EPG dosyası:** `epg.xml` (3836 program, 70 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-29 00:18*
+*Otomatik oluşturulmuştur — 2026-12-29 00:44*

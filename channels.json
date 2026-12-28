@@ -784,6 +784,46 @@
       "stream_url": "https://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v1a1/mono.m3u8",
       "subdomain": "",
       "epg_slug": "kanal-avrupa-tv"
+    },
+    {
+      "id": "kanal23.tr",
+      "name": "Kanal 23",
+      "slug": "kanal23",
+      "tvg_logo": "https://televizyon.com.tr/logos/kanal-23.webp",
+      "group": "Ulusal",
+      "stream_url": "https://cdn-kanal23.yayin.com.tr/kanal23/tracks-v1a1/mono.m3u8",
+      "subdomain": "",
+      "epg_slug": "kanal-23"
+    },
+    {
+      "id": "yabantv.tr",
+      "name": "Yaban TV",
+      "slug": "yabantv",
+      "tvg_logo": "https://televizyon.com.tr/logos/yaban-tv.webp",
+      "group": "Ulusal",
+      "stream_url": "https://yayin1.canlitv.fun/canlitv/yabantv.stream/chunklist_w1014802036.m3u8?hash=277c4cdf681d33702502fd78b88ac5e9",
+      "subdomain": "",
+      "epg_slug": "yaban-tv"
+    },
+    {
+      "id": "flashhaber.tr",
+      "name": "Flash Haber",
+      "slug": "flashhaber",
+      "tvg_logo": "https://televizyon.com.tr/logos/flash-haber.webp",
+      "group": "Haber",
+      "stream_url": "https://www.youtube.com/watch?v=UyG7IYU8On8",
+      "subdomain": "",
+      "epg_slug": "flash-haber"
+    },
+    {
+      "id": "on6tv.tr",
+      "name": "On6 TV",
+      "slug": "on6tv",
+      "tvg_logo": "https://televizyon.com.tr/logos/tv4.webp",
+      "group": "Ulusal",
+      "stream_url": "https://www.youtube.com/watch?v=PNSlvF_8pRs",
+      "subdomain": "",
+      "epg_slug": "on6-tv"
     }
   ]
 }
