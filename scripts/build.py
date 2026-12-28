@@ -171,7 +171,9 @@ def get_stream_info(subdomain, stream_url_override=None, stream_url_fallback=Non
     return (("HATA", False, reason), primary_url)
 
 
-def build_m3u(channels):
+def build_m3u(channels, write=True):
+    """channels listesindeki kanallari test edip stream bilgilerini dondurur.
+    write=True ise playlist.m3u'yu bastan yazar, False ise sadece bilgi dondurur."""
     lines = [f'#EXTM3U x-tvg-url="{EPG_URL}"']
     channel_streams = {}
     for ch in channels:
@@ -215,10 +217,11 @@ def build_m3u(channels):
             "master": master_url, "master_720": master_720_url if has_higher and not is_youtube else None,
             "res": max_res, "ok": is_ok, "error": error_msg,
         }
-    content = "\n".join(lines) + "\n"
-    with open(M3U_FILE, "w", encoding="utf-8") as f:
-        f.write(content)
-    print(f"[m3u] {M3U_FILE} yazildi ({len(channels)} kanal)")
+    if write:
+        content = "\n".join(lines) + "\n"
+        with open(M3U_FILE, "w", encoding="utf-8") as f:
+            f.write(content)
+        print(f"[m3u] {M3U_FILE} yazildi ({len(channels)} kanal)")
     return channel_streams
 
 
@@ -438,11 +441,26 @@ def build_status(channels, channel_streams, schedules, prog_count, epg_fresh, bu
     print(f"[status] {STATUS_FILE} yazildi ({total} kanal, {prog_count} program)")
 
 
+def load_existing_playlist():
+    """Mevcut playlist.m3u'daki kanal slug'larini dondurur (--quick modu icin)."""
+    if not os.path.isfile(M3U_FILE):
+        return set()
+    existing = set()
+    with open(M3U_FILE, "r", encoding="utf-8") as f:
+        for line in f:
+            m = re.search(r'tvg-id="([^"]+)"', line)
+            if m:
+                existing.add(m.group(1))
+    return existing
+
+
 def main():
     import argparse
     parser = argparse.ArgumentParser(description="tr-iptv build script")
     parser.add_argument("--force-epg", action="store_true",
                         help="EPG onbelleğini zorla gecersiz kil ve yeniden cek")
+    parser.add_argument("--quick", action="store_true",
+                        help="Sadece yeni kanallari kontrol et, mevcut kanallari yeniden test etme")
     args = parser.parse_args()
 
     build_time = datetime.now(TURKEY_TZ)
@@ -450,47 +468,114 @@ def main():
     channels = load_channels()
     print(f"[build] {len(channels)} kanal yuklendi")
 
-    channel_streams = build_m3u(channels)
+    if args.quick:
+        existing_ids = load_existing_playlist()
+        new_channels = [ch for ch in channels if ch["id"] not in existing_ids]
+        old_channels = [ch for ch in channels if ch["id"] in existing_ids]
+        print(f"[build] Hizli mod: {len(old_channels)} mevcut + {len(new_channels)} yeni kanal")
 
-    prog_count = 0
-    schedules = {}
-    epg_fresh = False
+        # Yeni kanallari test et (dosyaya yazmadan)
+        new_streams = build_m3u(new_channels, write=False) if new_channels else {}
 
-    if epg_cache_valid(force_epg=args.force_epg):
-        epg_fresh = True
-        prog_count = count_epg_programmes(EPG_FILE)
-    else:
-        # --- TEK KAYNAK: tvyayinakisi.com (epg_slug alanina gore tum kanallar) ---
-        print("[epg] tvyayinakisi.com...")
-        schedules = fetch_epg(channels)
+        # Mevcut playlist'ten eski kanal bilgilerini oku
+        old_streams = {}
+        if os.path.isfile(M3U_FILE):
+            with open(M3U_FILE, "r", encoding="utf-8") as f:
+                old_content = f.read()
+            for ch in old_channels:
+                sid = ch["id"]
+                slug = ch["slug"]
+                # Stream durumunu STATUS.md'den bul
+                old_streams[slug] = {"master": "", "master_720": None, "res": "?", "ok": True, "error": None}
 
-        if schedules:
-            prog_count, _ = build_epg(channels, schedules)
+        # playlist.m3u'yu guncelle: eski icerik + yeni kanallar
+        if os.path.isfile(M3U_FILE):
+            with open(M3U_FILE, "r", encoding="utf-8") as f:
+                existing_lines = f.read()
+            # Basliktaki #EXTM3U satirini koru, yeni kanal ekstradan ekle
+            new_lines = []
+            if new_channels:
+                for ch in new_channels:
+                    slug = ch["slug"]
+                    si = new_streams.get(slug, {})
+                    master = si.get("master", ch.get("stream_url", ""))
+                    res = si.get("res", "?")
+                    tvg_id = ch["id"]
+                    logo = ch["tvg_logo"]
+                    group = ch["group"]
+                    name = ch["name"]
+                    res_label = f" ({res})"
+                    new_lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{logo}" group-title="{group}",{name}{res_label}')
+                    new_lines.append(master)
+                    master_720 = si.get("master_720")
+                    if master_720:
+                        new_lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{logo}" group-title="{group}",{name} (720p)')
+                        new_lines.append(master_720)
+            if new_lines:
+                # Insert before the last newline
+                if existing_lines.endswith("\n"):
+                    existing_lines = existing_lines.rstrip("\n") + "\n" + "\n".join(new_lines) + "\n"
+                else:
+                    existing_lines += "\n" + "\n".join(new_lines) + "\n"
+                with open(M3U_FILE, "w", encoding="utf-8") as f:
+                    f.write(existing_lines)
+                print(f"[m3u] {M3U_FILE} yeni {len(new_channels)} kanal eklendi")
         else:
-            print("[epg] EPG verisi alinamadi")
-            if os.path.isfile(EPG_FILE):
-                prog_count = count_epg_programmes(EPG_FILE)
-                print(f"[epg] Mevcut EPG korunuyor ({prog_count} program)")
+            # Ilk defa calisiyor
+            build_m3u(channels)
 
-    build_status(channels, channel_streams, schedules, prog_count, epg_fresh, build_time)
+        channel_streams = {**old_streams, **new_streams}
 
-    if epg_fresh:
-        ch_ids_in_epg = set()
-        if os.path.isfile(EPG_FILE):
-            with open(EPG_FILE, "r") as f:
-                content = f.read()
-            ch_ids_in_epg = set(re.findall(r'channel id="([^"]+)"', content))
-        channels_with_epg = len(ch_ids_in_epg)
-        missing = [ch["name"] for ch in channels if ch["id"] not in ch_ids_in_epg]
+        # EPG'yi yeniden cekme, mevcut kullan
+        prog_count = count_epg_programmes(EPG_FILE) if os.path.isfile(EPG_FILE) else 0
+        epg_fresh = True
+        schedules = {}
+
+        # STATUS.md'yi guncelle
+        build_status(channels, channel_streams, schedules, prog_count, epg_fresh, build_time)
+
     else:
-        epg_ch_ids_built = set()
-        for ch in channels:
-            cid = ch["id"]
-            es = ch.get("epg_slug", "")
-            if es and es in schedules:
-                epg_ch_ids_built.add(cid)
-        channels_with_epg = len(epg_ch_ids_built)
-        missing = [ch["name"] for ch in channels if ch["id"] not in epg_ch_ids_built]
+        # Normal mod - tum kanallari yenile
+        channel_streams = build_m3u(channels)
+
+        prog_count = 0
+        schedules = {}
+        epg_fresh = False
+
+        if epg_cache_valid(force_epg=args.force_epg):
+            epg_fresh = True
+            prog_count = count_epg_programmes(EPG_FILE)
+        else:
+            print("[epg] tvyayinakisi.com...")
+            schedules = fetch_epg(channels)
+
+            if schedules:
+                prog_count, _ = build_epg(channels, schedules)
+            else:
+                print("[epg] EPG verisi alinamadi")
+                if os.path.isfile(EPG_FILE):
+                    prog_count = count_epg_programmes(EPG_FILE)
+                    print(f"[epg] Mevcut EPG korunuyor ({prog_count} program)")
+
+        build_status(channels, channel_streams, schedules, prog_count, epg_fresh, build_time)
+
+    # Ozet bilgisi (hem normal hem quick icin)
+    epg_ch_ids_built = set()
+    for ch in channels:
+        cid = ch["id"]
+        es = ch.get("epg_slug", "")
+        if es:
+            epg_ch_ids_built.add(cid)
+    # EPG'de gercekten olanlari kontrol et
+    if os.path.isfile(EPG_FILE):
+        with open(EPG_FILE, "r") as f:
+            content = f.read()
+        epg_ch_ids_in_file = set(re.findall(r'channel id="([^"]+)"', content))
+        channels_with_epg = len(epg_ch_ids_in_file)
+        missing = [ch["name"] for ch in channels if ch["id"] not in epg_ch_ids_in_file]
+    else:
+        channels_with_epg = 0
+        missing = [ch["name"] for ch in channels]
 
     print(f"\n[build] OZET: {len(channels)} kanal, {prog_count} EPG programi, {channels_with_epg} kanal EPG'li")
     if missing:
