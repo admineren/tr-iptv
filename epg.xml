@@ -277,6 +277,215 @@
     <display-name>Türkmeneli TV</display-name>
     <icon src="https://imagecdn.turkmenelitv.com/logo-turk.png"/>
   </channel>
+  <channel id="kanal24.tr">
+    <display-name>24 TV</display-name>
+    <icon src="https://televizyon.com.tr/logos/24-tv.webp"/>
+  </channel>
+  <channel id="showmax.tr">
+    <display-name>ShowMax TV</display-name>
+    <icon src="https://www.showmax.com.tr/assets/dist/images/base/logo.svg"/>
+  </channel>
+  <channel id="akittv.tr">
+    <display-name>Akit TV</display-name>
+    <icon src="https://televizyon.com.tr/logos/akit-tv.webp"/>
+  </channel>
+  <channel id="tv42.tr">
+    <display-name>TV42</display-name>
+    <icon src="https://www.tv42haber.com/favicon.ico"/>
+  </channel>
+  <channel id="htspor.tr">
+    <display-name>HT Spor</display-name>
+    <icon src="https://televizyon.com.tr/logos/ht-spor.webp"/>
+  </channel>
+  <channel id="tytturk.tr">
+    <display-name>TYT Türk</display-name>
+    <icon src="https://televizyon.com.tr/logos/tyt-turk.webp"/>
+  </channel>
+  <channel id="astv.tr">
+    <display-name>AS TV</display-name>
+    <icon src="https://televizyon.com.tr/logos/as-tv.webp"/>
+  </channel>
+  <channel id="liderhaber.tr">
+    <display-name>Lider Haber</display-name>
+    <icon src="https://liderhabercomtr.teimg.com/liderhaber-com-tr/uploads/2023/03/canli.jpg"/>
+  </channel>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="kanal24.tr">
+    <title>-</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="kanal24.tr">
+    <title>Moderatör Gece</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="kanal24.tr">
+    <title>An Ve Zaman</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="kanal24.tr">
+    <title>Küresel Oyun</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="kanal24.tr">
+    <title>Günün Manşeti</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="kanal24.tr">
+    <title>Brifing Saati</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="kanal24.tr">
+    <title>Mercek</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228030000 +0300" channel="kanal24.tr">
+    <title>24 Portre</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228030000 +0300" channel="kanal24.tr">
+    <title>Arafta Sorular</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228030000 +0300" channel="kanal24.tr">
+    <title>Bu Ülke</title>
+  </programme>
+  <programme start="20261228032500 +0300" stop="20261228035500 +0300" channel="kanal24.tr">
+    <title>Okur Yazar</title>
+  </programme>
+  <programme start="20261228041500 +0300" stop="20261228044500 +0300" channel="kanal24.tr">
+    <title>An Ve Zaman</title>
+  </programme>
+  <programme start="20261228041500 +0300" stop="20261228044500 +0300" channel="kanal24.tr">
+    <title>Neler Oluyor Hayatta</title>
+  </programme>
+  <programme start="20261228041500 +0300" stop="20261228044500 +0300" channel="kanal24.tr">
+    <title>8. Etap</title>
+  </programme>
+  <programme start="20261228044500 +0300" stop="20261228051500 +0300" channel="kanal24.tr">
+    <title>Masada Ne Var ?</title>
+  </programme>
+  <programme start="20261228044500 +0300" stop="20261228051500 +0300" channel="kanal24.tr">
+    <title>Basın Ekspres</title>
+  </programme>
+  <programme start="20261228044500 +0300" stop="20261228051500 +0300" channel="kanal24.tr">
+    <title>Bu Ülke</title>
+  </programme>
+  <programme start="20261228051500 +0300" stop="20261228054500 +0300" channel="kanal24.tr">
+    <title>Arafta Sorular</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="kanal24.tr">
+    <title>Arafta Sorular</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="kanal24.tr">
+    <title>Masada Ne Var ?</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="kanal24.tr">
+    <title>Basın Ekspres</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="kanal24.tr">
+    <title>Bu Ülke</title>
+  </programme>
+  <programme start="20261228063000 +0300" stop="20261228070000 +0300" channel="kanal24.tr">
+    <title>Arafta Sorular</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="kanal24.tr">
+    <title>Moderatör Sabah</title>
+  </programme>
+  <programme start="20261228081500 +0300" stop="20261228084500 +0300" channel="kanal24.tr">
+    <title>An Ve Zaman</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="kanal24.tr">
+    <title>Analiz Sentez</title>
+  </programme>
+  <programme start="20261228101500 +0300" stop="20261228104500 +0300" channel="kanal24.tr">
+    <title>Moderatör Hafta Sonu</title>
+  </programme>
+  <programme start="20261228105000 +0300" stop="20261228112000 +0300" channel="kanal24.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228113000 +0300" channel="kanal24.tr">
+    <title>Günün Manşeti</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="kanal24.tr">
+    <title>Moderatör</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="kanal24.tr">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261228121500 +0300" stop="20261228124500 +0300" channel="kanal24.tr">
+    <title>8. Etap</title>
+  </programme>
+  <programme start="20261228123500 +0300" stop="20261228130500 +0300" channel="kanal24.tr">
+    <title>Kahve Molası</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="kanal24.tr">
+    <title>Moderatör</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="kanal24.tr">
+    <title>Hafta Sonu Gün Ortası</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="kanal24.tr">
+    <title>Moderatör</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="kanal24.tr">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261228142500 +0300" stop="20261228145500 +0300" channel="kanal24.tr">
+    <title>Okur Yazar</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="kanal24.tr">
+    <title>Moderatör</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="kanal24.tr">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="kanal24.tr">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261228161000 +0300" stop="20261228164000 +0300" channel="kanal24.tr">
+    <title>Neler Oluyor Hayatta</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="kanal24.tr">
+    <title>Moderatör</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="kanal24.tr">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261228172500 +0300" stop="20261228175500 +0300" channel="kanal24.tr">
+    <title>Kırmızı Halı</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="kanal24.tr">
+    <title>Akşam Haberleri</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="kanal24.tr">
+    <title>Hafta Sonu Akşam Haberleri</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="kanal24.tr">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261228191500 +0300" stop="20261228194500 +0300" channel="kanal24.tr">
+    <title>Bu Ülke</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="kanal24.tr">
+    <title>Brifing Saati</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="kanal24.tr">
+    <title>Mercek</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="kanal24.tr">
+    <title>Açık Görüş</title>
+  </programme>
+  <programme start="20261228204500 +0300" stop="20261228211500 +0300" channel="kanal24.tr">
+    <title>Masada Ne Var ?</title>
+  </programme>
+  <programme start="20261228204500 +0300" stop="20261228211500 +0300" channel="kanal24.tr">
+    <title>Basın Ekspres</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="kanal24.tr">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261228211500 +0300" stop="20261228214500 +0300" channel="kanal24.tr">
+    <title>Doğrusu Ne?</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="kanal24.tr">
+    <title>Moderatör Gece</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="kanal24.tr">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261228231500 +0300" stop="20261228234500 +0300" channel="kanal24.tr">
+    <title>An Ve Zaman</title>
+  </programme>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="tv360.tr">
     <title>Yumurcak Veda</title>
   </programme>
@@ -1374,6 +1583,138 @@
   </programme>
   <programme start="20261228224500 +0300" stop="20261228231500 +0300" channel="a2tv.tr">
     <title>Adanalı</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228010000 +0300" channel="akittv.tr">
+    <title>Gece Ajansı</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228070000 +0300" channel="akittv.tr">
+    <title>Gece Ajansı</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228103000 +0300" channel="akittv.tr">
+    <title>Gün Başlıyor</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228120000 +0300" channel="akittv.tr">
+    <title>Manşetlerin Dili</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228130000 +0300" channel="akittv.tr">
+    <title>Öğle Bülteni</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228140000 +0300" channel="akittv.tr">
+    <title>Gün Ortası</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="akittv.tr">
+    <title>Haber Bülteni</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228150000 +0300" channel="akittv.tr">
+    <title>Ekonomi Ajandası</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228160000 +0300" channel="akittv.tr">
+    <title>Haber</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228170000 +0300" channel="akittv.tr">
+    <title>Haber</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="akittv.tr">
+    <title>Akşama Doğru</title>
+  </programme>
+  <programme start="20261228173000 +0300" stop="20261228183000 +0300" channel="akittv.tr">
+    <title>İş ve Ekonomi</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228203000 +0300" channel="akittv.tr">
+    <title>Ana Haber</title>
+  </programme>
+  <programme start="20261228203000 +0300" stop="20261228233000 +0300" channel="akittv.tr">
+    <title>Gündem Analiz</title>
+  </programme>
+  <programme start="20261228233000 +0300" stop="20261229000000 +0300" channel="akittv.tr">
+    <title>Gece Ajansı</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228090000 +0300" channel="astv.tr">
+    <title>Vizyondakiler, Güne Bakan</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228094000 +0300" channel="astv.tr">
+    <title>Haber Turu</title>
+  </programme>
+  <programme start="20261228094000 +0300" stop="20261228100000 +0300" channel="astv.tr">
+    <title>Tarihte Bugun</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228110000 +0300" channel="astv.tr">
+    <title>Günün İçinden</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228114000 +0300" channel="astv.tr">
+    <title>Ekonomi Hattı</title>
+  </programme>
+  <programme start="20261228114000 +0300" stop="20261228115000 +0300" channel="astv.tr">
+    <title>Haftanın Kitabı</title>
+  </programme>
+  <programme start="20261228115000 +0300" stop="20261228120000 +0300" channel="astv.tr">
+    <title>Kültürel Miras</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228125000 +0300" channel="astv.tr">
+    <title>Neler Oluyor Hayatta</title>
+  </programme>
+  <programme start="20261228125000 +0300" stop="20261228130000 +0300" channel="astv.tr">
+    <title>Su Dünyası</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228134500 +0300" channel="astv.tr">
+    <title>13 Haber Bülteni</title>
+  </programme>
+  <programme start="20261228134500 +0300" stop="20261228140000 +0300" channel="astv.tr">
+    <title>Günebakan</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="astv.tr">
+    <title>Sağlık Raporu</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228150000 +0300" channel="astv.tr">
+    <title>Vizyondakiler, Tarihte Bugün</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228154000 +0300" channel="astv.tr">
+    <title>Reel Sektör</title>
+  </programme>
+  <programme start="20261228154000 +0300" stop="20261228160000 +0300" channel="astv.tr">
+    <title>Tropik Destinasyon</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228172000 +0300" channel="astv.tr">
+    <title>Günün Saati</title>
+  </programme>
+  <programme start="20261228172000 +0300" stop="20261228174000 +0300" channel="astv.tr">
+    <title>Tarihte Bugun</title>
+  </programme>
+  <programme start="20261228174000 +0300" stop="20261228180000 +0300" channel="astv.tr">
+    <title>Vizyondakiler</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228181500 +0300" channel="astv.tr">
+    <title>Dünya Gözüyle</title>
+  </programme>
+  <programme start="20261228181500 +0300" stop="20261228183000 +0300" channel="astv.tr">
+    <title>Tatil Rotaları</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228190000 +0300" channel="astv.tr">
+    <title>Dünyanın Zirveleri</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228200000 +0300" channel="astv.tr">
+    <title>Ana Haber</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228204000 +0300" channel="astv.tr">
+    <title>Teknoloji Ve Ötesi</title>
+  </programme>
+  <programme start="20261228204000 +0300" stop="20261228210000 +0300" channel="astv.tr">
+    <title>Haftanın Kitabı</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228220000 +0300" channel="astv.tr">
+    <title>Haber Turu</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228223500 +0300" channel="astv.tr">
+    <title>Sağlık Raporu</title>
+  </programme>
+  <programme start="20261228223500 +0300" stop="20261228230000 +0300" channel="astv.tr">
+    <title>Haftanın Kitabı, Vizyondakiler</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233500 +0300" channel="astv.tr">
+    <title>Haber Turu</title>
+  </programme>
+  <programme start="20261228233500 +0300" stop="20261229000500 +0300" channel="astv.tr">
+    <title>Kültürel Miras</title>
   </programme>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="atv.tr">
     <title>Altı Üstü İstanbul</title>
@@ -3418,6 +3759,342 @@
   <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="halktv.tr">
     <title>Halk Tv</title>
   </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="htspor.tr">
+    <title>Gece Yarısı</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228005500 +0300" channel="htspor.tr">
+    <title>Çevre Kontrolü</title>
+  </programme>
+  <programme start="20261228005500 +0300" stop="20261228012500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="htspor.tr">
+    <title>Nokta Transfer</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228013000 +0300" channel="htspor.tr">
+    <title>Futbol X</title>
+  </programme>
+  <programme start="20261228010000 +0300" stop="20261228020000 +0300" channel="htspor.tr">
+    <title>Dakika 90</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="htspor.tr">
+    <title>Nokta Transfer</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="htspor.tr">
+    <title>Futbol X</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228025500 +0300" channel="htspor.tr">
+    <title>Dakika 90</title>
+  </programme>
+  <programme start="20261228025500 +0300" stop="20261228032500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="htspor.tr">
+    <title>Maç Özet</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="htspor.tr">
+    <title>Altın Set</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228033000 +0300" channel="htspor.tr">
+    <title>Gece Yarısı</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228031500 +0300" channel="htspor.tr">
+    <title>Çevre Kontrolü</title>
+  </programme>
+  <programme start="20261228031500 +0300" stop="20261228032000 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228032000 +0300" stop="20261228035500 +0300" channel="htspor.tr">
+    <title>Oto Yolda</title>
+  </programme>
+  <programme start="20261228035500 +0300" stop="20261228042500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="htspor.tr">
+    <title>Zone Press</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="htspor.tr">
+    <title>Dünyadan Futbol</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228043000 +0300" channel="htspor.tr">
+    <title>Gece Yarısı</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228045000 +0300" channel="htspor.tr">
+    <title>Maç</title>
+  </programme>
+  <programme start="20261228045000 +0300" stop="20261228045500 +0300" channel="htspor.tr">
+    <title>Devre Arası</title>
+  </programme>
+  <programme start="20261228045500 +0300" stop="20261228052500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228053000 +0300" channel="htspor.tr">
+    <title>Gece Yarısı</title>
+  </programme>
+  <programme start="20261228050500 +0300" stop="20261228055500 +0300" channel="htspor.tr">
+    <title>Maç</title>
+  </programme>
+  <programme start="20261228055500 +0300" stop="20261228062500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="htspor.tr">
+    <title>Gece Yarısı</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="htspor.tr">
+    <title>Futbol X</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228065500 +0300" channel="htspor.tr">
+    <title>Maç</title>
+  </programme>
+  <programme start="20261228065500 +0300" stop="20261228070000 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="htspor.tr">
+    <title>Gece Yarısı</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="htspor.tr">
+    <title>Futbol X</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228075500 +0300" channel="htspor.tr">
+    <title>Dakika 90</title>
+  </programme>
+  <programme start="20261228075500 +0300" stop="20261228082500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="htspor.tr">
+    <title>Başlama Vuruşu</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228085500 +0300" channel="htspor.tr">
+    <title>Dakika 90</title>
+  </programme>
+  <programme start="20261228085500 +0300" stop="20261228090000 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="htspor.tr">
+    <title>Başlama Vuruşu</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228095500 +0300" channel="htspor.tr">
+    <title>HT Spor Hafta Sonu</title>
+  </programme>
+  <programme start="20261228095500 +0300" stop="20261228102500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="htspor.tr">
+    <title>Altın Set</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="htspor.tr">
+    <title>HT Basketbol</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="htspor.tr">
+    <title>Oto Spor</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228105500 +0300" channel="htspor.tr">
+    <title>HT Spor Hafta Sonu</title>
+  </programme>
+  <programme start="20261228105500 +0300" stop="20261228112500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228113000 +0300" channel="htspor.tr">
+    <title>HT Spor Gündem</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228115500 +0300" channel="htspor.tr">
+    <title>HT Spor Hafta Sonu</title>
+  </programme>
+  <programme start="20261228115500 +0300" stop="20261228120000 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="htspor.tr">
+    <title>HT Spor Gündem</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228122500 +0300" channel="htspor.tr">
+    <title>Dünyadan Futbol</title>
+  </programme>
+  <programme start="20261228122500 +0300" stop="20261228125500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228123000 +0300" stop="20261228130000 +0300" channel="htspor.tr">
+    <title>Kürsü</title>
+  </programme>
+  <programme start="20261228125500 +0300" stop="20261228132500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="htspor.tr">
+    <title>Bakış Açısı</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228135500 +0300" channel="htspor.tr">
+    <title>Spor Meddahı</title>
+  </programme>
+  <programme start="20261228135500 +0300" stop="20261228140000 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="htspor.tr">
+    <title>Bakış Açısı</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228142000 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228142000 +0300" stop="20261228142500 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228142500 +0300" stop="20261228145500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228150000 +0300" channel="htspor.tr">
+    <title>Maç Özet</title>
+  </programme>
+  <programme start="20261228143000 +0300" stop="20261228150000 +0300" channel="htspor.tr">
+    <title>Maç</title>
+  </programme>
+  <programme start="20261228145000 +0300" stop="20261228145500 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228145500 +0300" stop="20261228152500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="htspor.tr">
+    <title>Satır Arası</title>
+  </programme>
+  <programme start="20261228150500 +0300" stop="20261228152500 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228152500 +0300" stop="20261228155500 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228155500 +0300" stop="20261228160000 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="htspor.tr">
+    <title>Satır Arası</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228162500 +0300" channel="htspor.tr">
+    <title>Canlı Yayın</title>
+  </programme>
+  <programme start="20261228162500 +0300" stop="20261228163000 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228165000 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228165000 +0300" stop="20261228165500 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228165500 +0300" stop="20261228172500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="htspor.tr">
+    <title>Dünyadan Futbol</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228172000 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228172000 +0300" stop="20261228172500 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228172500 +0300" stop="20261228173500 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228173500 +0300" stop="20261228175000 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228175000 +0300" stop="20261228175500 +0300" channel="htspor.tr">
+    <title>Devre Arası</title>
+  </programme>
+  <programme start="20261228175500 +0300" stop="20261228182500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228175500 +0300" stop="20261228180000 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="htspor.tr">
+    <title>Galatasaray ÇF-Fenerbahçe T.</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228180500 +0300" channel="htspor.tr">
+    <title>Ana Haber Bülteni</title>
+  </programme>
+  <programme start="20261228180500 +0300" stop="20261228182500 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228182500 +0300" stop="20261228183000 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228190000 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228183000 +0300" stop="20261228185500 +0300" channel="htspor.tr">
+    <title>Maç</title>
+  </programme>
+  <programme start="20261228185500 +0300" stop="20261228192500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="htspor.tr">
+    <title>Ana Haber Bülteni</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228192500 +0300" channel="htspor.tr">
+    <title>HT Skor</title>
+  </programme>
+  <programme start="20261228192500 +0300" stop="20261228195000 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228195000 +0300" stop="20261228202000 +0300" channel="htspor.tr">
+    <title>Devre Arası</title>
+  </programme>
+  <programme start="20261228195500 +0300" stop="20261228202500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="htspor.tr">
+    <title>Nokta Transfer</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228200500 +0300" channel="htspor.tr">
+    <title>Futbol X</title>
+  </programme>
+  <programme start="20261228200500 +0300" stop="20261228203500 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228200500 +0300" stop="20261228203000 +0300" channel="htspor.tr">
+    <title>HT Skor</title>
+  </programme>
+  <programme start="20261228203000 +0300" stop="20261228205500 +0300" channel="htspor.tr">
+    <title>Basketbol</title>
+  </programme>
+  <programme start="20261228205500 +0300" stop="20261228212500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="htspor.tr">
+    <title>Futbol X</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228213000 +0300" channel="htspor.tr">
+    <title>Nokta Transfer</title>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261228215000 +0300" channel="htspor.tr">
+    <title>Maç</title>
+  </programme>
+  <programme start="20261228215000 +0300" stop="20261228215500 +0300" channel="htspor.tr">
+    <title>Devre Arası</title>
+  </programme>
+  <programme start="20261228215500 +0300" stop="20261228222500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228223000 +0300" channel="htspor.tr">
+    <title>Gece Yarısı</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228220500 +0300" channel="htspor.tr">
+    <title>Nokta Transfer</title>
+  </programme>
+  <programme start="20261228220500 +0300" stop="20261228225500 +0300" channel="htspor.tr">
+    <title>Maç</title>
+  </programme>
+  <programme start="20261228225500 +0300" stop="20261228232500 +0300" channel="htspor.tr">
+    <title>Hava Durumu</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="htspor.tr">
+    <title>Gece Yarısı</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="htspor.tr">
+    <title>Dakika 90</title>
+  </programme>
   <programme start="20261228004500 +0300" stop="20261228011500 +0300" channel="kanal7.tr">
     <title>Esaret</title>
   </programme>
@@ -5112,6 +5789,60 @@
   </programme>
   <programme start="20261228234500 +0300" stop="20261229001500 +0300" channel="showtv.tr">
     <title>Gece Hattı</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="showmax.tr">
+    <title>Dila Hanım</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="showmax.tr">
+    <title>Benim İçin Üzülme</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="showmax.tr">
+    <title>Yılanların Öcü</title>
+  </programme>
+  <programme start="20261228041500 +0300" stop="20261228044500 +0300" channel="showmax.tr">
+    <title>Kuzey Yıldızı İlk Aşk</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="showmax.tr">
+    <title>Gelin Evi</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="showmax.tr">
+    <title>Arıza</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228093000 +0300" channel="showmax.tr">
+    <title>Arıza</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228110000 +0300" channel="showmax.tr">
+    <title>Mayıs Kraliçesi</title>
+  </programme>
+  <programme start="20261228113000 +0300" stop="20261228120000 +0300" channel="showmax.tr">
+    <title>Yılanların Öcü</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228140000 +0300" channel="showmax.tr">
+    <title>Benim İçin Üzülme</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="showmax.tr">
+    <title>Dila Hanım</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="showmax.tr">
+    <title>Benim İçin Üzülme</title>
+  </programme>
+  <programme start="20261228161500 +0300" stop="20261228164500 +0300" channel="showmax.tr">
+    <title>Kuzey Yıldızı İlk Aşk</title>
+  </programme>
+  <programme start="20261228163000 +0300" stop="20261228170000 +0300" channel="showmax.tr">
+    <title>Kuzey Yıldızı İlk Aşk</title>
+  </programme>
+  <programme start="20261228194500 +0300" stop="20261228201500 +0300" channel="showmax.tr">
+    <title>Arıza</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="showmax.tr">
+    <title>Mayıs Kraliçesi</title>
+  </programme>
+  <programme start="20261228231500 +0300" stop="20261228234500 +0300" channel="showmax.tr">
+    <title>Dila Hanım</title>
+  </programme>
+  <programme start="20261228231500 +0300" stop="20261228234500 +0300" channel="showmax.tr">
+    <title>Benim İçin Üzülme</title>
   </programme>
   <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="sifirtv.tr">
     <title>Spor Sabahı</title>
@@ -11620,6 +12351,186 @@
   <programme start="20261228234500 +0300" stop="20261229001500 +0300" channel="tv4.tr">
     <title>Yumurcağın Tatlı Rüyaları</title>
   </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="tv42.tr">
+    <title>Gece Haberleri</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228012300 +0300" channel="tv42.tr">
+    <title>-</title>
+  </programme>
+  <programme start="20261228012300 +0300" stop="20261228015300 +0300" channel="tv42.tr">
+    <title>Vefa Tribünü</title>
+  </programme>
+  <programme start="20261228012300 +0300" stop="20261228015300 +0300" channel="tv42.tr">
+    <title>Heybede Ne Varsa</title>
+  </programme>
+  <programme start="20261228012300 +0300" stop="20261228020100 +0300" channel="tv42.tr">
+    <title>Konya Okulu</title>
+  </programme>
+  <programme start="20261228020100 +0300" stop="20261228021000 +0300" channel="tv42.tr">
+    <title>Tarım</title>
+  </programme>
+  <programme start="20261228021000 +0300" stop="20261228023200 +0300" channel="tv42.tr">
+    <title>Gizemin İzinde</title>
+  </programme>
+  <programme start="20261228023200 +0300" stop="20261228024600 +0300" channel="tv42.tr">
+    <title>Aile Ve Yaşam</title>
+  </programme>
+  <programme start="20261228024600 +0300" stop="20261228025300 +0300" channel="tv42.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261228025300 +0300" stop="20261228031500 +0300" channel="tv42.tr">
+    <title>Tarım</title>
+  </programme>
+  <programme start="20261228031500 +0300" stop="20261228034000 +0300" channel="tv42.tr">
+    <title>Asr-ı Saadet Dersleri</title>
+  </programme>
+  <programme start="20261228034000 +0300" stop="20261228034300 +0300" channel="tv42.tr">
+    <title>Sohbet Saati</title>
+  </programme>
+  <programme start="20261228034300 +0300" stop="20261228035400 +0300" channel="tv42.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261228035400 +0300" stop="20261228040500 +0300" channel="tv42.tr">
+    <title>Konya Okulu</title>
+  </programme>
+  <programme start="20261228040500 +0300" stop="20261228041300 +0300" channel="tv42.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261228041300 +0300" stop="20261228043000 +0300" channel="tv42.tr">
+    <title>Sohbet Saati</title>
+  </programme>
+  <programme start="20261228043000 +0300" stop="20261228045600 +0300" channel="tv42.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261228045600 +0300" stop="20261228051400 +0300" channel="tv42.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261228051400 +0300" stop="20261228053000 +0300" channel="tv42.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261228053000 +0300" stop="20261228060000 +0300" channel="tv42.tr">
+    <title>Hatim</title>
+  </programme>
+  <programme start="20261228060300 +0300" stop="20261228061000 +0300" channel="tv42.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261228061000 +0300" stop="20261228061100 +0300" channel="tv42.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261228061100 +0300" stop="20261228064700 +0300" channel="tv42.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261228064700 +0300" stop="20261228065200 +0300" channel="tv42.tr">
+    <title>Çizgi Film</title>
+  </programme>
+  <programme start="20261228065200 +0300" stop="20261228071500 +0300" channel="tv42.tr">
+    <title>Çizgi Film</title>
+  </programme>
+  <programme start="20261228071500 +0300" stop="20261228074500 +0300" channel="tv42.tr">
+    <title>Çizgi Film</title>
+  </programme>
+  <programme start="20261228074500 +0300" stop="20261228083000 +0300" channel="tv42.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261228083000 +0300" stop="20261228090000 +0300" channel="tv42.tr">
+    <title>Bu Sabah</title>
+  </programme>
+  <programme start="20261228083000 +0300" stop="20261228091000 +0300" channel="tv42.tr">
+    <title>Sabah Haberleri</title>
+  </programme>
+  <programme start="20261228091000 +0300" stop="20261228095000 +0300" channel="tv42.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261228095000 +0300" stop="20261228095200 +0300" channel="tv42.tr">
+    <title>Konya Okulu</title>
+  </programme>
+  <programme start="20261228095200 +0300" stop="20261228095400 +0300" channel="tv42.tr">
+    <title>Konya Okulu</title>
+  </programme>
+  <programme start="20261228095400 +0300" stop="20261228110000 +0300" channel="tv42.tr">
+    <title>Konya Okulu</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228113000 +0300" channel="tv42.tr">
+    <title>Tarım</title>
+  </programme>
+  <programme start="20261228110000 +0300" stop="20261228115100 +0300" channel="tv42.tr">
+    <title>Heybede Ne Varsa</title>
+  </programme>
+  <programme start="20261228115100 +0300" stop="20261228115200 +0300" channel="tv42.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261228115200 +0300" stop="20261228130000 +0300" channel="tv42.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="tv42.tr">
+    <title>Haber</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228140000 +0300" channel="tv42.tr">
+    <title>Zaman Ve Zemin</title>
+  </programme>
+  <programme start="20261228133000 +0300" stop="20261228140000 +0300" channel="tv42.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="tv42.tr">
+    <title>Haber</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228160000 +0300" channel="tv42.tr">
+    <title>Heybede Ne Varsa</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228160000 +0300" channel="tv42.tr">
+    <title>Zaman Ve Zemin</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228160000 +0300" channel="tv42.tr">
+    <title>Rumeysa Zügül İle Turkuaz</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228170000 +0300" channel="tv42.tr">
+    <title>Gıdamıza Bakalım</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="tv42.tr">
+    <title>Haber 17</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228171000 +0300" channel="tv42.tr">
+    <title>Şimdi Tam Zamanı</title>
+  </programme>
+  <programme start="20261228171000 +0300" stop="20261228174000 +0300" channel="tv42.tr">
+    <title>Tarım</title>
+  </programme>
+  <programme start="20261228175500 +0300" stop="20261228190000 +0300" channel="tv42.tr">
+    <title>Vefa Tribünü</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228193000 +0300" channel="tv42.tr">
+    <title>Kerem İşkan İle Ana Haber</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228203000 +0300" channel="tv42.tr">
+    <title>Ana Haber</title>
+  </programme>
+  <programme start="20261228203000 +0300" stop="20261228204000 +0300" channel="tv42.tr">
+    <title>Yurtlarımız Toylarımız</title>
+  </programme>
+  <programme start="20261228204000 +0300" stop="20261228211000 +0300" channel="tv42.tr">
+    <title>Spor Programı</title>
+  </programme>
+  <programme start="20261228204000 +0300" stop="20261228204500 +0300" channel="tv42.tr">
+    <title>Heybede Ne Varsa</title>
+  </programme>
+  <programme start="20261228204500 +0300" stop="20261228214400 +0300" channel="tv42.tr">
+    <title>Yaşar Toy İle Şehir Meclisi</title>
+  </programme>
+  <programme start="20261228214400 +0300" stop="20261228214500 +0300" channel="tv42.tr">
+    <title>Zaman Ve Zemin</title>
+  </programme>
+  <programme start="20261228214500 +0300" stop="20261228220000 +0300" channel="tv42.tr">
+    <title>Ahmet Uçar İle Nağmeler</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228222700 +0300" channel="tv42.tr">
+    <title>Bizim Mahalle</title>
+  </programme>
+  <programme start="20261228222700 +0300" stop="20261228230900 +0300" channel="tv42.tr">
+    <title>Tarım</title>
+  </programme>
+  <programme start="20261228230900 +0300" stop="20261228233900 +0300" channel="tv42.tr">
+    <title>Belgesel</title>
+  </programme>
   <programme start="20261228000000 +0300" stop="20261228001500 +0300" channel="tv8.tr">
     <title>MasterChef Türkiye</title>
   </programme>
@@ -11724,6 +12635,201 @@
   </programme>
   <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="tv8bucuk.tr">
     <title>Kırmızı Oda</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="tytturk.tr">
+    <title>TYT Türk Hafta Sonu Ana Haber</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="tytturk.tr">
+    <title>Gündeme Bakış</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="tytturk.tr">
+    <title>-</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="tytturk.tr">
+    <title>Memleketin Nabzı</title>
+  </programme>
+  <programme start="20261228000000 +0300" stop="20261228013000 +0300" channel="tytturk.tr">
+    <title>Yabancı Sinema</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228020000 +0300" channel="tytturk.tr">
+    <title>Birlikte Söyleyelim</title>
+  </programme>
+  <programme start="20261228013000 +0300" stop="20261228014500 +0300" channel="tytturk.tr">
+    <title>Günün Özeti</title>
+  </programme>
+  <programme start="20261228014500 +0300" stop="20261228020000 +0300" channel="tytturk.tr">
+    <title>Dolgu Programlar</title>
+  </programme>
+  <programme start="20261228020000 +0300" stop="20261228023000 +0300" channel="tytturk.tr">
+    <title>TYT Sağlık</title>
+  </programme>
+  <programme start="20261228023000 +0300" stop="20261228030000 +0300" channel="tytturk.tr">
+    <title>Ecem Sultan Özcan ile TYT Türk Ana Haber</title>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228031500 +0300" channel="tytturk.tr">
+    <title>TYT Psikoloji</title>
+  </programme>
+  <programme start="20261228031500 +0300" stop="20261228034500 +0300" channel="tytturk.tr">
+    <title>TYT Türk Ana Haber</title>
+  </programme>
+  <programme start="20261228031500 +0300" stop="20261228033000 +0300" channel="tytturk.tr">
+    <title>Spor Bülteni</title>
+  </programme>
+  <programme start="20261228033000 +0300" stop="20261228040000 +0300" channel="tytturk.tr">
+    <title>Şampiyon Mutfakta</title>
+  </programme>
+  <programme start="20261228040000 +0300" stop="20261228041500 +0300" channel="tytturk.tr">
+    <title>Şampiyon Mutfakta</title>
+  </programme>
+  <programme start="20261228041500 +0300" stop="20261228044500 +0300" channel="tytturk.tr">
+    <title>Türk Filmi</title>
+  </programme>
+  <programme start="20261228044500 +0300" stop="20261228050000 +0300" channel="tytturk.tr">
+    <title>TYT Sanat</title>
+  </programme>
+  <programme start="20261228050000 +0300" stop="20261228054500 +0300" channel="tytturk.tr">
+    <title>Ebru Akel İle Türkiye Çiçek Açıyor</title>
+  </programme>
+  <programme start="20261228054500 +0300" stop="20261228060000 +0300" channel="tytturk.tr">
+    <title>Dolgu Programlar</title>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228063000 +0300" channel="tytturk.tr">
+    <title>Ebru Akel İle Türkiye Çiçek Açıyor</title>
+  </programme>
+  <programme start="20261228070000 +0300" stop="20261228073000 +0300" channel="tytturk.tr">
+    <title>TYT Sanat</title>
+  </programme>
+  <programme start="20261228073000 +0300" stop="20261228080000 +0300" channel="tytturk.tr">
+    <title>Gizem Gündoğdu İle Sabah Haberleri</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228083000 +0300" channel="tytturk.tr">
+    <title>Sabah Haberleri</title>
+  </programme>
+  <programme start="20261228080000 +0300" stop="20261228090000 +0300" channel="tytturk.tr">
+    <title>Çizgi Film</title>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228100000 +0300" channel="tytturk.tr">
+    <title>Balçiçek İlter İle Sormazsam Olmaz</title>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228103000 +0300" channel="tytturk.tr">
+    <title>TYT Türk Ekonomi</title>
+  </programme>
+  <programme start="20261228103000 +0300" stop="20261228110000 +0300" channel="tytturk.tr">
+    <title>Ebru Akel İle Türkiye Çiçek Açıyor</title>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228123000 +0300" channel="tytturk.tr">
+    <title>Yaşam Alanı</title>
+  </programme>
+  <programme start="20261228123000 +0300" stop="20261228130000 +0300" channel="tytturk.tr">
+    <title>Dolgu Programlar</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="tytturk.tr">
+    <title>Gün İçi</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228133000 +0300" channel="tytturk.tr">
+    <title>Gün İçi Haber Bülteni</title>
+  </programme>
+  <programme start="20261228130000 +0300" stop="20261228134500 +0300" channel="tytturk.tr">
+    <title>Dijital Vatan</title>
+  </programme>
+  <programme start="20261228134500 +0300" stop="20261228141500 +0300" channel="tytturk.tr">
+    <title>Dolgu Programlar</title>
+  </programme>
+  <programme start="20261228134500 +0300" stop="20261228140000 +0300" channel="tytturk.tr">
+    <title>Emret Komutanım</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228143000 +0300" channel="tytturk.tr">
+    <title>Gün İçi</title>
+  </programme>
+  <programme start="20261228140000 +0300" stop="20261228144500 +0300" channel="tytturk.tr">
+    <title>Gün İçi Haber Bülteni</title>
+  </programme>
+  <programme start="20261228144500 +0300" stop="20261228151500 +0300" channel="tytturk.tr">
+    <title>Dolgu Programlar</title>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228153000 +0300" channel="tytturk.tr">
+    <title>Şampiyon Mutfakta</title>
+  </programme>
+  <programme start="20261228153000 +0300" stop="20261228160000 +0300" channel="tytturk.tr">
+    <title>Milli Manevi Değerler</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="tytturk.tr">
+    <title>Gün İçi</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228163000 +0300" channel="tytturk.tr">
+    <title>Gün İçi Haber Bülteni</title>
+  </programme>
+  <programme start="20261228160000 +0300" stop="20261228164500 +0300" channel="tytturk.tr">
+    <title>TYT Psikoloji</title>
+  </programme>
+  <programme start="20261228164500 +0300" stop="20261228171500 +0300" channel="tytturk.tr">
+    <title>Dolgu Programlar</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="tytturk.tr">
+    <title>Gün İçi</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228173000 +0300" channel="tytturk.tr">
+    <title>Gün İçi Haber Bülteni</title>
+  </programme>
+  <programme start="20261228170000 +0300" stop="20261228174500 +0300" channel="tytturk.tr">
+    <title>Şampiyon Mutfakta</title>
+  </programme>
+  <programme start="20261228174500 +0300" stop="20261228181500 +0300" channel="tytturk.tr">
+    <title>Dolgu Programlar</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="tytturk.tr">
+    <title>Bengi Su Soylu İle TYT Türk Ana Haber</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228183000 +0300" channel="tytturk.tr">
+    <title>TYT Türk Ana Haber</title>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228190000 +0300" channel="tytturk.tr">
+    <title>İnsanlar &amp; Mekanlar</title>
+  </programme>
+  <programme start="20261228190000 +0300" stop="20261228194000 +0300" channel="tytturk.tr">
+    <title>Meltem Gürsoy ile TYT Hafta Sonu Ana Haber</title>
+  </programme>
+  <programme start="20261228194000 +0300" stop="20261228194500 +0300" channel="tytturk.tr">
+    <title>Spor Bülteni</title>
+  </programme>
+  <programme start="20261228194500 +0300" stop="20261228195000 +0300" channel="tytturk.tr">
+    <title>Spor Bülteni</title>
+  </programme>
+  <programme start="20261228195000 +0300" stop="20261228200000 +0300" channel="tytturk.tr">
+    <title>Dolgu Programlar</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="tytturk.tr">
+    <title>Gündeme Bakış</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228203000 +0300" channel="tytturk.tr">
+    <title>Dolgu Programlar</title>
+  </programme>
+  <programme start="20261228200000 +0300" stop="20261228201500 +0300" channel="tytturk.tr">
+    <title>Bir Demet Hafta Sonu</title>
+  </programme>
+  <programme start="20261228201500 +0300" stop="20261228213000 +0300" channel="tytturk.tr">
+    <title>Memleketin Nabzı</title>
+  </programme>
+  <programme start="20261228213000 +0300" stop="20261228220000 +0300" channel="tytturk.tr">
+    <title>Yavuz Bingöl Ve Ahmet Şafak ile Birlikte Söyleyelim</title>
+  </programme>
+  <programme start="20261228220000 +0300" stop="20261228221500 +0300" channel="tytturk.tr">
+    <title>Dolgu Programlar</title>
+  </programme>
+  <programme start="20261228221500 +0300" stop="20261228223000 +0300" channel="tytturk.tr">
+    <title>Memleketin Nabzı</title>
+  </programme>
+  <programme start="20261228223000 +0300" stop="20261228230000 +0300" channel="tytturk.tr">
+    <title>Kral Analiz</title>
+  </programme>
+  <programme start="20261228230000 +0300" stop="20261228233000 +0300" channel="tytturk.tr">
+    <title>Yabancı Sinema</title>
+  </programme>
+  <programme start="20261228233000 +0300" stop="20261228234500 +0300" channel="tytturk.tr">
+    <title>Dolgu Programlar</title>
+  </programme>
+  <programme start="20261228234500 +0300" stop="20261229001500 +0300" channel="tytturk.tr">
+    <title>Gündeme Bakış</title>
   </programme>
   <programme start="20261228000000 +0300" stop="20261228003000 +0300" channel="ulketv.tr">
     <title>Ülkede Bu Gece</title>

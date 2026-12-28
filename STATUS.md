@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 28 December 2026 23:28 (+0300)
+**Son güncelleme:** 28 December 2026 23:51 (+0300)
 
 ⚠️ **Hata Veren Kanallar**
 
@@ -12,10 +12,10 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 71 |
-| Çalışan stream | 70/71 |
-| EPG'li kanal | 59/71 (%83) |
-| Toplam program | 3897 |
+| Toplam kanal | 79 |
+| Çalışan stream | 78/79 |
+| EPG'li kanal | 66/79 (%84) |
+| Toplam program | 4255 |
 | EPG tarihi | 2026-12-28 (yeniden çekildi) |
 
 ## Kanallar
@@ -93,11 +93,19 @@
 | BiKanal | `` | 720p | ✅ | ✅ EPG |
 | Sıfır TV | `` | 720p | ✅ | ✅ EPG |
 | Türkmeneli TV | `` | 1080p | ✅ | ✅ EPG |
+| 24 TV | `` | 1080p | ✅ | ✅ EPG |
+| ShowMax TV | `` | 1080p | ✅ | ✅ EPG |
+| Akit TV | `` | 720p | ✅ | ✅ EPG |
+| TV42 | `` | 480p | ✅ | ✅ EPG |
+| HT Spor | `` | 1080p | ✅ | ✅ EPG |
+| TYT Türk | `` | 720p | ✅ | ✅ EPG |
+| AS TV | `` | 1080p | ✅ | ✅ EPG |
+| Lider Haber | `` | 720p | ✅ | ❌ EPG yok |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (3897 program, 59 kanal)
+- **EPG dosyası:** `epg.xml` (4255 program, 66 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-28 23:28*
+*Otomatik oluşturulmuştur — 2026-12-28 23:51*

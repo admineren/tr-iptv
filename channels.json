@@ -684,6 +684,85 @@
       "stream_url": "https://stream-135962.castr.net/5ff366a512987e2c0a3dabfe/live_c0fe2ca0d9bf11f18685530ed38e3843/index.m3u8",
       "subdomain": "",
       "epg_slug": "turkmeneli-tv"
+    },
+    {
+      "id": "kanal24.tr",
+      "name": "24 TV",
+      "slug": "kanal24",
+      "tvg_logo": "https://televizyon.com.tr/logos/24-tv.webp",
+      "group": "Haber",
+      "stream_url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
+      "subdomain": "",
+      "epg_slug": "24-tv"
+    },
+    {
+      "id": "showmax.tr",
+      "name": "ShowMax TV",
+      "slug": "showmax",
+      "tvg_logo": "https://www.showmax.com.tr/assets/dist/images/base/logo.svg",
+      "group": "Ulusal",
+      "stream_url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8",
+      "subdomain": "",
+      "epg_slug": "showmax"
+    },
+    {
+      "id": "akittv.tr",
+      "name": "Akit TV",
+      "slug": "akittv",
+      "tvg_logo": "https://televizyon.com.tr/logos/akit-tv.webp",
+      "group": "Haber",
+      "stream_url": "https://www.youtube.com/watch?v=N3b7VDAp5dc",
+      "subdomain": "",
+      "epg_slug": "akit-tv"
+    },
+    {
+      "id": "tv42.tr",
+      "name": "TV42",
+      "slug": "tv42",
+      "tvg_logo": "https://www.tv42haber.com/favicon.ico",
+      "group": "Haber",
+      "stream_url": "https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8",
+      "subdomain": "",
+      "epg_slug": "tv42"
+    },
+    {
+      "id": "htspor.tr",
+      "name": "HT Spor",
+      "slug": "htspor",
+      "tvg_logo": "https://televizyon.com.tr/logos/ht-spor.webp",
+      "group": "Spor",
+      "stream_url": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web",
+      "subdomain": "",
+      "epg_slug": "ht-spor"
+    },
+    {
+      "id": "tytturk.tr",
+      "name": "TYT Türk",
+      "slug": "tytturk",
+      "tvg_logo": "https://televizyon.com.tr/logos/tyt-turk.webp",
+      "group": "Haber",
+      "stream_url": "https://www.youtube.com/watch?v=5qap5aO4i9A",
+      "subdomain": "",
+      "epg_slug": "tyt-turk"
+    },
+    {
+      "id": "astv.tr",
+      "name": "AS TV",
+      "slug": "astv",
+      "tvg_logo": "https://televizyon.com.tr/logos/as-tv.webp",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8",
+      "subdomain": "",
+      "epg_slug": "as-tv"
+    },
+    {
+      "id": "liderhaber.tr",
+      "name": "Lider Haber",
+      "slug": "liderhaber",
+      "tvg_logo": "https://liderhabercomtr.teimg.com/liderhaber-com-tr/uploads/2023/03/canli.jpg",
+      "group": "Haber",
+      "stream_url": "https://www.youtube.com/watch?v=j1ta570lfGo",
+      "subdomain": ""
     }
   ]
 }
