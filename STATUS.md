@@ -1,10 +1,8 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 29 December 2026 01:24 (+0300)
+**Son güncelleme:** 29 December 2026 01:35 (+0300)
 
-⚠️ **Hata Veren Kanallar**
-
-- **Tele 1**: `HTTP 404`
+✅ **Tüm kanallar aktif**
 
 ---
 
@@ -13,7 +11,7 @@
 | Metrik | Değer |
 |---|---|
 | Toplam kanal | 94 |
-| Çalışan stream | 93/94 |
+| Çalışan stream | 94/94 |
 | EPG'li kanal | 74/94 (%79) |
 | Toplam program | 3994 |
 | EPG tarihi | 2026-12-29 (yeniden çekildi) |
@@ -78,7 +76,7 @@
 | Halk TV | `` | 1080p | ✅ | ✅ EPG |
 | KRT | `` | 1080p | ✅ | ✅ EPG |
 | TV100 | `` | 1080p | ✅ | ✅ EPG |
-| Tele 1 | `` | HATA | ❌ | ✅ EPG |
+| Tele 1 | `` | 720p | ✅ | ✅ EPG |
 | Ülke TV | `` | 1080p | ✅ | ✅ EPG |
 | TGRT Haber | `` | 1080p | ✅ | ✅ EPG |
 | Haber Global | `` | 1080p | ✅ | ✅ EPG |
@@ -123,4 +121,4 @@
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-29 01:24*
+*Otomatik oluşturulmuştur — 2026-12-29 01:35*
