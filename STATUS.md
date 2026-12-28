@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 29 December 2026 01:09 (+0300)
+**Son güncelleme:** 29 December 2026 01:24 (+0300)
 
 ⚠️ **Hata Veren Kanallar**
 
@@ -123,4 +123,4 @@
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-29 01:09*
+*Otomatik oluşturulmuştur — 2026-12-29 01:24*
