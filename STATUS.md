@@ -1,8 +1,10 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 29 December 2026 00:44 (+0300)
+**Son güncelleme:** 29 December 2026 01:09 (+0300)
 
-✅ **Tüm kanallar aktif**
+⚠️ **Hata Veren Kanallar**
+
+- **Tele 1**: `HTTP 404`
 
 ---
 
@@ -10,10 +12,10 @@
 
 | Metrik | Değer |
 |---|---|
-| Toplam kanal | 85 |
-| Çalışan stream | 85/85 |
-| EPG'li kanal | 70/85 (%82) |
-| Toplam program | 3836 |
+| Toplam kanal | 94 |
+| Çalışan stream | 93/94 |
+| EPG'li kanal | 74/94 (%79) |
+| Toplam program | 3994 |
 | EPG tarihi | 2026-12-29 (yeniden çekildi) |
 
 ## Kanallar
@@ -76,7 +78,7 @@
 | Halk TV | `` | 1080p | ✅ | ✅ EPG |
 | KRT | `` | 1080p | ✅ | ✅ EPG |
 | TV100 | `` | 1080p | ✅ | ✅ EPG |
-| Tele 1 | `` | 720p | ✅ | ✅ EPG |
+| Tele 1 | `` | HATA | ❌ | ✅ EPG |
 | Ülke TV | `` | 1080p | ✅ | ✅ EPG |
 | TGRT Haber | `` | 1080p | ✅ | ✅ EPG |
 | Haber Global | `` | 1080p | ✅ | ✅ EPG |
@@ -105,11 +107,20 @@
 | Yaban TV | `` | 720p | ✅ | ✅ EPG |
 | Flash Haber | `` | 1080p | ✅ | ✅ EPG |
 | On6 TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Kanal V | `` | 720p | ✅ | ❌ EPG yok |
+| BRT 1 | `` | 1080p | ✅ | ✅ EPG |
+| BRT 2 | `` | 1080p | ✅ | ✅ EPG |
+| Ada TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Kıbrıs Genç TV | `` | 1080p | ✅ | ✅ EPG |
+| Kanal T | `` | 1080p | ✅ | ✅ EPG |
+| Kıbrıs TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Sim TV | `` | 1080p | ✅ | ❌ EPG yok |
+| TV 2020 | `` | 1080p | ✅ | ❌ EPG yok |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (3836 program, 70 kanal)
+- **EPG dosyası:** `epg.xml` (3994 program, 74 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-29 00:44*
+*Otomatik oluşturulmuştur — 2026-12-29 01:09*

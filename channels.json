@@ -824,6 +824,93 @@
       "stream_url": "https://www.youtube.com/watch?v=PNSlvF_8pRs",
       "subdomain": "",
       "epg_slug": "on6-tv"
+    },
+    {
+      "id": "kanalv.tr",
+      "name": "Kanal V",
+      "slug": "kanalv",
+      "tvg_logo": "https://televizyon.com.tr/logos/kanal-v.webp",
+      "group": "Ulusal",
+      "stream_url": "https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8",
+      "subdomain": "",
+      "epg_slug": "kanal-v"
+    },
+    {
+      "id": "brt1.tr",
+      "name": "BRT 1",
+      "slug": "brt1",
+      "tvg_logo": "https://televizyon.com.tr/logos/brt-1.webp",
+      "group": "Ulusal",
+      "stream_url": "https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "brt-1"
+    },
+    {
+      "id": "brt2.tr",
+      "name": "BRT 2",
+      "slug": "brt2",
+      "tvg_logo": "https://televizyon.com.tr/logos/brt-2.webp",
+      "group": "Ulusal",
+      "stream_url": "https://edge.kuzeykibrissmart.tv/brt2hd/bant1/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "brt-2"
+    },
+    {
+      "id": "adatv.tr",
+      "name": "Ada TV",
+      "slug": "adatv",
+      "tvg_logo": "https://televizyon.com.tr/logos/tv4.webp",
+      "group": "Ulusal",
+      "stream_url": "https://edge.kuzeykibrissmart.tv/adatv/bant1/chunks.m3u8",
+      "subdomain": ""
+    },
+    {
+      "id": "kibrisgenctv.tr",
+      "name": "Kıbrıs Genç TV",
+      "slug": "kibrisgenctv",
+      "tvg_logo": "https://televizyon.com.tr/logos/tv4.webp",
+      "group": "Ulusal",
+      "stream_url": "https://edge.kuzeykibrissmart.tv/kibrisgenctv/bant1/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "kibris-genc-tv"
+    },
+    {
+      "id": "kanalt.tr",
+      "name": "Kanal T",
+      "slug": "kanalt",
+      "tvg_logo": "https://televizyon.com.tr/logos/kanal-t.webp",
+      "group": "Ulusal",
+      "stream_url": "https://edge.kuzeykibrissmart.tv/kanalt/bant1/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "kanal-t"
+    },
+    {
+      "id": "kibristv.tr",
+      "name": "Kıbrıs TV",
+      "slug": "kibristv",
+      "tvg_logo": "https://televizyon.com.tr/logos/tv4.webp",
+      "group": "Ulusal",
+      "stream_url": "https://edge.kuzeykibrissmart.tv/kibristv/bant1/chunks.m3u8",
+      "subdomain": ""
+    },
+    {
+      "id": "simtv.tr",
+      "name": "Sim TV",
+      "slug": "simtv",
+      "tvg_logo": "https://televizyon.com.tr/logos/tv4.webp",
+      "group": "Ulusal",
+      "stream_url": "https://edge.kuzeykibrissmart.tv/simtv/bant1/chunks.m3u8",
+      "subdomain": ""
+    },
+    {
+      "id": "tv2020.tr",
+      "name": "TV 2020",
+      "slug": "tv2020",
+      "tvg_logo": "https://televizyon.com.tr/logos/tv4.webp",
+      "group": "Ulusal",
+      "stream_url": "https://edge.kuzeykibrissmart.tv/tv2020/bant1/chunks.m3u8",
+      "subdomain": "",
+      "epg_slug": "tv-2020"
     }
   ]
 }
