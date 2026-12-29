@@ -1310,6 +1310,119 @@
       "stream_url": "https://live.artidijitalmedya.com/artidijital_brtv/brtv/chunks.m3u8",
       "subdomain": "",
       "epg_slug": "br-tv"
+    },
+    {
+      "id": "bloomberght.tr",
+      "name": "Bloomberg HT",
+      "slug": "bloomberght",
+      "tvg_logo": "https://televizyon.com.tr/logos/bloomberg-ht.webp",
+      "group": "Haber",
+      "stream_url": "https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web",
+      "subdomain": "",
+      "epg_slug": "bloomberg-ht"
+    },
+    {
+      "id": "cnbce.tr",
+      "name": "CNBC-e",
+      "slug": "cnbce",
+      "tvg_logo": "https://televizyon.com.tr/logos/cnbc-e.webp",
+      "group": "Haber",
+      "stream_url": "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8",
+      "subdomain": "",
+      "epg_slug": "cnbc-e"
+    },
+    {
+      "id": "kralpoptv.tr",
+      "name": "Kral Pop TV",
+      "slug": "kralpoptv",
+      "tvg_logo": "https://televizyon.com.tr/logos/kral-pop-tv.webp",
+      "group": "Müzik",
+      "stream_url": "https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web",
+      "subdomain": ""
+    },
+    {
+      "id": "showturk.tr",
+      "name": "Show Türk",
+      "slug": "showturk",
+      "tvg_logo": "https://televizyon.com.tr/logos/show-turk.webp",
+      "group": "Ulusal",
+      "stream_url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8",
+      "subdomain": "",
+      "epg_slug": "show-turk"
+    },
+    {
+      "id": "tbmmtv.tr",
+      "name": "TBMM TV",
+      "slug": "tbmmtv",
+      "tvg_logo": "https://televizyon.com.tr/logos/tbmm-tv.webp",
+      "group": "Haber",
+      "stream_url": "https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8",
+      "subdomain": ""
+    },
+    {
+      "id": "ekoturk.tr",
+      "name": "Ekoturk",
+      "slug": "ekoturk",
+      "tvg_logo": "https://televizyon.com.tr/logos/ekoturk.webp",
+      "group": "Haber",
+      "stream_url": "https://cdn.ekoturk.net/hls/master.m3u8",
+      "subdomain": "",
+      "epg_slug": "ekoturk"
+    },
+    {
+      "id": "fortunatv.tr",
+      "name": "Fortuna TV",
+      "slug": "fortunatv",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8",
+      "subdomain": ""
+    },
+    {
+      "id": "tv1.tr",
+      "name": "TV 1",
+      "slug": "tv1",
+      "tvg_logo": "",
+      "group": "Ulusal",
+      "stream_url": "https://edge.taksimbilisim.com/tv1/bant1/playlist.m3u8",
+      "subdomain": "",
+      "epg_slug": "tv-1"
+    },
+    {
+      "id": "kanalddrama.tr",
+      "name": "Kanal D Drama",
+      "slug": "kanalddrama",
+      "tvg_logo": "",
+      "group": "Dizi",
+      "stream_url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8",
+      "subdomain": ""
+    },
+    {
+      "id": "number1tv.tr",
+      "name": "Number 1 TV",
+      "slug": "number1tv",
+      "tvg_logo": "",
+      "group": "Müzik",
+      "stream_url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8",
+      "subdomain": ""
+    },
+    {
+      "id": "powerdance.tr",
+      "name": "Power Dance",
+      "slug": "powerdance",
+      "tvg_logo": "",
+      "group": "Müzik",
+      "stream_url": "https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8",
+      "subdomain": ""
+    },
+    {
+      "id": "powerlove.tr",
+      "name": "Power Love",
+      "slug": "powerlove",
+      "tvg_logo": "",
+      "group": "Müzik",
+      "stream_url": "https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8",
+      "subdomain": ""
     }
   ]
 }

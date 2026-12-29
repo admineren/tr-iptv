@@ -369,6 +369,7 @@
   </channel>
   <channel id="kanal26.tr">
     <display-name>Kanal 26</display-name>
+    <icon src="https://televizyon.com.tr/logos/kanal-26.webp"/>
   </channel>
   <channel id="fmtv.tr">
     <display-name>FMTV</display-name>
@@ -378,14 +379,12 @@
     <display-name>Meltem TV</display-name>
     <icon src="https://meltemtv.com.tr/uploads/favicon.jpg"/>
   </channel>
-  <channel id="atvavrupa.tr">
-    <display-name>ATV Avrupa</display-name>
-  </channel>
   <channel id="turkhaber.tr">
     <display-name>TürkHaber TV</display-name>
   </channel>
   <channel id="ciftcitv.tr">
     <display-name>Çiftçi TV</display-name>
+    <icon src="https://televizyon.com.tr/logos/ciftci-tv.webp"/>
   </channel>
   <channel id="semerkandtv.tr">
     <display-name>Semerkand TV</display-name>
@@ -397,7 +396,7 @@
   </channel>
   <channel id="kanal7avrupa.tr">
     <display-name>Kanal 7 Avrupa</display-name>
-    <icon src="https://cdn.kanal7.com/kanal7/wp-content/themes/kanal7avrupa/images/kanal7_icon.png"/>
+    <icon src="https://www.kanal7.com/favicon.ico"/>
   </channel>
   <channel id="tvnet.tr">
     <display-name>Tvnet</display-name>
@@ -405,6 +404,7 @@
   </channel>
   <channel id="tjktv.tr">
     <display-name>TJK TV</display-name>
+    <icon src="https://televizyon.com.tr/logos/tjk-tv.webp"/>
   </channel>
   <channel id="anadolunet.tr">
     <display-name>Anadolu Net TV</display-name>
@@ -436,12 +436,15 @@
   </channel>
   <channel id="kanal15.tr">
     <display-name>Kanal 15</display-name>
+    <icon src="https://televizyon.com.tr/logos/kanal-15.webp"/>
   </channel>
   <channel id="kanal58.tr">
     <display-name>Kanal 58</display-name>
+    <icon src="https://televizyon.com.tr/logos/kanal-58.webp"/>
   </channel>
   <channel id="kanalfirat.tr">
     <display-name>Kanal Fırat</display-name>
+    <icon src="https://televizyon.com.tr/logos/kanal-firat.webp"/>
   </channel>
   <channel id="kaytv.tr">
     <display-name>Kay TV</display-name>
@@ -464,6 +467,7 @@
   </channel>
   <channel id="mercantv.tr">
     <display-name>Mercan TV</display-name>
+    <icon src="https://televizyon.com.tr/logos/mercan-tv.webp"/>
   </channel>
   <channel id="mavikaradeniz.tr">
     <display-name>Mavi Karadeniz</display-name>
@@ -473,6 +477,7 @@
   </channel>
   <channel id="on4tv.tr">
     <display-name>On4 TV</display-name>
+    <icon src="https://televizyon.com.tr/logos/on4-tv.webp"/>
   </channel>
   <channel id="sat7turk.tr">
     <display-name>Sat7 Türk</display-name>
@@ -487,6 +492,7 @@
   </channel>
   <channel id="tv41.tr">
     <display-name>TV 41</display-name>
+    <icon src="https://tv41.com.tr/wp-content/uploads/2024/01/cropped-footer_logo-1-150x150.png"/>
   </channel>
   <channel id="urfanatiktv.tr">
     <display-name>Urfa Natik TV</display-name>
@@ -508,6 +514,48 @@
   </channel>
   <channel id="brtv.tr">
     <display-name>BRTV</display-name>
+  </channel>
+  <channel id="bloomberght.tr">
+    <display-name>Bloomberg HT</display-name>
+    <icon src="https://televizyon.com.tr/logos/bloomberg-ht.webp"/>
+  </channel>
+  <channel id="cnbce.tr">
+    <display-name>CNBC-e</display-name>
+    <icon src="https://televizyon.com.tr/logos/cnbc-e.webp"/>
+  </channel>
+  <channel id="kralpoptv.tr">
+    <display-name>Kral Pop TV</display-name>
+    <icon src="https://televizyon.com.tr/logos/kral-pop-tv.webp"/>
+  </channel>
+  <channel id="showturk.tr">
+    <display-name>Show Türk</display-name>
+    <icon src="https://televizyon.com.tr/logos/show-turk.webp"/>
+  </channel>
+  <channel id="tbmmtv.tr">
+    <display-name>TBMM TV</display-name>
+    <icon src="https://televizyon.com.tr/logos/tbmm-tv.webp"/>
+  </channel>
+  <channel id="ekoturk.tr">
+    <display-name>Ekoturk</display-name>
+    <icon src="https://televizyon.com.tr/logos/ekoturk.webp"/>
+  </channel>
+  <channel id="fortunatv.tr">
+    <display-name>Fortuna TV</display-name>
+  </channel>
+  <channel id="tv1.tr">
+    <display-name>TV 1</display-name>
+  </channel>
+  <channel id="kanalddrama.tr">
+    <display-name>Kanal D Drama</display-name>
+  </channel>
+  <channel id="number1tv.tr">
+    <display-name>Number 1 TV</display-name>
+  </channel>
+  <channel id="powerdance.tr">
+    <display-name>Power Dance</display-name>
+  </channel>
+  <channel id="powerlove.tr">
+    <display-name>Power Love</display-name>
   </channel>
   <programme start="20261229000000 +0300" stop="20261229003000 +0300" channel="kanal24.tr">
     <title>-</title>
@@ -2192,147 +2240,6 @@
   <programme start="20261229232000 +0300" stop="20261229235000 +0300" channel="atv.tr">
     <title>Ölümcül Çarpışma</title>
   </programme>
-  <programme start="20261229000000 +0300" stop="20261229003000 +0300" channel="atvavrupa.tr">
-    <title>Altı Üstü İstanbul-Tekrar</title>
-  </programme>
-  <programme start="20261229000000 +0300" stop="20261229003000 +0300" channel="atvavrupa.tr">
-    <title>Güneşin Doğduğu Yer-Tekrar</title>
-  </programme>
-  <programme start="20261229000000 +0300" stop="20261229003000 +0300" channel="atvavrupa.tr">
-    <title>Yerli Dizi-Tekrar</title>
-  </programme>
-  <programme start="20261229000000 +0300" stop="20261229003000 +0300" channel="atvavrupa.tr">
-    <title>Hamal-Tekrar</title>
-  </programme>
-  <programme start="20261229000000 +0300" stop="20261229003000 +0300" channel="atvavrupa.tr">
-    <title>Gözleri Karadeniz-Tekrar</title>
-  </programme>
-  <programme start="20261229002000 +0300" stop="20261229004000 +0300" channel="atvavrupa.tr">
-    <title>Bir Gece Masalı-Tekrar</title>
-  </programme>
-  <programme start="20261229004000 +0300" stop="20261229010000 +0300" channel="atvavrupa.tr">
-    <title>Bir Gece Masalı-Tekrar</title>
-  </programme>
-  <programme start="20261229010000 +0300" stop="20261229013000 +0300" channel="atvavrupa.tr">
-    <title>Bir Gece Masalı-Tekrar</title>
-  </programme>
-  <programme start="20261229020000 +0300" stop="20261229023000 +0300" channel="atvavrupa.tr">
-    <title>Bir Gece Masalı-Tekrar</title>
-  </programme>
-  <programme start="20261229030000 +0300" stop="20261229033000 +0300" channel="atvavrupa.tr">
-    <title>Atv Ana Haber Bülteni</title>
-  </programme>
-  <programme start="20261229033000 +0300" stop="20261229040000 +0300" channel="atvavrupa.tr">
-    <title>Avrupa Haber</title>
-  </programme>
-  <programme start="20261229034000 +0300" stop="20261229041000 +0300" channel="atvavrupa.tr">
-    <title>Gözleri Karadeniz-Tekrar</title>
-  </programme>
-  <programme start="20261229035000 +0300" stop="20261229040000 +0300" channel="atvavrupa.tr">
-    <title>Gözleri Karadeniz-Tekrar</title>
-  </programme>
-  <programme start="20261229040000 +0300" stop="20261229043000 +0300" channel="atvavrupa.tr">
-    <title>Avrupa Haber</title>
-  </programme>
-  <programme start="20261229040000 +0300" stop="20261229041000 +0300" channel="atvavrupa.tr">
-    <title>Gözleri Karadeniz-Tekrar</title>
-  </programme>
-  <programme start="20261229041000 +0300" stop="20261229050000 +0300" channel="atvavrupa.tr">
-    <title>Atv Ana Haber Bülteni</title>
-  </programme>
-  <programme start="20261229050000 +0300" stop="20261229051000 +0300" channel="atvavrupa.tr">
-    <title>Kahvaltı Haberi</title>
-  </programme>
-  <programme start="20261229051000 +0300" stop="20261229053000 +0300" channel="atvavrupa.tr">
-    <title>Gözleri Karadeniz-Tekrar</title>
-  </programme>
-  <programme start="20261229053000 +0300" stop="20261229060000 +0300" channel="atvavrupa.tr">
-    <title>Atv'de Haftasonu</title>
-  </programme>
-  <programme start="20261229060000 +0300" stop="20261229063000 +0300" channel="atvavrupa.tr">
-    <title>Kahvaltı Haberi</title>
-  </programme>
-  <programme start="20261229063000 +0300" stop="20261229080000 +0300" channel="atvavrupa.tr">
-    <title>Nihat Hatipoğlu Sorularınızı Cevaplıyor-Yeni Bölüm</title>
-  </programme>
-  <programme start="20261229080000 +0300" stop="20261229083000 +0300" channel="atvavrupa.tr">
-    <title>Müge Anlı İle Tatlı Sert</title>
-  </programme>
-  <programme start="20261229080000 +0300" stop="20261229083000 +0300" channel="atvavrupa.tr">
-    <title>Altı Üstü İstanbul-Tekrar</title>
-  </programme>
-  <programme start="20261229080000 +0300" stop="20261229083000 +0300" channel="atvavrupa.tr">
-    <title>Yerli Dizi-Tekrar</title>
-  </programme>
-  <programme start="20261229080000 +0300" stop="20261229090000 +0300" channel="atvavrupa.tr">
-    <title>Nihat Hatipoğlu İle Kuran ve Sünnet</title>
-  </programme>
-  <programme start="20261229090000 +0300" stop="20261229092000 +0300" channel="atvavrupa.tr">
-    <title>Müge Anlı İle Tatlı Sert</title>
-  </programme>
-  <programme start="20261229092000 +0300" stop="20261229101000 +0300" channel="atvavrupa.tr">
-    <title>Dizi Tv-Yeni Bölüm</title>
-  </programme>
-  <programme start="20261229101000 +0300" stop="20261229110000 +0300" channel="atvavrupa.tr">
-    <title>Yerli Dizi-Tekrar</title>
-  </programme>
-  <programme start="20261229110000 +0300" stop="20261229113000 +0300" channel="atvavrupa.tr">
-    <title>Atv Gün Ortası</title>
-  </programme>
-  <programme start="20261229110000 +0300" stop="20261229120000 +0300" channel="atvavrupa.tr">
-    <title>Yerli Dizi-Tekrar</title>
-  </programme>
-  <programme start="20261229120000 +0300" stop="20261229123000 +0300" channel="atvavrupa.tr">
-    <title>Altı Üstü İstanbul-Tekrar</title>
-  </programme>
-  <programme start="20261229120000 +0300" stop="20261229123000 +0300" channel="atvavrupa.tr">
-    <title>Güneşin Doğduğu Yer-Tekrar</title>
-  </programme>
-  <programme start="20261229133000 +0300" stop="20261229140000 +0300" channel="atvavrupa.tr">
-    <title>Yerli Dizi-Tekrar</title>
-  </programme>
-  <programme start="20261229140000 +0300" stop="20261229143000 +0300" channel="atvavrupa.tr">
-    <title>Esra Erol'da</title>
-  </programme>
-  <programme start="20261229140000 +0300" stop="20261229170000 +0300" channel="atvavrupa.tr">
-    <title>Yerli Dizi-Tekrar</title>
-  </programme>
-  <programme start="20261229170000 +0300" stop="20261229173000 +0300" channel="atvavrupa.tr">
-    <title>Atv Ana Haber Bülteni</title>
-  </programme>
-  <programme start="20261229175000 +0300" stop="20261229182000 +0300" channel="atvavrupa.tr">
-    <title>Avrupa Haber</title>
-  </programme>
-  <programme start="20261229180000 +0300" stop="20261229183000 +0300" channel="atvavrupa.tr">
-    <title>Var mısın Yok musun-Yeni Bölüm</title>
-  </programme>
-  <programme start="20261229180000 +0300" stop="20261229183000 +0300" channel="atvavrupa.tr">
-    <title>Yerli Dizi-Tekrar</title>
-  </programme>
-  <programme start="20261229180000 +0300" stop="20261229183000 +0300" channel="atvavrupa.tr">
-    <title>Hamal-Yeni Dizi</title>
-  </programme>
-  <programme start="20261229203000 +0300" stop="20261229212000 +0300" channel="atvavrupa.tr">
-    <title>Hamal-Tekrar</title>
-  </programme>
-  <programme start="20261229212000 +0300" stop="20261229220000 +0300" channel="atvavrupa.tr">
-    <title>Yerli Dizi-Tekrar</title>
-  </programme>
-  <programme start="20261229220000 +0300" stop="20261229223000 +0300" channel="atvavrupa.tr">
-    <title>Yerli Dizi-Tekrar</title>
-  </programme>
-  <programme start="20261229222000 +0300" stop="20261229225000 +0300" channel="atvavrupa.tr">
-    <title>Altı Üstü İstanbul-Tekrar</title>
-  </programme>
-  <programme start="20261229222000 +0300" stop="20261229225000 +0300" channel="atvavrupa.tr">
-    <title>Güneşin Doğduğu Yer-Tekrar</title>
-  </programme>
-  <programme start="20261229222000 +0300" stop="20261229233000 +0300" channel="atvavrupa.tr">
-    <title>Yerli Dizi-Tekrar</title>
-  </programme>
-  <programme start="20261229233000 +0300" stop="20261230000000 +0300" channel="atvavrupa.tr">
-    <title>Hamal-Tekrar</title>
-  </programme>
   <programme start="20261229000000 +0300" stop="20261229003000 +0300" channel="beinsportshaber.tr">
     <title>Bein Akşam 85 Dk / Bant</title>
   </programme>
@@ -2927,6 +2834,417 @@
   <programme start="20261229233000 +0300" stop="20261230000000 +0300" channel="beyaztv.tr">
     <title>Beyaz Futbol</title>
   </programme>
+  <programme start="20261229000000 +0300" stop="20261229001000 +0300" channel="bloomberght.tr">
+    <title>Great British Railway Journays</title>
+  </programme>
+  <programme start="20261229001000 +0300" stop="20261229002000 +0300" channel="bloomberght.tr">
+    <title>Bullish With Sonali Basak</title>
+  </programme>
+  <programme start="20261229002000 +0300" stop="20261229003000 +0300" channel="bloomberght.tr">
+    <title>Macerasever</title>
+  </programme>
+  <programme start="20261229003000 +0300" stop="20261229004000 +0300" channel="bloomberght.tr">
+    <title>The David Rubenstein Show</title>
+  </programme>
+  <programme start="20261229004000 +0300" stop="20261229011000 +0300" channel="bloomberght.tr">
+    <title>Aslı Şafak'la İşin Aslı</title>
+  </programme>
+  <programme start="20261229010000 +0300" stop="20261229013000 +0300" channel="bloomberght.tr">
+    <title>Aslı Şafak'la İşin Aslı</title>
+  </programme>
+  <programme start="20261229010000 +0300" stop="20261229012500 +0300" channel="bloomberght.tr">
+    <title>HT Kulüp</title>
+  </programme>
+  <programme start="20261229012500 +0300" stop="20261229013000 +0300" channel="bloomberght.tr">
+    <title>Ece Saruhan'la Oyuna Devam</title>
+  </programme>
+  <programme start="20261229013000 +0300" stop="20261229020000 +0300" channel="bloomberght.tr">
+    <title>Ht Kulüp</title>
+  </programme>
+  <programme start="20261229013000 +0300" stop="20261229020000 +0300" channel="bloomberght.tr">
+    <title>Ece Saruhan'la Oyuna Devam</title>
+  </programme>
+  <programme start="20261229013000 +0300" stop="20261229020000 +0300" channel="bloomberght.tr">
+    <title>Akustikhane</title>
+  </programme>
+  <programme start="20261229015000 +0300" stop="20261229022000 +0300" channel="bloomberght.tr">
+    <title>Bloomberg Primer</title>
+  </programme>
+  <programme start="20261229015000 +0300" stop="20261229021500 +0300" channel="bloomberght.tr">
+    <title>Yarının Zekası</title>
+  </programme>
+  <programme start="20261229021500 +0300" stop="20261229024500 +0300" channel="bloomberght.tr">
+    <title>Gelecek Enerji</title>
+  </programme>
+  <programme start="20261229021500 +0300" stop="20261229022000 +0300" channel="bloomberght.tr">
+    <title>Tarih Keyfi</title>
+  </programme>
+  <programme start="20261229022000 +0300" stop="20261229025000 +0300" channel="bloomberght.tr">
+    <title>Aile Ekonomisi</title>
+  </programme>
+  <programme start="20261229022000 +0300" stop="20261229025000 +0300" channel="bloomberght.tr">
+    <title>Girişimcilik Dünyası</title>
+  </programme>
+  <programme start="20261229022000 +0300" stop="20261229025000 +0300" channel="bloomberght.tr">
+    <title>Tarım Analiz</title>
+  </programme>
+  <programme start="20261229022000 +0300" stop="20261229025000 +0300" channel="bloomberght.tr">
+    <title>Üst Düzey</title>
+  </programme>
+  <programme start="20261229022000 +0300" stop="20261229024000 +0300" channel="bloomberght.tr">
+    <title>Last Of The Giants</title>
+  </programme>
+  <programme start="20261229024000 +0300" stop="20261229024500 +0300" channel="bloomberght.tr">
+    <title>Reklam Arkası</title>
+  </programme>
+  <programme start="20261229024500 +0300" stop="20261229031500 +0300" channel="bloomberght.tr">
+    <title>Fon Saati</title>
+  </programme>
+  <programme start="20261229024500 +0300" stop="20261229031500 +0300" channel="bloomberght.tr">
+    <title>Akıllı Tarım</title>
+  </programme>
+  <programme start="20261229024500 +0300" stop="20261229031500 +0300" channel="bloomberght.tr">
+    <title>Finansal Teknoloji</title>
+  </programme>
+  <programme start="20261229024500 +0300" stop="20261229030500 +0300" channel="bloomberght.tr">
+    <title>Gündem Teknoloji</title>
+  </programme>
+  <programme start="20261229030500 +0300" stop="20261229031000 +0300" channel="bloomberght.tr">
+    <title>Sürdürülebilir Gelecek</title>
+  </programme>
+  <programme start="20261229031000 +0300" stop="20261229034000 +0300" channel="bloomberght.tr">
+    <title>Oyun Dışı</title>
+  </programme>
+  <programme start="20261229031000 +0300" stop="20261229034000 +0300" channel="bloomberght.tr">
+    <title>Dört Kadın Bir Dünya</title>
+  </programme>
+  <programme start="20261229031000 +0300" stop="20261229034000 +0300" channel="bloomberght.tr">
+    <title>Pandora'nın Merakı</title>
+  </programme>
+  <programme start="20261229031000 +0300" stop="20261229034000 +0300" channel="bloomberght.tr">
+    <title>Finansal Teknoloji</title>
+  </programme>
+  <programme start="20261229031000 +0300" stop="20261229033000 +0300" channel="bloomberght.tr">
+    <title>Grand Designs</title>
+  </programme>
+  <programme start="20261229033000 +0300" stop="20261229040000 +0300" channel="bloomberght.tr">
+    <title>Akustikhane</title>
+  </programme>
+  <programme start="20261229033000 +0300" stop="20261229033500 +0300" channel="bloomberght.tr">
+    <title>Başarıya Doğru</title>
+  </programme>
+  <programme start="20261229033500 +0300" stop="20261229035500 +0300" channel="bloomberght.tr">
+    <title>İşin Zirvesinde</title>
+  </programme>
+  <programme start="20261229035500 +0300" stop="20261229040000 +0300" channel="bloomberght.tr">
+    <title>İşte Ezber Bozanlar</title>
+  </programme>
+  <programme start="20261229040000 +0300" stop="20261229042000 +0300" channel="bloomberght.tr">
+    <title>Once Upon a Time in Space</title>
+  </programme>
+  <programme start="20261229042000 +0300" stop="20261229042500 +0300" channel="bloomberght.tr">
+    <title>Mobilite Gündemi</title>
+  </programme>
+  <programme start="20261229042500 +0300" stop="20261229043000 +0300" channel="bloomberght.tr">
+    <title>The David Rubenstein Show</title>
+  </programme>
+  <programme start="20261229043000 +0300" stop="20261229050000 +0300" channel="bloomberght.tr">
+    <title>Aile Ekonomisi</title>
+  </programme>
+  <programme start="20261229043000 +0300" stop="20261229050000 +0300" channel="bloomberght.tr">
+    <title>Maden Dünyası</title>
+  </programme>
+  <programme start="20261229043000 +0300" stop="20261229050000 +0300" channel="bloomberght.tr">
+    <title>Tarım Analiz</title>
+  </programme>
+  <programme start="20261229043000 +0300" stop="20261229044500 +0300" channel="bloomberght.tr">
+    <title>Mobilite Gündemi</title>
+  </programme>
+  <programme start="20261229044500 +0300" stop="20261229045000 +0300" channel="bloomberght.tr">
+    <title>Macerasever</title>
+  </programme>
+  <programme start="20261229045000 +0300" stop="20261229052000 +0300" channel="bloomberght.tr">
+    <title>Reklam Arkası</title>
+  </programme>
+  <programme start="20261229045000 +0300" stop="20261229045500 +0300" channel="bloomberght.tr">
+    <title>Tarih Keyfi</title>
+  </programme>
+  <programme start="20261229045500 +0300" stop="20261229052500 +0300" channel="bloomberght.tr">
+    <title>Fon Saati</title>
+  </programme>
+  <programme start="20261229045500 +0300" stop="20261229052500 +0300" channel="bloomberght.tr">
+    <title>Akıllı Tarım</title>
+  </programme>
+  <programme start="20261229045500 +0300" stop="20261229052500 +0300" channel="bloomberght.tr">
+    <title>Finansal Teknoloji</title>
+  </programme>
+  <programme start="20261229045500 +0300" stop="20261229051500 +0300" channel="bloomberght.tr">
+    <title>Üst Düzey</title>
+  </programme>
+  <programme start="20261229051500 +0300" stop="20261229052000 +0300" channel="bloomberght.tr">
+    <title>Sürdürülebilir Gelecek</title>
+  </programme>
+  <programme start="20261229052000 +0300" stop="20261229055000 +0300" channel="bloomberght.tr">
+    <title>Ht Kulüp</title>
+  </programme>
+  <programme start="20261229052000 +0300" stop="20261229055000 +0300" channel="bloomberght.tr">
+    <title>Ece Saruhan'la Oyuna Devam</title>
+  </programme>
+  <programme start="20261229052000 +0300" stop="20261229055000 +0300" channel="bloomberght.tr">
+    <title>Akustikhane</title>
+  </programme>
+  <programme start="20261229052000 +0300" stop="20261229055000 +0300" channel="bloomberght.tr">
+    <title>Gündem Teknoloji</title>
+  </programme>
+  <programme start="20261229054000 +0300" stop="20261229054500 +0300" channel="bloomberght.tr">
+    <title>Great British Railway Journays</title>
+  </programme>
+  <programme start="20261229054500 +0300" stop="20261229061000 +0300" channel="bloomberght.tr">
+    <title>Finansal Teknoloji</title>
+  </programme>
+  <programme start="20261229061000 +0300" stop="20261229064000 +0300" channel="bloomberght.tr">
+    <title>Aslı Şafak'la İşin Aslı</title>
+  </programme>
+  <programme start="20261229070000 +0300" stop="20261229073000 +0300" channel="bloomberght.tr">
+    <title>İlk Söz</title>
+  </programme>
+  <programme start="20261229070000 +0300" stop="20261229073000 +0300" channel="bloomberght.tr">
+    <title>Aile Ekonomisi</title>
+  </programme>
+  <programme start="20261229070000 +0300" stop="20261229073000 +0300" channel="bloomberght.tr">
+    <title>Akustikhane</title>
+  </programme>
+  <programme start="20261229073000 +0300" stop="20261229080000 +0300" channel="bloomberght.tr">
+    <title>Tarım Analiz</title>
+  </programme>
+  <programme start="20261229080000 +0300" stop="20261229083000 +0300" channel="bloomberght.tr">
+    <title>Gündem Teknoloji</title>
+  </programme>
+  <programme start="20261229080000 +0300" stop="20261229081500 +0300" channel="bloomberght.tr">
+    <title>Ece Saruhan'la Oyuna Devam</title>
+  </programme>
+  <programme start="20261229081500 +0300" stop="20261229084500 +0300" channel="bloomberght.tr">
+    <title>Sabah Raporu</title>
+  </programme>
+  <programme start="20261229083000 +0300" stop="20261229090000 +0300" channel="bloomberght.tr">
+    <title>Reklam Arkası</title>
+  </programme>
+  <programme start="20261229090000 +0300" stop="20261229093000 +0300" channel="bloomberght.tr">
+    <title>Yatırım Bülteni</title>
+  </programme>
+  <programme start="20261229090000 +0300" stop="20261229093000 +0300" channel="bloomberght.tr">
+    <title>Maden Dünyası</title>
+  </programme>
+  <programme start="20261229090000 +0300" stop="20261229093000 +0300" channel="bloomberght.tr">
+    <title>Pandora'nın Merakı</title>
+  </programme>
+  <programme start="20261229092500 +0300" stop="20261229094500 +0300" channel="bloomberght.tr">
+    <title>Mobilite Gündemi</title>
+  </programme>
+  <programme start="20261229094500 +0300" stop="20261229101500 +0300" channel="bloomberght.tr">
+    <title>Piyasa Masası</title>
+  </programme>
+  <programme start="20261229100000 +0300" stop="20261229101500 +0300" channel="bloomberght.tr">
+    <title>Girişimcilik Dünyası</title>
+  </programme>
+  <programme start="20261229101500 +0300" stop="20261229104500 +0300" channel="bloomberght.tr">
+    <title>Yatırım Kulübü</title>
+  </programme>
+  <programme start="20261229103000 +0300" stop="20261229110000 +0300" channel="bloomberght.tr">
+    <title>İşin Zirvesinde</title>
+  </programme>
+  <programme start="20261229103000 +0300" stop="20261229110000 +0300" channel="bloomberght.tr">
+    <title>Macerasever</title>
+  </programme>
+  <programme start="20261229110000 +0300" stop="20261229113000 +0300" channel="bloomberght.tr">
+    <title>Grafik Düellosu</title>
+  </programme>
+  <programme start="20261229111500 +0300" stop="20261229114500 +0300" channel="bloomberght.tr">
+    <title>Fokus</title>
+  </programme>
+  <programme start="20261229111500 +0300" stop="20261229114500 +0300" channel="bloomberght.tr">
+    <title>Dört Kadın Bir Dünya</title>
+  </programme>
+  <programme start="20261229113000 +0300" stop="20261229114000 +0300" channel="bloomberght.tr">
+    <title>Başarıya Doğru</title>
+  </programme>
+  <programme start="20261229114000 +0300" stop="20261229120000 +0300" channel="bloomberght.tr">
+    <title>Risk Yönetimi</title>
+  </programme>
+  <programme start="20261229120000 +0300" stop="20261229123000 +0300" channel="bloomberght.tr">
+    <title>Maden Dünyası</title>
+  </programme>
+  <programme start="20261229120000 +0300" stop="20261229123000 +0300" channel="bloomberght.tr">
+    <title>30 Dakika</title>
+  </programme>
+  <programme start="20261229120000 +0300" stop="20261229123000 +0300" channel="bloomberght.tr">
+    <title>Mobilite Gündemi</title>
+  </programme>
+  <programme start="20261229120000 +0300" stop="20261229123000 +0300" channel="bloomberght.tr">
+    <title>Gelecek Enerji</title>
+  </programme>
+  <programme start="20261229120000 +0300" stop="20261229123000 +0300" channel="bloomberght.tr">
+    <title>Sürdürülebilir Gelecek</title>
+  </programme>
+  <programme start="20261229120000 +0300" stop="20261229123000 +0300" channel="bloomberght.tr">
+    <title>Otomotiv Zirvesi</title>
+  </programme>
+  <programme start="20261229123000 +0300" stop="20261229130000 +0300" channel="bloomberght.tr">
+    <title>Girişimcilik Dünyası</title>
+  </programme>
+  <programme start="20261229123000 +0300" stop="20261229130000 +0300" channel="bloomberght.tr">
+    <title>Tarım Analiz</title>
+  </programme>
+  <programme start="20261229123000 +0300" stop="20261229130000 +0300" channel="bloomberght.tr">
+    <title>Üst Düzey</title>
+  </programme>
+  <programme start="20261229123000 +0300" stop="20261229130000 +0300" channel="bloomberght.tr">
+    <title>Reklam Arkası</title>
+  </programme>
+  <programme start="20261229123000 +0300" stop="20261229130000 +0300" channel="bloomberght.tr">
+    <title>Finansal Teknoloji</title>
+  </programme>
+  <programme start="20261229123000 +0300" stop="20261229124500 +0300" channel="bloomberght.tr">
+    <title>Aile Ekonomisi</title>
+  </programme>
+  <programme start="20261229124500 +0300" stop="20261229130000 +0300" channel="bloomberght.tr">
+    <title>Great British Railway Journeys</title>
+  </programme>
+  <programme start="20261229130000 +0300" stop="20261229133000 +0300" channel="bloomberght.tr">
+    <title>Seans Ortası</title>
+  </programme>
+  <programme start="20261229130000 +0300" stop="20261229133000 +0300" channel="bloomberght.tr">
+    <title>Gündem Teknoloji</title>
+  </programme>
+  <programme start="20261229130000 +0300" stop="20261229133000 +0300" channel="bloomberght.tr">
+    <title>Sürdürülebilir Gelecek</title>
+  </programme>
+  <programme start="20261229130000 +0300" stop="20261229133000 +0300" channel="bloomberght.tr">
+    <title>Tarih Keyfi</title>
+  </programme>
+  <programme start="20261229130000 +0300" stop="20261229132500 +0300" channel="bloomberght.tr">
+    <title>Fon Saati</title>
+  </programme>
+  <programme start="20261229132500 +0300" stop="20261229133000 +0300" channel="bloomberght.tr">
+    <title>The David Rubenstein Show</title>
+  </programme>
+  <programme start="20261229133000 +0300" stop="20261229140000 +0300" channel="bloomberght.tr">
+    <title>Akıllı Tarım</title>
+  </programme>
+  <programme start="20261229133000 +0300" stop="20261229140000 +0300" channel="bloomberght.tr">
+    <title>Finansal Teknoloji</title>
+  </programme>
+  <programme start="20261229133000 +0300" stop="20261229140000 +0300" channel="bloomberght.tr">
+    <title>Seans Ortası</title>
+  </programme>
+  <programme start="20261229140000 +0300" stop="20261229143000 +0300" channel="bloomberght.tr">
+    <title>Piyasa Hattı</title>
+  </programme>
+  <programme start="20261229140000 +0300" stop="20261229143000 +0300" channel="bloomberght.tr">
+    <title>Grand Designs</title>
+  </programme>
+  <programme start="20261229142500 +0300" stop="20261229144500 +0300" channel="bloomberght.tr">
+    <title>Üst Düzey</title>
+  </programme>
+  <programme start="20261229144500 +0300" stop="20261229151500 +0300" channel="bloomberght.tr">
+    <title>İş Dünyası</title>
+  </programme>
+  <programme start="20261229150000 +0300" stop="20261229153000 +0300" channel="bloomberght.tr">
+    <title>Fon Saati</title>
+  </programme>
+  <programme start="20261229150000 +0300" stop="20261229151500 +0300" channel="bloomberght.tr">
+    <title>Last Of The Giants</title>
+  </programme>
+  <programme start="20261229151500 +0300" stop="20261229154500 +0300" channel="bloomberght.tr">
+    <title>Akıllı Para</title>
+  </programme>
+  <programme start="20261229153000 +0300" stop="20261229160000 +0300" channel="bloomberght.tr">
+    <title>İşte Ezber Bozanlar</title>
+  </programme>
+  <programme start="20261229160000 +0300" stop="20261229163000 +0300" channel="bloomberght.tr">
+    <title>Finans Merkezi</title>
+  </programme>
+  <programme start="20261229160000 +0300" stop="20261229163000 +0300" channel="bloomberght.tr">
+    <title>Leader With Lacqua</title>
+  </programme>
+  <programme start="20261229160000 +0300" stop="20261229163000 +0300" channel="bloomberght.tr">
+    <title>Once Upon a Time in Space</title>
+  </programme>
+  <programme start="20261229162500 +0300" stop="20261229170000 +0300" channel="bloomberght.tr">
+    <title>Great British Railway Journays</title>
+  </programme>
+  <programme start="20261229170000 +0300" stop="20261229173000 +0300" channel="bloomberght.tr">
+    <title>Kapanışa Doğru</title>
+  </programme>
+  <programme start="20261229170000 +0300" stop="20261229173000 +0300" channel="bloomberght.tr">
+    <title>Grand Designs</title>
+  </programme>
+  <programme start="20261229170000 +0300" stop="20261229173000 +0300" channel="bloomberght.tr">
+    <title>Yarının Zekası</title>
+  </programme>
+  <programme start="20261229173000 +0300" stop="20261229174500 +0300" channel="bloomberght.tr">
+    <title>The David Rubenstein Show</title>
+  </programme>
+  <programme start="20261229174500 +0300" stop="20261229181500 +0300" channel="bloomberght.tr">
+    <title>Seans Notları</title>
+  </programme>
+  <programme start="20261229175000 +0300" stop="20261229180000 +0300" channel="bloomberght.tr">
+    <title>Macerasever</title>
+  </programme>
+  <programme start="20261229180000 +0300" stop="20261229182000 +0300" channel="bloomberght.tr">
+    <title>Akustikhane</title>
+  </programme>
+  <programme start="20261229182000 +0300" stop="20261229185000 +0300" channel="bloomberght.tr">
+    <title>Günden Kalanlar</title>
+  </programme>
+  <programme start="20261229182000 +0300" stop="20261229185000 +0300" channel="bloomberght.tr">
+    <title>Gündem Kalanlar</title>
+  </programme>
+  <programme start="20261229183000 +0300" stop="20261229190000 +0300" channel="bloomberght.tr">
+    <title>Pandora'nın Merakı</title>
+  </programme>
+  <programme start="20261229190000 +0300" stop="20261229193000 +0300" channel="bloomberght.tr">
+    <title>60 Dakika</title>
+  </programme>
+  <programme start="20261229190000 +0300" stop="20261229193000 +0300" channel="bloomberght.tr">
+    <title>Ece Saruhan'la Oyuna Devam</title>
+  </programme>
+  <programme start="20261229200000 +0300" stop="20261229203000 +0300" channel="bloomberght.tr">
+    <title>Aslı Şafak'la İşin Aslı</title>
+  </programme>
+  <programme start="20261229210000 +0300" stop="20261229213000 +0300" channel="bloomberght.tr">
+    <title>Ekonomik Görünüm</title>
+  </programme>
+  <programme start="20261229210000 +0300" stop="20261229213000 +0300" channel="bloomberght.tr">
+    <title>Ece Saruhan'la Oyuna Devam</title>
+  </programme>
+  <programme start="20261229210000 +0300" stop="20261229213000 +0300" channel="bloomberght.tr">
+    <title>HT Kulüp</title>
+  </programme>
+  <programme start="20261229220000 +0300" stop="20261229223000 +0300" channel="bloomberght.tr">
+    <title>Küresel Piyasalar</title>
+  </programme>
+  <programme start="20261229220000 +0300" stop="20261229223000 +0300" channel="bloomberght.tr">
+    <title>Oyun Dışı</title>
+  </programme>
+  <programme start="20261229220000 +0300" stop="20261229223000 +0300" channel="bloomberght.tr">
+    <title>Tarih Keyfi</title>
+  </programme>
+  <programme start="20261229231000 +0300" stop="20261229234000 +0300" channel="bloomberght.tr">
+    <title>Pandora'nın Merakı</title>
+  </programme>
+  <programme start="20261229231000 +0300" stop="20261229234000 +0300" channel="bloomberght.tr">
+    <title>İşin Zirvesinde</title>
+  </programme>
+  <programme start="20261229231000 +0300" stop="20261229234000 +0300" channel="bloomberght.tr">
+    <title>Akustikhane</title>
+  </programme>
+  <programme start="20261229231000 +0300" stop="20261229232000 +0300" channel="bloomberght.tr">
+    <title>Oyun Dışı</title>
+  </programme>
+  <programme start="20261229232000 +0300" stop="20261229235000 +0300" channel="bloomberght.tr">
+    <title>Dört Kadın Bir Dünya</title>
+  </programme>
   <programme start="20261229000000 +0300" stop="20261229003000 +0300" channel="brt1.tr">
     <title>Psikoloji Penceresi</title>
   </programme>
@@ -3178,6 +3496,204 @@
   </programme>
   <programme start="20261229050000 +0300" stop="20261229053000 +0300" channel="ciftcitv.tr">
     <title>Baş Çoban</title>
+  </programme>
+  <programme start="20261229000000 +0300" stop="20261229003000 +0300" channel="cnbce.tr">
+    <title>Şansal Büyüka ile Saha ve Ötesi</title>
+  </programme>
+  <programme start="20261229000000 +0300" stop="20261229003000 +0300" channel="cnbce.tr">
+    <title>The Tonight Show with Jimmy Fallon</title>
+  </programme>
+  <programme start="20261229000000 +0300" stop="20261229003000 +0300" channel="cnbce.tr">
+    <title>-</title>
+  </programme>
+  <programme start="20261229001000 +0300" stop="20261229002000 +0300" channel="cnbce.tr">
+    <title>Saba Tümer'le</title>
+  </programme>
+  <programme start="20261229002000 +0300" stop="20261229010000 +0300" channel="cnbce.tr">
+    <title>Serda ile Masadaki Sırlar</title>
+  </programme>
+  <programme start="20261229010000 +0300" stop="20261229011000 +0300" channel="cnbce.tr">
+    <title>Çok Akustik</title>
+  </programme>
+  <programme start="20261229011000 +0300" stop="20261229014000 +0300" channel="cnbce.tr">
+    <title>The Tonight Show with Jimmy Fallon</title>
+  </programme>
+  <programme start="20261229015000 +0300" stop="20261229022000 +0300" channel="cnbce.tr">
+    <title>Mavinin İzinde</title>
+  </programme>
+  <programme start="20261229022000 +0300" stop="20261229025000 +0300" channel="cnbce.tr">
+    <title>The Tonight Show with Jimmy Fallon</title>
+  </programme>
+  <programme start="20261229022000 +0300" stop="20261229023000 +0300" channel="cnbce.tr">
+    <title>Başka Beyin</title>
+  </programme>
+  <programme start="20261229023000 +0300" stop="20261229025000 +0300" channel="cnbce.tr">
+    <title>Başka Beyin</title>
+  </programme>
+  <programme start="20261229025000 +0300" stop="20261229033000 +0300" channel="cnbce.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261229033000 +0300" stop="20261229040000 +0300" channel="cnbce.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261229033000 +0300" stop="20261229035000 +0300" channel="cnbce.tr">
+    <title>Yapay Zeka ve Ötesi</title>
+  </programme>
+  <programme start="20261229035000 +0300" stop="20261229042000 +0300" channel="cnbce.tr">
+    <title>Sigorta Life</title>
+  </programme>
+  <programme start="20261229035000 +0300" stop="20261229040000 +0300" channel="cnbce.tr">
+    <title>Ümit Aktaş İle İyilik Hareketi</title>
+  </programme>
+  <programme start="20261229040000 +0300" stop="20261229042000 +0300" channel="cnbce.tr">
+    <title>Art-e</title>
+  </programme>
+  <programme start="20261229042000 +0300" stop="20261229045000 +0300" channel="cnbce.tr">
+    <title>Art-e</title>
+  </programme>
+  <programme start="20261229043000 +0300" stop="20261229045000 +0300" channel="cnbce.tr">
+    <title>Ekonomi</title>
+  </programme>
+  <programme start="20261229045000 +0300" stop="20261229052000 +0300" channel="cnbce.tr">
+    <title>Ekonomi</title>
+  </programme>
+  <programme start="20261229070000 +0300" stop="20261229073000 +0300" channel="cnbce.tr">
+    <title>Sabah Notları</title>
+  </programme>
+  <programme start="20261229073000 +0300" stop="20261229080000 +0300" channel="cnbce.tr">
+    <title>Gazetelerde Bugün</title>
+  </programme>
+  <programme start="20261229080000 +0300" stop="20261229083000 +0300" channel="cnbce.tr">
+    <title>Haber Turu</title>
+  </programme>
+  <programme start="20261229080000 +0300" stop="20261229083000 +0300" channel="cnbce.tr">
+    <title>Mavinin İzinde</title>
+  </programme>
+  <programme start="20261229083000 +0300" stop="20261229090000 +0300" channel="cnbce.tr">
+    <title>Sabah Notları</title>
+  </programme>
+  <programme start="20261229083000 +0300" stop="20261229090000 +0300" channel="cnbce.tr">
+    <title>Art-e</title>
+  </programme>
+  <programme start="20261229090000 +0300" stop="20261229093000 +0300" channel="cnbce.tr">
+    <title>Para Ekranı</title>
+  </programme>
+  <programme start="20261229090000 +0300" stop="20261229093000 +0300" channel="cnbce.tr">
+    <title>Yapay Zeka ve Ötesi</title>
+  </programme>
+  <programme start="20261229093000 +0300" stop="20261229100000 +0300" channel="cnbce.tr">
+    <title>Analiste Sor</title>
+  </programme>
+  <programme start="20261229093000 +0300" stop="20261229100000 +0300" channel="cnbce.tr">
+    <title>Üstü Kalsın</title>
+  </programme>
+  <programme start="20261229100000 +0300" stop="20261229103000 +0300" channel="cnbce.tr">
+    <title>Makro Gündem</title>
+  </programme>
+  <programme start="20261229100000 +0300" stop="20261229103000 +0300" channel="cnbce.tr">
+    <title>Ümit Aktaş İle İyilik Hareketi</title>
+  </programme>
+  <programme start="20261229103000 +0300" stop="20261229110000 +0300" channel="cnbce.tr">
+    <title>Büyük Kararlar</title>
+  </programme>
+  <programme start="20261229103000 +0300" stop="20261229110000 +0300" channel="cnbce.tr">
+    <title>Sigorta Life</title>
+  </programme>
+  <programme start="20261229110000 +0300" stop="20261229113000 +0300" channel="cnbce.tr">
+    <title>Küresel Görünüm</title>
+  </programme>
+  <programme start="20261229110000 +0300" stop="20261229113000 +0300" channel="cnbce.tr">
+    <title>Ana Sahne</title>
+  </programme>
+  <programme start="20261229113000 +0300" stop="20261229120000 +0300" channel="cnbce.tr">
+    <title>Para Hattı</title>
+  </programme>
+  <programme start="20261229120000 +0300" stop="20261229123000 +0300" channel="cnbce.tr">
+    <title>e-Cafe</title>
+  </programme>
+  <programme start="20261229123000 +0300" stop="20261229130000 +0300" channel="cnbce.tr">
+    <title>E-Hayat</title>
+  </programme>
+  <programme start="20261229130000 +0300" stop="20261229133000 +0300" channel="cnbce.tr">
+    <title>Editörün Seçimi</title>
+  </programme>
+  <programme start="20261229130000 +0300" stop="20261229133000 +0300" channel="cnbce.tr">
+    <title>Koşulsuz Sevgi</title>
+  </programme>
+  <programme start="20261229133000 +0300" stop="20261229140000 +0300" channel="cnbce.tr">
+    <title>Ayça Furth ile İşin Yeni Yüzü</title>
+  </programme>
+  <programme start="20261229140000 +0300" stop="20261229143000 +0300" channel="cnbce.tr">
+    <title>Kazandıran Strateji</title>
+  </programme>
+  <programme start="20261229143000 +0300" stop="20261229150000 +0300" channel="cnbce.tr">
+    <title>Yapay Zeka ve Ötesi</title>
+  </programme>
+  <programme start="20261229150000 +0300" stop="20261229153000 +0300" channel="cnbce.tr">
+    <title>Portföy Masası</title>
+  </programme>
+  <programme start="20261229150000 +0300" stop="20261229153000 +0300" channel="cnbce.tr">
+    <title>Üstü Kalsın</title>
+  </programme>
+  <programme start="20261229153000 +0300" stop="20261229160000 +0300" channel="cnbce.tr">
+    <title>Küresel Görünüm</title>
+  </programme>
+  <programme start="20261229153000 +0300" stop="20261229160000 +0300" channel="cnbce.tr">
+    <title>Hollywood Bulvarı</title>
+  </programme>
+  <programme start="20261229160000 +0300" stop="20261229163000 +0300" channel="cnbce.tr">
+    <title>4'te Ekonomi</title>
+  </programme>
+  <programme start="20261229160000 +0300" stop="20261229164000 +0300" channel="cnbce.tr">
+    <title>Başka Beyin</title>
+  </programme>
+  <programme start="20261229164000 +0300" stop="20261229170000 +0300" channel="cnbce.tr">
+    <title>Mavinin İzinde</title>
+  </programme>
+  <programme start="20261229170000 +0300" stop="20261229172000 +0300" channel="cnbce.tr">
+    <title>Kapanış Seansı</title>
+  </programme>
+  <programme start="20261229172000 +0300" stop="20261229181000 +0300" channel="cnbce.tr">
+    <title>Birlikte Keyifli</title>
+  </programme>
+  <programme start="20261229181000 +0300" stop="20261229184500 +0300" channel="cnbce.tr">
+    <title>Belgesel</title>
+  </programme>
+  <programme start="20261229184500 +0300" stop="20261229190000 +0300" channel="cnbce.tr">
+    <title>Spor Ekonomisi</title>
+  </programme>
+  <programme start="20261229190000 +0300" stop="20261229191000 +0300" channel="cnbce.tr">
+    <title>Sinatro</title>
+  </programme>
+  <programme start="20261229191000 +0300" stop="20261229192500 +0300" channel="cnbce.tr">
+    <title>CNBC Soruyor</title>
+  </programme>
+  <programme start="20261229192500 +0300" stop="20261229193000 +0300" channel="cnbce.tr">
+    <title>Art-e</title>
+  </programme>
+  <programme start="20261229193000 +0300" stop="20261229200000 +0300" channel="cnbce.tr">
+    <title>Saba Tümer'le</title>
+  </programme>
+  <programme start="20261229200000 +0300" stop="20261229203000 +0300" channel="cnbce.tr">
+    <title>Strateji Masası</title>
+  </programme>
+  <programme start="20261229203000 +0300" stop="20261229220000 +0300" channel="cnbce.tr">
+    <title>Çok Akustik</title>
+  </programme>
+  <programme start="20261229220000 +0300" stop="20261229223000 +0300" channel="cnbce.tr">
+    <title>Piyasa ve Ötesi</title>
+  </programme>
+  <programme start="20261229223000 +0300" stop="20261229230000 +0300" channel="cnbce.tr">
+    <title>Testament of Youth</title>
+  </programme>
+  <programme start="20261229230000 +0300" stop="20261229233000 +0300" channel="cnbce.tr">
+    <title>Saba Tümer'le</title>
+  </programme>
+  <programme start="20261229230000 +0300" stop="20261229234000 +0300" channel="cnbce.tr">
+    <title>The Tonight Show with Jimmy Fallon</title>
+  </programme>
+  <programme start="20261229234000 +0300" stop="20261230001000 +0300" channel="cnbce.tr">
+    <title>The Tonight Show with Jimmy Fallon</title>
   </programme>
   <programme start="20261229000000 +0300" stop="20261229003000 +0300" channel="cnnturk.tr">
     <title>Tarafsız Bölge</title>
@@ -3862,6 +4378,234 @@
   </programme>
   <programme start="20261229220000 +0300" stop="20261229223000 +0300" channel="dreamturk.tr">
     <title>Dream Türk En İyiler</title>
+  </programme>
+  <programme start="20261229000000 +0300" stop="20261229003000 +0300" channel="ekoturk.tr">
+    <title>Akşam Masası</title>
+  </programme>
+  <programme start="20261229010000 +0300" stop="20261229013000 +0300" channel="ekoturk.tr">
+    <title>İşte Kadın</title>
+  </programme>
+  <programme start="20261229013000 +0300" stop="20261229020000 +0300" channel="ekoturk.tr">
+    <title>Paranın Tarihi</title>
+  </programme>
+  <programme start="20261229013000 +0300" stop="20261229020000 +0300" channel="ekoturk.tr">
+    <title>Kaptan Köşkü</title>
+  </programme>
+  <programme start="20261229020000 +0300" stop="20261229023000 +0300" channel="ekoturk.tr">
+    <title>Ekonomi Klübü</title>
+  </programme>
+  <programme start="20261229023000 +0300" stop="20261229030000 +0300" channel="ekoturk.tr">
+    <title>Ekonomi Kulübü</title>
+  </programme>
+  <programme start="20261229040000 +0300" stop="20261229043000 +0300" channel="ekoturk.tr">
+    <title>Gün Ortası</title>
+  </programme>
+  <programme start="20261229043000 +0300" stop="20261229050000 +0300" channel="ekoturk.tr">
+    <title>Otomotiv Dünyası</title>
+  </programme>
+  <programme start="20261229043000 +0300" stop="20261229050000 +0300" channel="ekoturk.tr">
+    <title>Tarım Ve Gıda Ajansı</title>
+  </programme>
+  <programme start="20261229043000 +0300" stop="20261229050000 +0300" channel="ekoturk.tr">
+    <title>Emlak Gündemi</title>
+  </programme>
+  <programme start="20261229050000 +0300" stop="20261229053000 +0300" channel="ekoturk.tr">
+    <title>Yapısal Parite</title>
+  </programme>
+  <programme start="20261229050000 +0300" stop="20261229053000 +0300" channel="ekoturk.tr">
+    <title>Yapay Zeka Çağında Eğitim</title>
+  </programme>
+  <programme start="20261229050000 +0300" stop="20261229053000 +0300" channel="ekoturk.tr">
+    <title>Marka Değeri</title>
+  </programme>
+  <programme start="20261229053000 +0300" stop="20261229060000 +0300" channel="ekoturk.tr">
+    <title>Yönetim Katı</title>
+  </programme>
+  <programme start="20261229060000 +0300" stop="20261229063000 +0300" channel="ekoturk.tr">
+    <title>360 Derece</title>
+  </programme>
+  <programme start="20261229063000 +0300" stop="20261229070000 +0300" channel="ekoturk.tr">
+    <title>Fon Atölyesi</title>
+  </programme>
+  <programme start="20261229063000 +0300" stop="20261229070000 +0300" channel="ekoturk.tr">
+    <title>Her Şeyin Ekonomisi</title>
+  </programme>
+  <programme start="20261229063000 +0300" stop="20261229070000 +0300" channel="ekoturk.tr">
+    <title>İktisattan Çıkış</title>
+  </programme>
+  <programme start="20261229070000 +0300" stop="20261229073000 +0300" channel="ekoturk.tr">
+    <title>Sabah Ekranı</title>
+  </programme>
+  <programme start="20261229070000 +0300" stop="20261229073000 +0300" channel="ekoturk.tr">
+    <title>Yapısal Parite</title>
+  </programme>
+  <programme start="20261229073000 +0300" stop="20261229080000 +0300" channel="ekoturk.tr">
+    <title>Algoritmik Çağ</title>
+  </programme>
+  <programme start="20261229080000 +0300" stop="20261229081000 +0300" channel="ekoturk.tr">
+    <title>Anadolu'nun Yüreğine Dokunanlar</title>
+  </programme>
+  <programme start="20261229081000 +0300" stop="20261229083000 +0300" channel="ekoturk.tr">
+    <title>Her Şeyin Ekonomisi</title>
+  </programme>
+  <programme start="20261229083000 +0300" stop="20261229090000 +0300" channel="ekoturk.tr">
+    <title>Beklenti Raporu</title>
+  </programme>
+  <programme start="20261229090000 +0300" stop="20261229093000 +0300" channel="ekoturk.tr">
+    <title>Castles From Above</title>
+  </programme>
+  <programme start="20261229093000 +0300" stop="20261229100000 +0300" channel="ekoturk.tr">
+    <title>İlk Seans</title>
+  </programme>
+  <programme start="20261229093000 +0300" stop="20261229100000 +0300" channel="ekoturk.tr">
+    <title>Dünyaya Kuş Bakışı Seyir</title>
+  </programme>
+  <programme start="20261229100000 +0300" stop="20261229103000 +0300" channel="ekoturk.tr">
+    <title>Saati Geri Al</title>
+  </programme>
+  <programme start="20261229103000 +0300" stop="20261229110000 +0300" channel="ekoturk.tr">
+    <title>Makro Ekonomi</title>
+  </programme>
+  <programme start="20261229103500 +0300" stop="20261229110000 +0300" channel="ekoturk.tr">
+    <title>Innovation Nation</title>
+  </programme>
+  <programme start="20261229110000 +0300" stop="20261229113000 +0300" channel="ekoturk.tr">
+    <title>Borsa Teknik</title>
+  </programme>
+  <programme start="20261229110000 +0300" stop="20261229114500 +0300" channel="ekoturk.tr">
+    <title>İşt'te Kadın</title>
+  </programme>
+  <programme start="20261229114500 +0300" stop="20261229121500 +0300" channel="ekoturk.tr">
+    <title>Şirket Künyesi</title>
+  </programme>
+  <programme start="20261229120000 +0300" stop="20261229123000 +0300" channel="ekoturk.tr">
+    <title>Gün Ortası</title>
+  </programme>
+  <programme start="20261229120000 +0300" stop="20261229123000 +0300" channel="ekoturk.tr">
+    <title>Kent İklim Sürdürülebilirlik</title>
+  </programme>
+  <programme start="20261229123000 +0300" stop="20261229130000 +0300" channel="ekoturk.tr">
+    <title>360 Derece</title>
+  </programme>
+  <programme start="20261229123000 +0300" stop="20261229130000 +0300" channel="ekoturk.tr">
+    <title>Doğada Türkülerle</title>
+  </programme>
+  <programme start="20261229130000 +0300" stop="20261229133000 +0300" channel="ekoturk.tr">
+    <title>Yapay Zeka Çağında Eğitim</title>
+  </programme>
+  <programme start="20261229130000 +0300" stop="20261229133000 +0300" channel="ekoturk.tr">
+    <title>Mali Mercek</title>
+  </programme>
+  <programme start="20261229130000 +0300" stop="20261229133000 +0300" channel="ekoturk.tr">
+    <title>Kaptan Köşkü</title>
+  </programme>
+  <programme start="20261229133000 +0300" stop="20261229140000 +0300" channel="ekoturk.tr">
+    <title>Tarım Ve Gıda Ajansı</title>
+  </programme>
+  <programme start="20261229133000 +0300" stop="20261229140000 +0300" channel="ekoturk.tr">
+    <title>Emlak Gündemi</title>
+  </programme>
+  <programme start="20261229133000 +0300" stop="20261229140000 +0300" channel="ekoturk.tr">
+    <title>Marka Değeri</title>
+  </programme>
+  <programme start="20261229140000 +0300" stop="20261229143000 +0300" channel="ekoturk.tr">
+    <title>Araştırma Masası</title>
+  </programme>
+  <programme start="20261229140000 +0300" stop="20261229143000 +0300" channel="ekoturk.tr">
+    <title>Zero Waste Kitchen</title>
+  </programme>
+  <programme start="20261229143000 +0300" stop="20261229150000 +0300" channel="ekoturk.tr">
+    <title>Yönetim Katı</title>
+  </programme>
+  <programme start="20261229143000 +0300" stop="20261229150000 +0300" channel="ekoturk.tr">
+    <title>Maden Ve İnsan</title>
+  </programme>
+  <programme start="20261229150000 +0300" stop="20261229153000 +0300" channel="ekoturk.tr">
+    <title>Her Şeyin Ekonomisi</title>
+  </programme>
+  <programme start="20261229150000 +0300" stop="20261229153000 +0300" channel="ekoturk.tr">
+    <title>Halkın Ekonomisi</title>
+  </programme>
+  <programme start="20261229150000 +0300" stop="20261229153000 +0300" channel="ekoturk.tr">
+    <title>Lojistik Dünyası</title>
+  </programme>
+  <programme start="20261229153000 +0300" stop="20261229160000 +0300" channel="ekoturk.tr">
+    <title>Paratoner</title>
+  </programme>
+  <programme start="20261229153000 +0300" stop="20261229160000 +0300" channel="ekoturk.tr">
+    <title>No Luggage</title>
+  </programme>
+  <programme start="20261229160000 +0300" stop="20261229163000 +0300" channel="ekoturk.tr">
+    <title>World's Most Remote Hotels</title>
+  </programme>
+  <programme start="20261229163000 +0300" stop="20261229170000 +0300" channel="ekoturk.tr">
+    <title>Parantez</title>
+  </programme>
+  <programme start="20261229163000 +0300" stop="20261229170000 +0300" channel="ekoturk.tr">
+    <title>Algoritmik Çağ</title>
+  </programme>
+  <programme start="20261229170000 +0300" stop="20261229173000 +0300" channel="ekoturk.tr">
+    <title>Wall Street</title>
+  </programme>
+  <programme start="20261229170000 +0300" stop="20261229173000 +0300" channel="ekoturk.tr">
+    <title>Remarkable Living</title>
+  </programme>
+  <programme start="20261229173000 +0300" stop="20261229180000 +0300" channel="ekoturk.tr">
+    <title>Gün Sonu</title>
+  </programme>
+  <programme start="20261229173000 +0300" stop="20261229180000 +0300" channel="ekoturk.tr">
+    <title>Spor 360</title>
+  </programme>
+  <programme start="20261229180000 +0300" stop="20261229183000 +0300" channel="ekoturk.tr">
+    <title>Us &amp; China When Titans Clash</title>
+  </programme>
+  <programme start="20261229183000 +0300" stop="20261229190000 +0300" channel="ekoturk.tr">
+    <title>Ekotürk +</title>
+  </programme>
+  <programme start="20261229183000 +0300" stop="20261229190000 +0300" channel="ekoturk.tr">
+    <title>Akşam Masası</title>
+  </programme>
+  <programme start="20261229190000 +0300" stop="20261229193000 +0300" channel="ekoturk.tr">
+    <title>Akşam Masası</title>
+  </programme>
+  <programme start="20261229190000 +0300" stop="20261229192000 +0300" channel="ekoturk.tr">
+    <title>Innovation Nation</title>
+  </programme>
+  <programme start="20261229192000 +0300" stop="20261229200000 +0300" channel="ekoturk.tr">
+    <title>Selling Superman</title>
+  </programme>
+  <programme start="20261229200000 +0300" stop="20261229203000 +0300" channel="ekoturk.tr">
+    <title>Paranın İzinden...</title>
+  </programme>
+  <programme start="20261229200000 +0300" stop="20261229203000 +0300" channel="ekoturk.tr">
+    <title>Açık Deniz</title>
+  </programme>
+  <programme start="20261229200000 +0300" stop="20261229203000 +0300" channel="ekoturk.tr">
+    <title>Marka Değeri</title>
+  </programme>
+  <programme start="20261229203000 +0300" stop="20261229210000 +0300" channel="ekoturk.tr">
+    <title>Sour Salty Alive</title>
+  </programme>
+  <programme start="20261229210000 +0300" stop="20261229213000 +0300" channel="ekoturk.tr">
+    <title>Ekonomi Kulübü</title>
+  </programme>
+  <programme start="20261229213000 +0300" stop="20261229223000 +0300" channel="ekoturk.tr">
+    <title>Ve İbrahim Sadri</title>
+  </programme>
+  <programme start="20261229223000 +0300" stop="20261229224000 +0300" channel="ekoturk.tr">
+    <title>Anadolu'nun Yüreğine Dokunanlar</title>
+  </programme>
+  <programme start="20261229224000 +0300" stop="20261229230000 +0300" channel="ekoturk.tr">
+    <title>Yapay Zeka Çağında Eğitim</title>
+  </programme>
+  <programme start="20261229230000 +0300" stop="20261229231500 +0300" channel="ekoturk.tr">
+    <title>Müze Günlüğü</title>
+  </programme>
+  <programme start="20261229231500 +0300" stop="20261229233000 +0300" channel="ekoturk.tr">
+    <title>Kaptan Köşkü</title>
+  </programme>
+  <programme start="20261229233000 +0300" stop="20261230000000 +0300" channel="ekoturk.tr">
+    <title>Marka Değeri</title>
   </programme>
   <programme start="20261229000000 +0300" stop="20261229003000 +0300" channel="eurod.tr">
     <title>Geli̇ni̇m Mutfakta</title>
