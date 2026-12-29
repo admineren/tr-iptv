@@ -1,15 +1,14 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 29 December 2026 08:20 (+0300)
+**Son güncelleme:** 29 December 2026 19:06 (+0300)
 
 ⚠️ **Hata Veren Kanallar**
 
 - **TRT Spor 1**: `HTTP 403`
 - **TRT Spor 2**: `HTTP 403`
 - **TRT Belgesel**: `HTTP 403`
-- **TRT Genç**: `HTTP 403`
+- **Tele 1**: `HTTP 404`
 - **Yaban TV**: `HTTP 403`
-- **Kanal Fırat**: `The read operation timed out`
 
 ---
 
@@ -18,7 +17,7 @@
 | Metrik | Değer |
 |---|---|
 | Toplam kanal | 146 |
-| Çalışan stream | 140/146 |
+| Çalışan stream | 141/146 |
 | EPG'li kanal | 144/146 (%99) |
 | Toplam program | 4456 |
 | EPG tarihi | 2026-12-29 (güncel ✅) |
@@ -40,7 +39,7 @@
 | TRT World | `tv-trtworld` | 1080p | ✅ | ✅ EPG |
 | TRT Kurdî | `tv-trtkurdi` | 1080p | ✅ | ✅ EPG |
 | TRT Diyanet Çocuk | `tv-trtdiyanetcocuk` | 1080p | ✅ | ✅ EPG |
-| TRT Genç | `tv-trtgenc` | HATA | ❌ | ✅ EPG |
+| TRT Genç | `tv-trtgenc` | 1080p | ✅ | ✅ EPG |
 | TRT Arabi | `tv-trtarabi` | 1080p | ✅ | ✅ EPG |
 | TRT EBA İlkokul | `tv-e-okul00` | 720p | ✅ | ✅ EPG |
 | TRT EBA Ortaokul | `tv-e-okul01` | 720p | ✅ | ✅ EPG |
@@ -83,7 +82,7 @@
 | Halk TV | `` | 1080p | ✅ | ✅ EPG |
 | KRT | `` | 720p | ✅ | ✅ EPG |
 | TV100 | `` | 720p | ✅ | ✅ EPG |
-| Tele 1 | `` | 720p | ✅ | ✅ EPG |
+| Tele 1 | `` | HATA | ❌ | ✅ EPG |
 | Ülke TV | `` | 720p | ✅ | ✅ EPG |
 | TGRT Haber | `` | 1080p | ✅ | ✅ EPG |
 | Haber Global | `` | 720p | ✅ | ✅ EPG |
@@ -141,7 +140,7 @@
 | Kanal 12 | `` | 1080p | ✅ | ✅ EPG |
 | Kanal 15 | `` | 1080p | ✅ | ✅ EPG |
 | Kanal 58 | `` | 1080p | ✅ | ✅ EPG |
-| Kanal Fırat | `` | HATA | ❌ | ✅ EPG |
+| Kanal Fırat | `` | 1080p | ✅ | ✅ EPG |
 | Kay TV | `` | 1080p | ✅ | ✅ EPG |
 | Kent Türk TV | `` | 1080p | ✅ | ✅ EPG |
 | Konya Olay TV | `` | 1080p | ✅ | ✅ EPG |
@@ -180,4 +179,4 @@
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-29 08:20*
+*Otomatik oluşturulmuştur — 2026-12-29 19:06*

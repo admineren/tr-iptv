@@ -45,8 +45,10 @@ https://tv-trtkurdi.medya.trt.com.tr/master_720.m3u8
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="trtdiyanetcocuk.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/16370726.png" group-title="Çocuk",TRT Diyanet Çocuk (720p)
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
-#EXTINF:-1 tvg-id="trtgenc.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/trtgenc-logo-yeni-21660543.png" group-title="Ulusal",TRT Genç (HATA)
+#EXTINF:-1 tvg-id="trtgenc.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/trtgenc-logo-yeni-21660543.png" group-title="Ulusal",TRT Genç (1080p)
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="trtgenc.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trtportal/trtgenc-logo-yeni-21660543.png" group-title="Ulusal",TRT Genç (720p)
+https://tv-trtgenc.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="trtarabi.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027905.png" group-title="Uluslararası",TRT Arabi (1080p)
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="trtarabi.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027905.png" group-title="Uluslararası",TRT Arabi (720p)
@@ -137,7 +139,7 @@ https://halktv-live.daioncdn.net/halktv/halktv.m3u8
 https://www.youtube.com/watch?v=UXLLOPSixVY
 #EXTINF:-1 tvg-id="tv100.tr" tvg-logo="https://televizyon.com.tr/logos/tv-100.webp" group-title="Haber",TV100 (720p)
 https://www.youtube.com/watch?v=4WSvLRk83-c
-#EXTINF:-1 tvg-id="tele1.tr" tvg-logo="https://televizyon.com.tr/logos/tele-1.webp" group-title="Haber",Tele 1 (720p)
+#EXTINF:-1 tvg-id="tele1.tr" tvg-logo="https://televizyon.com.tr/logos/tele-1.webp" group-title="Haber",Tele 1 (HATA)
 https://tele1-live.ercdn.net/tele1/tele1.m3u8
 #EXTINF:-1 tvg-id="ulketv.tr" tvg-logo="https://televizyon.com.tr/logos/ulke-tv.webp" group-title="Haber",Ülke TV (720p)
 https://www.youtube.com/watch?v=ZjNKzPq0Fww
@@ -253,7 +255,7 @@ https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/chunks.m3u8
 https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/chunks.m3u8
 #EXTINF:-1 tvg-id="kanal58.tr" tvg-logo="https://televizyon.com.tr/logos/kanal-58.webp" group-title="Ulusal",Kanal 58 (1080p)
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/chunks.m3u8
-#EXTINF:-1 tvg-id="kanalfirat.tr" tvg-logo="https://televizyon.com.tr/logos/kanal-firat.webp" group-title="Ulusal",Kanal Fırat (HATA)
+#EXTINF:-1 tvg-id="kanalfirat.tr" tvg-logo="https://televizyon.com.tr/logos/kanal-firat.webp" group-title="Ulusal",Kanal Fırat (1080p)
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/chunks.m3u8
 #EXTINF:-1 tvg-id="kaytv.tr" tvg-logo="https://s.kaytv.com.tr/dosya/logo/kay-tv-og.jpg" group-title="Ulusal",Kay TV (1080p)
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/chunks.m3u8
