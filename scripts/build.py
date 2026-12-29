@@ -71,33 +71,55 @@ def fetch_url(url, timeout=30):
 
 
 def resolve_youtube_live(youtube_url):
-    """yt-dlp ile YouTube canli yayinindan en yuksek kaliteli HLS URL'sini cikarir."""
-    import subprocess, json
-    try:
-        result = subprocess.run(
-            ['yt-dlp', '-j', '--no-playlist', youtube_url],
-            capture_output=True, text=True, timeout=30
-        )
-        if result.returncode != 0:
+    """yt-dlp ile YouTube canli yayinindan en yuksek kaliteli HLS URL'sini cikarir.
+    Rate-limit/gecici hatalara karsi 2 kez dener, alternatif formatlari da arar."""
+    import subprocess, json, time
+    for attempt in range(2):
+        try:
+            result = subprocess.run(
+                ['yt-dlp', '-j', '--no-playlist', '--no-warnings',
+                 '--extractor-retries', '3', youtube_url],
+                capture_output=True, text=True, timeout=45
+            )
+            if result.returncode == 0:
+                data = json.loads(result.stdout)
+                best_hls = None
+                best_height = 0
+                for fmt in data.get('formats', []):
+                    url = fmt.get('url', '')
+                    h = fmt.get('height', 0) or 0
+                    # HLS (m3u8) veya direkt HTTP stream URL'lerini dene
+                    if ('m3u8' in url or 'googlevideo.com' in url) and h >= best_height and h <= 2160:
+                        best_hls = url
+                        best_height = h
+                if best_hls:
+                    return best_hls, best_height
+                # Son care: format yoksa 'url' alanini dene
+                direct_url = data.get('url', '')
+                if direct_url and 'googlevideo.com' in direct_url:
+                    return direct_url, 720
+                return None, "HLS format bulunamadi"
+            if attempt == 0:
+                time.sleep(2)  # Rate-limit asimi icin bekle
+                continue
             return None, f"yt-dlp: {result.stderr[:200]}"
-        data = json.loads(result.stdout)
-        best_hls = None
-        best_height = 0
-        for fmt in data.get('formats', []):
-            url = fmt.get('url', '')
-            h = fmt.get('height', 0) or 0
-            if 'm3u8' in url and h >= best_height and h <= 2160:
-                best_hls = url
-                best_height = h
-        if best_hls:
-            return best_hls, best_height
-        return None, "HLS format bulunamadi"
-    except FileNotFoundError:
-        return None, "yt-dlp kurulu degil"
-    except Exception as e:
-        return None, str(e)
-
-
+        except FileNotFoundError:
+            return None, "yt-dlp kurulu degil"
+        except json.JSONDecodeError:
+            if attempt == 0:
+                time.sleep(2)
+                continue
+            return None, "yt-dlp JSON parse hatasi"
+        except subprocess.TimeoutExpired:
+            if attempt == 0:
+                time.sleep(2)
+                continue
+            return None, "yt-dlp zaman asimi"
+        except Exception as e:
+            if attempt == 0:
+                time.sleep(2)
+                continue
+            return None, str(e)
 def get_stream_info(subdomain, stream_url_override=None, stream_url_fallback=None):
     import urllib.request, ssl
     ctx = ssl.create_default_context()
@@ -179,9 +201,30 @@ def get_stream_info(subdomain, stream_url_override=None, stream_url_fallback=Non
     return (("HATA", False, reason), primary_url)
 
 
+def load_existing_playlist_urls():
+    """Mevcut playlist.m3u'daki kanal -> stream URL eslemesini dondurur."""
+    urls = {}
+    if not os.path.isfile(M3U_FILE):
+        return urls
+    with open(M3U_FILE, "r", encoding="utf-8") as f:
+        lines = f.readlines()
+    current_id = None
+    for line in lines:
+        m = re.search(r'tvg-id="([^"]+)"', line)
+        if m:
+            current_id = m.group(1)
+        elif current_id and line.strip() and not line.startswith("#") and not line.startswith("#EXTM3U"):
+            urls[current_id] = line.strip()
+            current_id = None
+    return urls
+
+
 def build_m3u(channels, write=True):
     """channels listesindeki kanallari test edip stream bilgilerini dondurur.
     write=True ise playlist.m3u'yu bastan yazar, False ise sadece bilgi dondurur."""
+    # YouTube kanallari icin eski HLS U**'lerini yukle (yt-dlp basarisiz olursa kullanilacak)
+    old_urls = load_existing_playlist_urls()
+
     lines = [f'#EXTM3U x-tvg-url="{EPG_URL}"']
     channel_streams = {}
     for ch in channels:
@@ -195,15 +238,22 @@ def build_m3u(channels, write=True):
         stream_url_720_override = ch.get("stream_url_720")
         (max_res, has_higher, error_msg), master_url = get_stream_info(sub, stream_url_override, stream_url_720_override)
 
-        # YouTube kanallari: HLS cozulmusse kullan, cozulemezse orijinal URL'yi ekle
+        # YouTube kanallari: HLS cozulmusse kullan, cozulemezse eski HLS U**'sini koru
         is_youtube = stream_url_override and ('youtube.com/watch' in stream_url_override or 'youtu.be' in stream_url_override)
         if is_youtube:
             if error_msg:
-                # HLS cozulemedi -> orijinal YouTube URL'sini kullan (VLC'de acilir)
-                master_url = stream_url_override
-                max_res = "720p"
-                error_msg = None  # Kanali hatali isaretleme, sadece YouTube URL olarak ekle
-                print(f"  [m3u] {name}: HLS cozulemedi, YouTube URL eklendi ({stream_url_override})")
+                # HLS cozulemedi -> eski HLS U**'sini dene (varsa)
+                old_url = old_urls.get(tvg_id, "")
+                if old_url and 'googlevideo.com' in old_url:
+                    master_url = old_url
+                    print(f"  [m3u] {name}: yt-dlp basarisiz, eski HLS U** korundu")
+                    error_msg = None
+                else:
+                    # Hic HLS yoksa orijinal YouTube URL'sini kullan (VLC'de acilir)
+                    master_url = stream_url_override
+                    max_res = "720p"
+                    error_msg = None
+                    print(f"  [m3u] {name}: HLS cozulemedi, YouTube URL eklendi ({stream_url_override})")
             else:
                 print(f"  [m3u] {name}: HLS cozuldu ({max_res})")
 
