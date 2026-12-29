@@ -1,14 +1,10 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 29 December 2026 19:06 (+0300)
+**Son güncelleme:** 29 December 2026 22:54 (+0300)
 
 ⚠️ **Hata Veren Kanallar**
 
-- **TRT Spor 1**: `HTTP 403`
-- **TRT Spor 2**: `HTTP 403`
-- **TRT Belgesel**: `HTTP 403`
 - **Tele 1**: `HTTP 404`
-- **Yaban TV**: `HTTP 403`
 
 ---
 
@@ -17,7 +13,7 @@
 | Metrik | Değer |
 |---|---|
 | Toplam kanal | 146 |
-| Çalışan stream | 141/146 |
+| Çalışan stream | 145/146 |
 | EPG'li kanal | 144/146 (%99) |
 | Toplam program | 4456 |
 | EPG tarihi | 2026-12-29 (güncel ✅) |
@@ -29,9 +25,9 @@
 | TRT 1 | `tv-trt1` | 1080p | ✅ | ✅ EPG |
 | TRT 2 | `tv-trt2` | 1080p | ✅ | ✅ EPG |
 | TRT Haber | `tv-trthaber` | 1080p | ✅ | ✅ EPG |
-| TRT Spor 1 | `tv-trtspor1` | HATA | ❌ | ✅ EPG |
-| TRT Spor 2 | `tv-trtspor2` | HATA | ❌ | ✅ EPG |
-| TRT Belgesel | `tv-trtbelgesel` | HATA | ❌ | ✅ EPG |
+| TRT Spor 1 | `tv-trtspor1` | 1080p | ✅ | ✅ EPG |
+| TRT Spor 2 | `tv-trtspor2` | 1080p | ✅ | ✅ EPG |
+| TRT Belgesel | `tv-trtbelgesel` | 1080p | ✅ | ✅ EPG |
 | TRT Çocuk | `tv-trtcocuk` | 1080p | ✅ | ✅ EPG |
 | TRT Müzik | `tv-trtmuzik` | 1080p | ✅ | ✅ EPG |
 | TRT Türk | `tv-trtturk` | 1080p | ✅ | ✅ EPG |
@@ -56,19 +52,19 @@
 | Teve2 | `` | 720p | ✅ | ✅ EPG |
 | Dream Türk | `` | 720p | ✅ | ✅ EPG |
 | Euro D | `` | 720p | ✅ | ✅ EPG |
-| DMAX | `` | 720p | ✅ | ✅ EPG |
-| TLC | `` | 720p | ✅ | ✅ EPG |
+| DMAX | `` | 1080p | ✅ | ✅ EPG |
+| TLC | `` | 1080p | ✅ | ✅ EPG |
 | Minika Çocuk | `` | 720p | ✅ | ✅ EPG |
 | Minika Go | `` | 720p | ✅ | ✅ EPG |
-| beIN Sports Haber | `` | 720p | ✅ | ✅ EPG |
-| Sıfır Bir | `` | 720p | ✅ | ✅ EPG |
+| beIN Sports Haber | `` | 1080p | ✅ | ✅ EPG |
+| Sıfır Bir | `` | 1080p | ✅ | ✅ EPG |
 | FIFA+ | `` | 720p | ✅ | ✅ EPG |
 | FIFA+ Women | `` | 720p | ✅ | ✅ EPG |
 | beIN SPORTS XTRA (EN) | `` | 1080p | ✅ | ✅ EPG |
-| Eşref Rüya | `` | 720p | ✅ | ✅ EPG |
-| Medcezir | `` | 720p | ✅ | ✅ EPG |
-| Kuzey Güney | `` | 720p | ✅ | ✅ EPG |
-| Kurtlar Vadisi | `` | 720p | ✅ | ✅ EPG |
+| Eşref Rüya | `` | 1080p | ✅ | ✅ EPG |
+| Medcezir | `` | 1080p | ✅ | ✅ EPG |
+| Kuzey Güney | `` | 1080p | ✅ | ✅ EPG |
+| Kurtlar Vadisi | `` | 1080p | ✅ | ✅ EPG |
 | Show TV | `` | 1080p | ✅ | ✅ EPG |
 | NOW TV | `` | 720p | ✅ | ✅ EPG |
 | Star TV | `` | 720p | ✅ | ✅ EPG |
@@ -80,15 +76,15 @@
 | Kanal 7 | `` | 1080p | ✅ | ✅ EPG |
 | 360 | `` | 1080p | ✅ | ✅ EPG |
 | Halk TV | `` | 1080p | ✅ | ✅ EPG |
-| KRT | `` | 720p | ✅ | ✅ EPG |
-| TV100 | `` | 720p | ✅ | ✅ EPG |
+| KRT | `` | 1080p | ✅ | ✅ EPG |
+| TV100 | `` | 1080p | ✅ | ✅ EPG |
 | Tele 1 | `` | HATA | ❌ | ✅ EPG |
-| Ülke TV | `` | 720p | ✅ | ✅ EPG |
+| Ülke TV | `` | 1080p | ✅ | ✅ EPG |
 | TGRT Haber | `` | 1080p | ✅ | ✅ EPG |
-| Haber Global | `` | 720p | ✅ | ✅ EPG |
-| Habertürk | `` | 720p | ✅ | ✅ EPG |
+| Haber Global | `` | 1080p | ✅ | ✅ EPG |
+| Habertürk | `` | 1080p | ✅ | ✅ EPG |
 | NTV | `` | 1080p | ✅ | ✅ EPG |
-| Sözcü TV | `` | 720p | ✅ | ✅ EPG |
+| Sözcü TV | `` | 1080p | ✅ | ✅ EPG |
 | TV4 | `` | 1080p | ✅ | ✅ EPG |
 | Tivi6 | `` | 720p | ✅ | ✅ EPG |
 | Bengütürk | `` | 720p | ✅ | ✅ EPG |
@@ -108,8 +104,8 @@
 | Kanal B | `` | 1080p | ✅ | ✅ EPG |
 | Kanal Avrupa | `` | 1080p | ✅ | ✅ EPG |
 | Kanal 23 | `` | 1080p | ✅ | ✅ EPG |
-| Yaban TV | `` | HATA | ❌ | ✅ EPG |
-| Flash Haber | `` | 720p | ✅ | ✅ EPG |
+| Yaban TV | `` | 720p | ✅ | ✅ EPG |
+| Flash Haber | `` | 1080p | ✅ | ✅ EPG |
 | On6 TV | `` | 720p | ✅ | ✅ EPG |
 | Kanal V | `` | 720p | ✅ | ✅ EPG |
 | BRT 1 | `` | 1080p | ✅ | ✅ EPG |
@@ -121,11 +117,11 @@
 | Sim TV | `` | 1080p | ✅ | ✅ EPG |
 | TV 2020 | `` | 1080p | ✅ | ✅ EPG |
 | Kanal 26 | `` | 1080p | ✅ | ✅ EPG |
-| FMTV | `` | 720p | ✅ | ✅ EPG |
+| FMTV | `` | 1080p | ✅ | ✅ EPG |
 | Meltem TV | `` | 720p | ✅ | ✅ EPG |
 | TürkHaber TV | `` | 1080p | ✅ | ✅ EPG |
 | Çiftçi TV | `` | 1080p | ✅ | ✅ EPG |
-| Semerkand TV | `` | 720p | ✅ | ✅ EPG |
+| Semerkand TV | `` | 1080p | ✅ | ✅ EPG |
 | Power TV | `` | 720p | ✅ | ✅ EPG |
 | Kanal 7 Avrupa | `` | 720p | ✅ | ✅ EPG |
 | Tvnet | `` | 720p | ✅ | ✅ EPG |
@@ -179,4 +175,4 @@
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-29 19:06*
+*Otomatik oluşturulmuştur — 2026-12-29 22:54*
