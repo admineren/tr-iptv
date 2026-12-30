@@ -3,10 +3,8 @@
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="trt1.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/10660277.png" group-title="Ulusal",TRT 1 (720p)
 https://tv-trt1.medya.trt.com.tr/master_720.m3u8
-#EXTINF:-1 tvg-id="trt2.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027954.png" group-title="Ulusal",TRT 2 (1080p)
+#EXTINF:-1 tvg-id="trt2.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027954.png" group-title="Ulusal",TRT 2 (HATA)
 https://tv-trt2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="trt2.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/7027954.png" group-title="Ulusal",TRT 2 (720p)
-https://tv-trt2.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="trthaber.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/8971102.png" group-title="Haber",TRT Haber (1080p)
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="trthaber.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/8971102.png" group-title="Haber",TRT Haber (720p)
@@ -17,8 +15,10 @@ https://tv-trtspor1.medya.trt.com.tr/master.m3u8
 https://tv-trtspor2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="trtbelgesel.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/8114410.png" group-title="Belgesel",TRT Belgesel (HATA)
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="trtcocuk.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/13060701.png" group-title="Çocuk",TRT Çocuk (HATA)
+#EXTINF:-1 tvg-id="trtcocuk.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/13060701.png" group-title="Çocuk",TRT Çocuk (1080p)
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="trtcocuk.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/13060701.png" group-title="Çocuk",TRT Çocuk (720p)
+https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="trtmuzik.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/12382043.png" group-title="Müzik",TRT Müzik (1080p)
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="trtmuzik.tr" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/12382043.png" group-title="Müzik",TRT Müzik (720p)
@@ -215,7 +215,7 @@ https://edge.kuzeykibrissmart.tv/tv2020/bant1/chunks.m3u8
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/chunks.m3u8
 #EXTINF:-1 tvg-id="fmtv.tr" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kv7TOpRy8qd3gRpz5BAlJLcKcxlv4eeXXkUtVYPlZ3TX0=s900-c-k-c0x00ffffff-no-rj" group-title="Ulusal",FMTV (HATA)
 https://rr2---sn-u0g3uxax3-xnce7.googlevideo.com/videoplayback?expire=1798595875&ei=wxA0a8GnBcP3xN8PibK2iQQ&ip=85.110.193.34&id=o-AD3IEKvFAH4yL6y90YHcv5EsJa-6oHxl3a_kw-FHI9m9&itag=137&aitags=134%2C136%2C137%2C160%2C243&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=240&met=1798574275%2C&mh=J6&mm=31%2C29&mn=sn-u0g3uxax3-xnce7%2Csn-ajnv45-5p&ms=au%2Crdu&mv=m&mvi=2&pl=21&rms=au%2Cau&pcm2=no&initcwndbps=1738375&bui=AZIlyCi5xx9-15nKQnLU9JR668i2thAx29gWccEtiARbD6kQ9Q1NjqMwgNdui_BGPVoFxS0blxrCaWeW&vprv=1&svpuc=1&mime=video%2Fmp4&ns=WNgm0Gz4EDO-5SzSlyK7tGUb&rqh=1&gir=yes&clen=2364657518&dur=10042.066&lmt=1798541261170786&mt=1798573794&fvip=2&epbp=1&keepalive=yes&lmw=1&fexp=51565116%2C52227521&c=TVHTML5&sefc=1&txp=7209224&n=VWBLYqNE9SPlnQ&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Cns%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgG_cvCSvJVmm2ZeNssvm9Ci2KQP8Py2mTWtJRUTXJZ6UCICryGTTRAT0j1prLtgbNt060FA8Kief5eu00-C2Oohys&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIhAOszWiEex4XnpjX_y5eG69_ENeuv6EXq3sdDduvHuG6VAiB7H6-wEu69BGQkBm5IF2Aw4gzHT7p_TM7yFUwqDgm2HA%3D%3D
-#EXTINF:-1 tvg-id="meltemtv.tr" tvg-logo="https://meltemtv.com.tr/uploads/favicon.jpg" group-title="Ulusal",Meltem TV (720p)
+#EXTINF:-1 tvg-id="meltemtv.tr" tvg-logo="https://meltemtv.com.tr/uploads/favicon.jpg" group-title="Ulusal",Meltem TV (HATA)
 https://vhxyrsly.rocketcdn.com/meltemtv/meltemtv.m3u8
 #EXTINF:-1 tvg-id="turkhaber.tr" tvg-logo="" group-title="Haber",TürkHaber TV (1080p)
 https://edge2.taksimbilisim.com/turkhaber/bant1/chunks.m3u8
