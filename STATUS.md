@@ -1,15 +1,15 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 31 December 2026 14:45 (+0300)
+**Son güncelleme:** 31 December 2026 22:15 (+0300)
 
 ⚠️ **Hata Veren Kanallar**
 
+- **TRT 2**: `HTTP 403`
 - **TRT Spor 1**: `HTTP 403`
 - **TRT Spor 2**: `HTTP 403`
 - **TRT Belgesel**: `HTTP 403`
 - **Tele 1**: `HTTP 404`
 - **Yaban TV**: `HTTP 403`
-- **Meltem TV**: `HTTP 404`
 
 ---
 
@@ -28,7 +28,7 @@
 | Kanal | Subdomain/Stream | Çözünürlük | Stream | EPG |
 |---|---|---|---|---|
 | TRT 1 | `tv-trt1` | 1080p | ✅ | ✅ EPG |
-| TRT 2 | `tv-trt2` | 1080p | ✅ | ✅ EPG |
+| TRT 2 | `tv-trt2` | HATA | ❌ | ✅ EPG |
 | TRT Haber | `tv-trthaber` | 1080p | ✅ | ✅ EPG |
 | TRT Spor 1 | `tv-trtspor1` | HATA | ❌ | ✅ EPG |
 | TRT Spor 2 | `tv-trtspor2` | HATA | ❌ | ✅ EPG |
@@ -123,7 +123,7 @@
 | TV 2020 | `` | 1080p | ✅ | ✅ EPG |
 | Kanal 26 | `` | 1080p | ✅ | ✅ EPG |
 | FMTV | `` | HATA | ✅ | ✅ EPG |
-| Meltem TV | `` | HATA | ❌ | ✅ EPG |
+| Meltem TV | `` | 720p | ✅ | ✅ EPG |
 | TürkHaber TV | `` | 1080p | ✅ | ✅ EPG |
 | Çiftçi TV | `` | 1080p | ✅ | ✅ EPG |
 | Semerkand TV | `` | HATA | ✅ | ✅ EPG |
@@ -180,4 +180,4 @@
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-31 14:45*
+*Otomatik oluşturulmuştur — 2026-12-31 22:15*
