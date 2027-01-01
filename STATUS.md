@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 01 January 2027 14:59 (+0300)
+**Son güncelleme:** 01 January 2027 22:34 (+0300)
 
 ⚠️ **Hata Veren Kanallar**
 
@@ -10,7 +10,8 @@
 - **TRT Belgesel**: `HTTP 403`
 - **Tele 1**: `HTTP 404`
 - **Yaban TV**: `HTTP 403`
-- **Mercan TV**: `HTTP 404`
+- **Deniz Postası TV**: `HTTP 404`
+- **Mercan TV**: `The read operation timed out`
 
 ---
 
@@ -19,7 +20,7 @@
 | Metrik | Değer |
 |---|---|
 | Toplam kanal | 146 |
-| Çalışan stream | 139/146 |
+| Çalışan stream | 138/146 |
 | EPG'li kanal | 144/146 (%99) |
 | Toplam program | 2992 |
 | EPG tarihi | 2027-01-01 (güncel ✅) |
@@ -134,7 +135,7 @@
 | TJK TV | `` | 1080p | ✅ | ✅ EPG |
 | Anadolu Net TV | `` | 1080p | ✅ | ✅ EPG |
 | Tempo TV | `` | 1080p | ✅ | ✅ EPG |
-| Deniz Postası TV | `` | 1080p | ✅ | ✅ EPG |
+| Deniz Postası TV | `` | HATA | ❌ | ✅ EPG |
 | Erciyes TV | `` | 1080p | ✅ | ✅ EPG |
 | GRT | `` | 1080p | ✅ | ✅ EPG |
 | Hunat TV | `` | 1080p | ✅ | ✅ EPG |
@@ -181,4 +182,4 @@
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2027-01-01 14:59*
+*Otomatik oluşturulmuştur — 2027-01-01 22:34*
