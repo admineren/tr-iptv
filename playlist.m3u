@@ -265,7 +265,7 @@ https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/chunks.m3u
 https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8
 #EXTINF:-1 tvg-id="lifetv.tr" tvg-logo="https://www.lifetv.com.tr/favicon.png" group-title="Ulusal",Life TV (1080p)
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/chunks.m3u8
-#EXTINF:-1 tvg-id="mercantv.tr" tvg-logo="https://televizyon.com.tr/logos/mercan-tv.webp" group-title="Ulusal",Mercan TV (1080p)
+#EXTINF:-1 tvg-id="mercantv.tr" tvg-logo="https://televizyon.com.tr/logos/mercan-tv.webp" group-title="Ulusal",Mercan TV (HATA)
 https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/chunks.m3u8
 #EXTINF:-1 tvg-id="mavikaradeniz.tr" tvg-logo="" group-title="Ulusal",Mavi Karadeniz (1080p)
 https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/chunks.m3u8

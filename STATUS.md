@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 31 December 2026 22:15 (+0300)
+**Son güncelleme:** 01 January 2027 04:02 (+0300)
 
 ⚠️ **Hata Veren Kanallar**
 
@@ -10,6 +10,7 @@
 - **TRT Belgesel**: `HTTP 403`
 - **Tele 1**: `HTTP 404`
 - **Yaban TV**: `HTTP 403`
+- **Mercan TV**: `The read operation timed out`
 
 ---
 
@@ -18,10 +19,10 @@
 | Metrik | Değer |
 |---|---|
 | Toplam kanal | 146 |
-| Çalışan stream | 140/146 |
-| EPG'li kanal | 144/146 (%99) |
-| Toplam program | 3199 |
-| EPG tarihi | 2026-12-31 (güncel ✅) |
+| Çalışan stream | 139/146 |
+| EPG'li kanal | 80/146 (%55) |
+| Toplam program | 2992 |
+| EPG tarihi | 2027-01-01 (yeniden çekildi) |
 
 ## Kanallar
 
@@ -40,7 +41,7 @@
 | TRT World | `tv-trtworld` | 1080p | ✅ | ✅ EPG |
 | TRT Kurdî | `tv-trtkurdi` | 1080p | ✅ | ✅ EPG |
 | TRT Diyanet Çocuk | `tv-trtdiyanetcocuk` | 1080p | ✅ | ✅ EPG |
-| TRT Genç | `tv-trtgenc` | 1080p | ✅ | ✅ EPG |
+| TRT Genç | `tv-trtgenc` | 1080p | ✅ | ❌ EPG yok |
 | TRT Arabi | `tv-trtarabi` | 1080p | ✅ | ✅ EPG |
 | TRT EBA İlkokul | `tv-e-okul00` | 720p | ✅ | ✅ EPG |
 | TRT EBA Ortaokul | `tv-e-okul01` | 720p | ✅ | ✅ EPG |
@@ -62,20 +63,20 @@
 | Minika Çocuk | `` | 720p | ✅ | ✅ EPG |
 | Minika Go | `` | 720p | ✅ | ✅ EPG |
 | beIN Sports Haber | `` | HATA | ✅ | ✅ EPG |
-| Sıfır Bir | `` | HATA | ✅ | ✅ EPG |
-| FIFA+ | `` | 720p | ✅ | ✅ EPG |
-| FIFA+ Women | `` | 720p | ✅ | ✅ EPG |
-| beIN SPORTS XTRA (EN) | `` | 1080p | ✅ | ✅ EPG |
-| Eşref Rüya | `` | HATA | ✅ | ✅ EPG |
-| Medcezir | `` | HATA | ✅ | ✅ EPG |
-| Kuzey Güney | `` | HATA | ✅ | ✅ EPG |
-| Kurtlar Vadisi | `` | HATA | ✅ | ✅ EPG |
+| Sıfır Bir | `` | HATA | ✅ | ❌ EPG yok |
+| FIFA+ | `` | 720p | ✅ | ❌ EPG yok |
+| FIFA+ Women | `` | 720p | ✅ | ❌ EPG yok |
+| beIN SPORTS XTRA (EN) | `` | 1080p | ✅ | ❌ EPG yok |
+| Eşref Rüya | `` | HATA | ✅ | ❌ EPG yok |
+| Medcezir | `` | HATA | ✅ | ❌ EPG yok |
+| Kuzey Güney | `` | HATA | ✅ | ❌ EPG yok |
+| Kurtlar Vadisi | `` | HATA | ✅ | ❌ EPG yok |
 | Show TV | `` | 1080p | ✅ | ✅ EPG |
 | NOW TV | `` | 720p | ✅ | ✅ EPG |
 | Star TV | `` | 720p | ✅ | ✅ EPG |
 | TV8 | `` | 1080p | ✅ | ✅ EPG |
 | Beyaz TV | `` | 1080p | ✅ | ✅ EPG |
-| Euro Star | `` | 720p | ✅ | ✅ EPG |
+| Euro Star | `` | 720p | ✅ | ❌ EPG yok |
 | TV8,5 | `` | 1080p | ✅ | ✅ EPG |
 | FB TV | `` | 720p | ✅ | ✅ EPG |
 | Kanal 7 | `` | 1080p | ✅ | ✅ EPG |
@@ -97,87 +98,87 @@
 | Kon TV | `` | 720p | ✅ | ✅ EPG |
 | BiKanal | `` | 720p | ✅ | ✅ EPG |
 | Sıfır TV | `` | 720p | ✅ | ✅ EPG |
-| Türkmeneli TV | `` | 1080p | ✅ | ✅ EPG |
+| Türkmeneli TV | `` | 1080p | ✅ | ❌ EPG yok |
 | 24 TV | `` | 1080p | ✅ | ✅ EPG |
 | ShowMax TV | `` | 1080p | ✅ | ✅ EPG |
 | Akit TV | `` | HATA | ✅ | ✅ EPG |
-| TV42 | `` | 480p | ✅ | ✅ EPG |
+| TV42 | `` | 480p | ✅ | ❌ EPG yok |
 | HT Spor | `` | 1080p | ✅ | ✅ EPG |
 | TYT Türk | `` | 720p | ✅ | ✅ EPG |
 | AS TV | `` | 1080p | ✅ | ✅ EPG |
 | Lider Haber | `` | HATA | ✅ | ✅ EPG |
-| Kanal B | `` | 1080p | ✅ | ✅ EPG |
+| Kanal B | `` | 1080p | ✅ | ❌ EPG yok |
 | Kanal Avrupa | `` | 1080p | ✅ | ✅ EPG |
 | Kanal 23 | `` | 1080p | ✅ | ✅ EPG |
 | Yaban TV | `` | HATA | ❌ | ✅ EPG |
 | Flash Haber | `` | HATA | ✅ | ✅ EPG |
-| On6 TV | `` | 720p | ✅ | ✅ EPG |
-| Kanal V | `` | 720p | ✅ | ✅ EPG |
+| On6 TV | `` | 720p | ✅ | ❌ EPG yok |
+| Kanal V | `` | 720p | ✅ | ❌ EPG yok |
 | BRT 1 | `` | 1080p | ✅ | ✅ EPG |
 | BRT 2 | `` | 1080p | ✅ | ✅ EPG |
-| Ada TV | `` | 1080p | ✅ | ✅ EPG |
+| Ada TV | `` | 1080p | ✅ | ❌ EPG yok |
 | Kıbrıs Genç TV | `` | 1080p | ✅ | ✅ EPG |
 | Kanal T | `` | 1080p | ✅ | ✅ EPG |
-| Kıbrıs TV | `` | 1080p | ✅ | ✅ EPG |
-| Sim TV | `` | 1080p | ✅ | ✅ EPG |
-| TV 2020 | `` | 1080p | ✅ | ✅ EPG |
-| Kanal 26 | `` | 1080p | ✅ | ✅ EPG |
-| FMTV | `` | HATA | ✅ | ✅ EPG |
-| Meltem TV | `` | 720p | ✅ | ✅ EPG |
-| TürkHaber TV | `` | 1080p | ✅ | ✅ EPG |
+| Kıbrıs TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Sim TV | `` | 1080p | ✅ | ❌ EPG yok |
+| TV 2020 | `` | 1080p | ✅ | ❌ EPG yok |
+| Kanal 26 | `` | 1080p | ✅ | ❌ EPG yok |
+| FMTV | `` | HATA | ✅ | ❌ EPG yok |
+| Meltem TV | `` | 720p | ✅ | ❌ EPG yok |
+| TürkHaber TV | `` | 1080p | ✅ | ❌ EPG yok |
 | Çiftçi TV | `` | 1080p | ✅ | ✅ EPG |
-| Semerkand TV | `` | HATA | ✅ | ✅ EPG |
-| Power TV | `` | 720p | ✅ | ✅ EPG |
+| Semerkand TV | `` | HATA | ✅ | ❌ EPG yok |
+| Power TV | `` | 720p | ✅ | ❌ EPG yok |
 | Kanal 7 Avrupa | `` | 720p | ✅ | ✅ EPG |
 | Tvnet | `` | 720p | ✅ | ✅ EPG |
-| TJK TV | `` | 1080p | ✅ | ✅ EPG |
-| Anadolu Net TV | `` | 1080p | ✅ | ✅ EPG |
-| Tempo TV | `` | 1080p | ✅ | ✅ EPG |
-| Deniz Postası TV | `` | 1080p | ✅ | ✅ EPG |
-| Erciyes TV | `` | 1080p | ✅ | ✅ EPG |
-| GRT | `` | 1080p | ✅ | ✅ EPG |
-| Hunat TV | `` | 1080p | ✅ | ✅ EPG |
-| Diyar TV | `` | 1080p | ✅ | ✅ EPG |
-| Kanal 12 | `` | 1080p | ✅ | ✅ EPG |
-| Kanal 15 | `` | 1080p | ✅ | ✅ EPG |
-| Kanal 58 | `` | 1080p | ✅ | ✅ EPG |
-| Kanal Fırat | `` | 1080p | ✅ | ✅ EPG |
-| Kay TV | `` | 1080p | ✅ | ✅ EPG |
-| Kent Türk TV | `` | 1080p | ✅ | ✅ EPG |
-| Konya Olay TV | `` | 1080p | ✅ | ✅ EPG |
-| Koza TV | `` | 1080p | ✅ | ✅ EPG |
-| Life TV | `` | 1080p | ✅ | ✅ EPG |
-| Mercan TV | `` | 1080p | ✅ | ✅ EPG |
-| Mavi Karadeniz | `` | 1080p | ✅ | ✅ EPG |
-| Olay Türk | `` | 1080p | ✅ | ✅ EPG |
-| On4 TV | `` | 1080p | ✅ | ✅ EPG |
-| Sat7 Türk | `` | 1080p | ✅ | ✅ EPG |
-| Sun RTV | `` | 1080p | ✅ | ✅ EPG |
-| Ton TV | `` | 1080p | ✅ | ✅ EPG |
-| TV 41 | `` | 1080p | ✅ | ✅ EPG |
-| Urfa Natik TV | `` | 1080p | ✅ | ✅ EPG |
-| Van 65 | `` | 1080p | ✅ | ✅ EPG |
+| TJK TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Anadolu Net TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Tempo TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Deniz Postası TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Erciyes TV | `` | 1080p | ✅ | ❌ EPG yok |
+| GRT | `` | 1080p | ✅ | ❌ EPG yok |
+| Hunat TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Diyar TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Kanal 12 | `` | 1080p | ✅ | ❌ EPG yok |
+| Kanal 15 | `` | 1080p | ✅ | ❌ EPG yok |
+| Kanal 58 | `` | 1080p | ✅ | ❌ EPG yok |
+| Kanal Fırat | `` | 1080p | ✅ | ❌ EPG yok |
+| Kay TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Kent Türk TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Konya Olay TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Koza TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Life TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Mercan TV | `` | HATA | ❌ | ❌ EPG yok |
+| Mavi Karadeniz | `` | 1080p | ✅ | ❌ EPG yok |
+| Olay Türk | `` | 1080p | ✅ | ❌ EPG yok |
+| On4 TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Sat7 Türk | `` | 1080p | ✅ | ❌ EPG yok |
+| Sun RTV | `` | 1080p | ✅ | ❌ EPG yok |
+| Ton TV | `` | 1080p | ✅ | ❌ EPG yok |
+| TV 41 | `` | 1080p | ✅ | ❌ EPG yok |
+| Urfa Natik TV | `` | 1080p | ✅ | ❌ EPG yok |
+| Van 65 | `` | 1080p | ✅ | ❌ EPG yok |
 | Aksu TV | `` | 1080p | ✅ | ✅ EPG |
-| ETV | `` | 1080p | ✅ | ✅ EPG |
-| ES TV | `` | 1080p | ✅ | ✅ EPG |
-| BRTV | `` | 1080p | ✅ | ✅ EPG |
+| ETV | `` | 1080p | ✅ | ❌ EPG yok |
+| ES TV | `` | 1080p | ✅ | ❌ EPG yok |
+| BRTV | `` | 1080p | ✅ | ❌ EPG yok |
 | Bloomberg HT | `` | 720p | ✅ | ✅ EPG |
 | CNBC-e | `` | 1080p | ✅ | ✅ EPG |
-| Kral Pop TV | `` | 720p | ✅ | ✅ EPG |
-| Show Türk | `` | 1080p | ✅ | ✅ EPG |
-| TBMM TV | `` | 720p | ✅ | ✅ EPG |
+| Kral Pop TV | `` | 720p | ✅ | ❌ EPG yok |
+| Show Türk | `` | 1080p | ✅ | ❌ EPG yok |
+| TBMM TV | `` | 720p | ✅ | ❌ EPG yok |
 | Ekoturk | `` | 720p | ✅ | ✅ EPG |
-| Fortuna TV | `` | 1080p | ✅ | ✅ EPG |
-| TV 1 | `` | 720p | ✅ | ✅ EPG |
-| Kanal D Drama | `` | 1080p | ✅ | ✅ EPG |
-| Number 1 TV | `` | 720p | ✅ | ✅ EPG |
-| Power Dance | `` | 1080p | ✅ | ✅ EPG |
-| Power Love | `` | 1080p | ✅ | ✅ EPG |
+| Fortuna TV | `` | 1080p | ✅ | ❌ EPG yok |
+| TV 1 | `` | 720p | ✅ | ❌ EPG yok |
+| Kanal D Drama | `` | 1080p | ✅ | ❌ EPG yok |
+| Number 1 TV | `` | 720p | ✅ | ❌ EPG yok |
+| Power Dance | `` | 1080p | ✅ | ❌ EPG yok |
+| Power Love | `` | 1080p | ✅ | ❌ EPG yok |
 
 ## EPG Bilgisi
 
-- **EPG dosyası:** `epg.xml` (3199 program, 144 kanal)
+- **EPG dosyası:** `epg.xml` (2992 program, 80 kanal)
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2026-12-31 22:15*
+*Otomatik oluşturulmuştur — 2027-01-01 04:02*
