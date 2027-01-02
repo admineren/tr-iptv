@@ -1,6 +1,6 @@
 # tr-iptv — Durum Raporu
 
-**Son güncelleme:** 02 January 2027 13:58 (+0300)
+**Son güncelleme:** 02 January 2027 20:42 (+0300)
 
 ⚠️ **Hata Veren Kanallar**
 
@@ -9,7 +9,7 @@
 - **TRT Spor 2**: `HTTP 403`
 - **TRT Belgesel**: `HTTP 403`
 - **Tele 1**: `HTTP 404`
-- **Kon TV**: `<urlopen error [Errno -3] Temporary failure in name resolution>`
+- **Kon TV**: `<urlopen error timed out>`
 - **Yaban TV**: `HTTP 403`
 - **Mercan TV**: `The read operation timed out`
 
@@ -182,4 +182,4 @@
 - **Zaman dilimi:** UTC+3 (Türkiye)
 
 ---
-*Otomatik oluşturulmuştur — 2027-01-02 13:58*
+*Otomatik oluşturulmuştur — 2027-01-02 20:42*
