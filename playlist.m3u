@@ -159,7 +159,7 @@ https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 #EXTINF:-1 tvg-id="diyanettv.tr" tvg-logo="https://televizyon.com.tr/logos/diyanet-tv.webp" group-title="Yaşam",Diyanet TV (1080p)
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="kontv.tr" tvg-logo="https://televizyon.com.tr/logos/kon-tv.webp" group-title="Haber",Kon TV (720p)
+#EXTINF:-1 tvg-id="kontv.tr" tvg-logo="https://televizyon.com.tr/logos/kon-tv.webp" group-title="Haber",Kon TV (HATA)
 https://canli2.kontv.com.tr/live/kontv.m3u8
 #EXTINF:-1 tvg-id="bikanal.tr" tvg-logo="https://www.bikanal.com/frontend/img/logo-dark.webp" group-title="Ulusal",BiKanal (720p)
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
